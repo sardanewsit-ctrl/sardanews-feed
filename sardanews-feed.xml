@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:49:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:50:30 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -98,20 +98,27 @@
       <category>sanità Sardegna</category>
       <dc:subject>sanità Sardegna</dc:subject>
       <description>Guardie mediche in Ogliastra nel weekend 11-13 dicembre 2026: sedi, orari di continuità assistenziale e numeri 116117 e 112 per le emergenze.</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;Nel weekend dall'11 al 13 dicembre 2026 la continuità assistenziale in Ogliastra è garantita secondo i turni comunicati dall'ASL: per l'assistenza non urgente il riferimento è il 116117, per le emergenze il 112.&lt;/strong&gt;&lt;/p&gt;
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1sLaq_Uf9EFLdNKRwJXslwtegZylR-LjI=w1600-h1000-c" alt="Medico con stetoscopio, immagine generica sulla continuità assistenziale" title="Guardie mediche in Ogliastra"&gt;&lt;figcaption&gt;Continuità assistenziale nel fine settimana in Ogliastra. Foto generica Pexels.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Nel weekend dall'11 al 13 dicembre 2026 la continuità assistenziale in Ogliastra è garantita secondo i turni comunicati dall'ASL: per l'assistenza non urgente il riferimento è il 116117, per le emergenze il 112.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;LANUSEI&lt;/strong&gt; – Chi avrà bisogno del medico di guardia nel fine settimana in &lt;strong&gt;Ogliastra&lt;/strong&gt; potrà contare sulle sedi di continuità assistenziale attive secondo il calendario diffuso dall'ASL Ogliastra.&lt;/p&gt;
 &lt;h2&gt;Sedi pienamente operative&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Baunei, Gairo e Perdasdefogu&lt;/strong&gt; sono operativi venerdì 11 dicembre dalle 20 alle 8 di sabato 12 e poi da sabato alle 10 fino alle 8 di lunedì 14 dicembre. Anche &lt;strong&gt;Seui&lt;/strong&gt; assicura la copertura in continuità dalle 20 di venerdì alle 8 di lunedì.&lt;/p&gt;
 &lt;h2&gt;Gli altri turni del fine settimana&lt;/h2&gt;
 &lt;p&gt;A &lt;strong&gt;Bari Sardo&lt;/strong&gt; il servizio è attivo venerdì dalle 20 alle 8, sabato dalle 20 alle 8 e domenica dalle 22 alle 8 di lunedì. &lt;strong&gt;Ilbono, Talana e Tertenia&lt;/strong&gt; coprono le notti di venerdì e sabato, dalle 20 alle 8. A &lt;strong&gt;Jerzu&lt;/strong&gt; i turni sono venerdì 20-8, sabato dalle 10 alle 8 di domenica e domenica 20-8. &lt;strong&gt;Tortolì&lt;/strong&gt; è operativo nelle notti di venerdì e sabato e di nuovo da domenica sera alle 8 di lunedì, mentre &lt;strong&gt;Villagrande Strisaili&lt;/strong&gt; copre sabato dalle 10 alle 8 di domenica e domenica dalle 20 alle 8 di lunedì.&lt;/p&gt;
 &lt;p&gt;L'ASL avvisa che, in base al nuovo accordo integrativo tra sindacati e Regione Sardegna, i turni diurni del sabato e dei prefestivi potrebbero subire variazioni: prima di recarsi in sede è consigliabile telefonare al &lt;strong&gt;116117&lt;/strong&gt;.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1sLaq_Uf9EFLdNKRwJXslwtegZylR-LjI=w1600-h1000-c" length="143669" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1sLaq_Uf9EFLdNKRwJXslwtegZylR-LjI=w1600-h1000-c" type="image/jpeg" medium="image">
+        <media:title>Guardie mediche in Ogliastra</media:title>
+        <media:description>Continuità assistenziale nel fine settimana in Ogliastra. Foto generica Pexels.</media:description>
+      </media:content>
       <sn:alias>guardie-mediche-ogliastra-weekend-11-13-dicembre-2026</sn:alias>
       <sn:metadesc>Guardie mediche in Ogliastra nel weekend 11-13 dicembre 2026: sedi, orari di continuità assistenziale e numeri 116117 e 112 per le emergenze.</sn:metadesc>
       <sn:metakey>guardie mediche Ogliastra, continuità assistenziale Ogliastra, ASL Ogliastra, medico di guardia Lanusei, 116117 Sardegna</sn:metakey>
       <sn:tags>Ogliastra|guardie mediche|continuità assistenziale|ASL Ogliastra|Lanusei|sanità Sardegna</sn:tags>
-      <sn:imageAlt />
-      <sn:imageTitle />
-      <sn:imageCaption />
+      <sn:imageAlt>Medico con stetoscopio, immagine generica sulla continuità assistenziale</sn:imageAlt>
+      <sn:imageTitle>Guardie mediche in Ogliastra</sn:imageTitle>
+      <sn:imageCaption>Continuità assistenziale nel fine settimana in Ogliastra. Foto generica Pexels.</sn:imageCaption>
     </item>
     <item>
       <title>Fiera Regionale del Libro a Nuoro dal 17 al 19 dicembre: editoria sarda protagonista</title>
@@ -219,19 +226,26 @@
       <category>trasporti</category>
       <dc:subject>trasporti</dc:subject>
       <description>Treno veloce delle 19.37 da Cagliari: il consigliere Aldo Salaris chiede la fermata a Macomer per pendolari del Marghine e centro Sardegna.</description>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;Il treno veloce in partenza da Cagliari alle 19.37 dovrebbe fermare anche a Macomer: lo chiede il consigliere regionale Aldo Salaris a beneficio dei pendolari del Marghine.&lt;/strong&gt;&lt;/p&gt;
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1Jy0rg7YQMdXM3gSRy7o047WvFe-IybSD=w1600-h1000-c" alt="Treno passeggeri in una stazione ferroviaria, immagine generica" title="Treno veloce Cagliari-Macomer"&gt;&lt;figcaption&gt;Un treno in stazione. Foto generica Pexels.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Il treno veloce in partenza da Cagliari alle 19.37 dovrebbe fermare anche a Macomer: lo chiede il consigliere regionale Aldo Salaris a beneficio dei pendolari del Marghine.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;MACOMER&lt;/strong&gt; – Una fermata in più per collegare meglio il centro Sardegna: è la proposta avanzata da &lt;strong&gt;Aldo Salaris&lt;/strong&gt;, consigliere regionale dei Riformatori Sardi, per il treno veloce serale da &lt;strong&gt;Cagliari&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2&gt;Pendolari penalizzati&lt;/h2&gt;
 &lt;p&gt;Senza la fermata a Macomer, chi deve raggiungere il Marghine e il territorio circostante è costretto a soluzioni più lente o a cambi penalizzanti, con tempi di viaggio più lunghi per lavoro e studio.&lt;/p&gt;
 &lt;h2&gt;La richiesta a Regione e Trenitalia&lt;/h2&gt;
 &lt;p&gt;Salaris sollecita Regione e Trenitalia a valutare l'inserimento della fermata nel quadro degli orari e del contratto di servizio, sottolineando il ruolo del collegamento ferroviario per la mobilità interna dell'Isola e per ridurre l'isolamento delle aree interne. Al momento si tratta di una proposta: non è stata annunciata alcuna decisione né data di attuazione.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1Jy0rg7YQMdXM3gSRy7o047WvFe-IybSD=w1600-h1000-c" length="240050" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1Jy0rg7YQMdXM3gSRy7o047WvFe-IybSD=w1600-h1000-c" type="image/jpeg" medium="image">
+        <media:title>Treno veloce Cagliari-Macomer</media:title>
+        <media:description>Un treno in stazione. Foto generica Pexels.</media:description>
+      </media:content>
       <sn:alias>treno-veloce-cagliari-macomer-fermata-salaris</sn:alias>
       <sn:metadesc>Treno veloce delle 19.37 da Cagliari: il consigliere Aldo Salaris chiede la fermata a Macomer per pendolari del Marghine e centro Sardegna.</sn:metadesc>
       <sn:metakey>treno veloce Cagliari Macomer, fermata Macomer, Aldo Salaris, Riformatori Sardi, treni Sardegna pendolari</sn:metakey>
       <sn:tags>Macomer|treni Sardegna|Cagliari|Marghine|Aldo Salaris|Riformatori Sardi|trasporti</sn:tags>
-      <sn:imageAlt />
-      <sn:imageTitle />
-      <sn:imageCaption />
+      <sn:imageAlt>Treno passeggeri in una stazione ferroviaria, immagine generica</sn:imageAlt>
+      <sn:imageTitle>Treno veloce Cagliari-Macomer</sn:imageTitle>
+      <sn:imageCaption>Un treno in stazione. Foto generica Pexels.</sn:imageCaption>
     </item>
   </channel>
 </rss>
