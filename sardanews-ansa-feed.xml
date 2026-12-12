@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:10:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:16:44 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -418,6 +418,130 @@
       <sn:imageAlt>Volante della Polizia del Commissariato di Carbonia</sn:imageAlt>
       <sn:imageTitle>Carbonia, arrestato un 31enne per spaccio di hashish</sn:imageTitle>
       <sn:imageCaption>Carbonia, arrestato un 31enne per spaccio di hashish</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, violenza domestica e stalking: due arresti dei Carabinieri in un pomeriggio</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-violenza-domestica-stalking-due-arresti-carabinieri.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-violenza-domestica-stalking-due-arresti-carabinieri</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <category>violenza domestica</category>
+      <dc:subject>violenza domestica</dc:subject>
+      <category>stalking</category>
+      <dc:subject>stalking</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Cagliari, due arresti dei Carabinieri a tutela delle vittime di violenza domestica e stalking: violato un divieto di avvicinamento e seguita una 23enne sul bus.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1s0xyX9IlSjorNbnoixspMBEITpmzeF3Y=w1600" alt="Carabinieri della Compagnia di Cagliari" title="Cagliari, due arresti per violenza domestica e stalking"&gt;&lt;figcaption&gt;Cagliari, due arresti per violenza domestica e stalking&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI.&lt;/strong&gt; Due interventi in poche ore, due arresti e due vittime da proteggere: è il bilancio di un pomeriggio di controlli dei Carabinieri della Compagnia di Cagliari a tutela delle vittime di &lt;strong&gt;violenza domestica e atti persecutori&lt;/strong&gt;. Le operazioni, distinte tra loro, si sono svolte nel pomeriggio di martedì 9 dicembre in due quartieri diversi della città.&lt;/p&gt;
+&lt;h2&gt;Violato il divieto di avvicinamento alla madre&lt;/h2&gt;
+&lt;p&gt;Il primo intervento è scattato intorno alle &lt;strong&gt;17&lt;/strong&gt;, quando i militari della Stazione di Cagliari-Pirri hanno arrestato un &lt;strong&gt;45enne&lt;/strong&gt;. L'uomo era sottoposto a una misura cautelare che gli imponeva l'allontanamento dalla casa familiare e il divieto di avvicinarsi ai luoghi frequentati dalla persona offesa, la madre, dopo precedenti episodi di maltrattamenti nei suoi confronti.&lt;/p&gt;
+&lt;p&gt;Durante un controllo di routine, i Carabinieri lo hanno però trovato all'interno dell'abitazione della donna, senza alcun giustificato motivo. Una violazione che ha fatto scattare immediatamente l'arresto, a protezione della vittima e per far rispettare il provvedimento disposto dall'autorità giudiziaria.&lt;/p&gt;
+&lt;h2&gt;Seguita sull'autobus, arrestato l'ex compagno&lt;/h2&gt;
+&lt;p&gt;Qualche ora prima, intorno alle &lt;strong&gt;15&lt;/strong&gt;, i militari della Stazione di Cagliari-Villanova erano intervenuti su richiesta di aiuto di una &lt;strong&gt;23enne&lt;/strong&gt;. La giovane aveva segnalato di essere stata seguita a bordo dell'autobus con cui si stava recando al lavoro.&lt;/p&gt;
+&lt;p&gt;Gli accertamenti hanno portato all'arresto di un &lt;strong&gt;46enne&lt;/strong&gt;, ex compagno della ragazza, con le accuse di atti persecutori ed estorsione. Secondo quanto emerso, da circa &lt;strong&gt;tre anni&lt;/strong&gt; l'uomo sottoponeva la giovane a continue condotte persecutorie, arrivando anche a estorcerle con regolarità piccole somme di denaro.&lt;/p&gt;
+&lt;p&gt;Le due operazioni rientrano nei controlli mirati alla tutela delle vittime di violenza di genere e domestica, con verifiche sul rispetto delle misure cautelari e interventi rapidi in caso di segnalazioni. Per entrambe le persone arrestate vale la presunzione di innocenza: le accuse dovranno essere vagliate nel corso del procedimento, nella fase attuale delle indagini preliminari.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1s0xyX9IlSjorNbnoixspMBEITpmzeF3Y=w1600" length="84056" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1s0xyX9IlSjorNbnoixspMBEITpmzeF3Y=w1600" type="image/jpeg" medium="image">
+        <media:title>Cagliari, due arresti per violenza domestica e stalking</media:title>
+        <media:description>Cagliari, due arresti per violenza domestica e stalking</media:description>
+      </media:content>
+      <sn:alias>cagliari-violenza-domestica-stalking-due-arresti-carabinieri</sn:alias>
+      <sn:metadesc>Cagliari, due arresti dei Carabinieri a tutela delle vittime di violenza domestica e stalking: violato un divieto di avvicinamento e seguita una 23enne sul bus.</sn:metadesc>
+      <sn:metakey>Cagliari arresti Carabinieri, violenza domestica Cagliari, stalking Cagliari, divieto avvicinamento, cronaca Cagliari</sn:metakey>
+      <sn:tags>Cagliari|Carabinieri|violenza domestica|stalking|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Carabinieri della Compagnia di Cagliari</sn:imageAlt>
+      <sn:imageTitle>Cagliari, due arresti per violenza domestica e stalking</sn:imageTitle>
+      <sn:imageCaption>Cagliari, due arresti per violenza domestica e stalking</sn:imageCaption>
+    </item>
+    <item>
+      <title>Monastir, smartphone rubato sull'autobus: denunciati due uomini, telefono recuperato</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/monastir-smartphone-rubato-autobus-denunciati.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:monastir-smartphone-rubato-autobus-denunciati</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Monastir</category>
+      <dc:subject>Monastir</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <category>furto</category>
+      <dc:subject>furto</dc:subject>
+      <category>smartphone</category>
+      <dc:subject>smartphone</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Monastir, smartphone rubato a un passeggero sceso dall'autobus Arst: i Carabinieri rintracciano due uomini di 39 e 21 anni e recuperano il telefono.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1dnAHv3TPD_YSu7cU0QQRdahCV-9Nn49z=w1600" alt="Stazione dei Carabinieri di Monastir" title="Monastir, denunciati due uomini per il furto di uno smartphone"&gt;&lt;figcaption&gt;Monastir, denunciati due uomini per il furto di uno smartphone&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MONASTIR.&lt;/strong&gt; Scende dall'autobus e si accorge di non avere più lo smartphone: la segnalazione immediata ai Carabinieri ha permesso di rintracciare i presunti responsabili e di &lt;strong&gt;recuperare il telefono&lt;/strong&gt; nel giro di poco tempo. Per il furto sono stati denunciati due uomini di &lt;strong&gt;39 e 21 anni&lt;/strong&gt;, domiciliati presso il Centro di Accoglienza Straordinaria del paese.&lt;/p&gt;
+&lt;h2&gt;La segnalazione dopo la discesa dal bus&lt;/h2&gt;
+&lt;p&gt;La vittima si è rivolta ai militari della Stazione di Monastir subito dopo essere scesa da un autobus di linea dell'Arst. Ha raccontato di essere stata derubata del proprio smartphone da due uomini scesi alla fermata precedente, fornendo così agli investigatori gli elementi per avviare immediatamente le ricerche nella zona.&lt;/p&gt;
+&lt;p&gt;La pattuglia dell'Arma ha avviato accertamenti e battute nel territorio, riuscendo a rintracciare i due sospettati nei pressi della &lt;strong&gt;zona artigianale&lt;/strong&gt; di Monastir. Un intervento rapido, favorito dalla tempestività della denuncia e dalla descrizione fornita dalla persona derubata.&lt;/p&gt;
+&lt;h2&gt;Telefono ritrovato e restituito&lt;/h2&gt;
+&lt;p&gt;Durante la perquisizione personale, i Carabinieri hanno rinvenuto addosso a uno dei due lo smartphone provento del furto. L'apparecchio è stato recuperato e potrà essere restituito al legittimo proprietario.&lt;/p&gt;
+&lt;p&gt;Per i due uomini è scattato il deferimento in stato di libertà alla competente autorità giudiziaria per il reato di &lt;strong&gt;furto aggravato in concorso&lt;/strong&gt;. Sarà ora la magistratura a valutare la loro posizione nel corso del procedimento: fino a un'eventuale sentenza definitiva resta ferma la presunzione di innocenza.&lt;/p&gt;
+&lt;p&gt;L'episodio conferma l'importanza di segnalare subito furti e smarrimenti: una denuncia tempestiva, con indicazioni precise su tempi, luoghi e persone coinvolte, aumenta in modo concreto le possibilità di recuperare la refurtiva e individuare i responsabili.&lt;/p&gt;
+&lt;p&gt;Per chi viaggia sui mezzi pubblici resta valido il consiglio di tenere telefono, portafoglio e documenti in tasche chiuse o borse a tracolla ben custodite, soprattutto nelle fasi di salita e discesa, quando la distrazione è maggiore e un furto può passare inosservato per alcuni istanti decisivi.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1dnAHv3TPD_YSu7cU0QQRdahCV-9Nn49z=w1600" length="50667" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1dnAHv3TPD_YSu7cU0QQRdahCV-9Nn49z=w1600" type="image/jpeg" medium="image">
+        <media:title>Monastir, denunciati due uomini per il furto di uno smartphone</media:title>
+        <media:description>Monastir, denunciati due uomini per il furto di uno smartphone</media:description>
+      </media:content>
+      <sn:alias>monastir-smartphone-rubato-autobus-denunciati</sn:alias>
+      <sn:metadesc>Monastir, smartphone rubato a un passeggero sceso dall'autobus Arst: i Carabinieri rintracciano due uomini di 39 e 21 anni e recuperano il telefono.</sn:metadesc>
+      <sn:metakey>Monastir furto smartphone, Carabinieri Monastir, furto autobus Arst, telefono recuperato, cronaca Sardegna</sn:metakey>
+      <sn:tags>Monastir|Carabinieri|furto|smartphone|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Stazione dei Carabinieri di Monastir</sn:imageAlt>
+      <sn:imageTitle>Monastir, denunciati due uomini per il furto di uno smartphone</sn:imageTitle>
+      <sn:imageCaption>Monastir, denunciati due uomini per il furto di uno smartphone</sn:imageCaption>
+    </item>
+    <item>
+      <title>Alghero, fuga all'alt dei Carabinieri e schianto contro auto in sosta: arrestato 22enne</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/alghero-fuga-alt-carabinieri-schianto-arresto-22enne.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:alghero-fuga-alt-carabinieri-schianto-arresto-22enne</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Alghero</category>
+      <dc:subject>Alghero</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <category>inseguimento</category>
+      <dc:subject>inseguimento</dc:subject>
+      <category>arresto</category>
+      <dc:subject>arresto</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Alghero, 22enne fugge all'alt dei Carabinieri e si schianta contro auto in sosta in via Einaudi: positivo all'alcol, arrestato e ai domiciliari.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1obzXt8_j_3Kb7N5vgd_S0SOJ8lRbO7lU=w1600" alt="Pattuglia dei Carabinieri ad Alghero" title="Alghero, arrestato 22enne dopo la fuga all&amp;#x27;alt dei Carabinieri"&gt;&lt;figcaption&gt;Alghero, arrestato 22enne dopo la fuga all&amp;#x27;alt dei Carabinieri&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ALGHERO.&lt;/strong&gt; Un alt dei Carabinieri ignorato nel cuore della notte, una fuga a forte velocità tra le vie del centro e lo schianto contro le auto parcheggiate: si è conclusa con l'arresto di un &lt;strong&gt;22enne algherese&lt;/strong&gt; la notte di controlli nella cittadina catalana. Nessuno è rimasto ferito, ma la corsa avrebbe potuto avere conseguenze ben più gravi.&lt;/p&gt;
+&lt;h2&gt;La fuga da via del centro&lt;/h2&gt;
+&lt;p&gt;Erano da poco passate le &lt;strong&gt;4.30&lt;/strong&gt; quando, nel centro di Alghero, i Carabinieri della Stazione di Fertilia hanno intimato l'alt a una &lt;strong&gt;Fiat Punto&lt;/strong&gt;. Al volante c'era il giovane, con un coetaneo seduto accanto. Invece di fermarsi, il conducente ha accelerato bruscamente in direzione dei militari e si è lanciato in una fuga a forte velocità tra le vie cittadine.&lt;/p&gt;
+&lt;p&gt;Ne è nato un inseguimento durato pochi minuti, con la pattuglia sempre alle calcagna dell'auto in fuga. La corsa si è fermata in &lt;strong&gt;via Einaudi&lt;/strong&gt;, all'altezza dell'incrocio con via Sassari: il giovane ha perso il controllo del mezzo ed è andato a sbattere contro alcune vetture parcheggiate lungo la strada. Fortunatamente non si registrano feriti.&lt;/p&gt;
+&lt;h2&gt;Coltello e marijuana in auto, domiciliari&lt;/h2&gt;
+&lt;p&gt;Subito dopo l'impatto è scattata la perquisizione personale e dell'automobile: il ragazzo aveva con sé un &lt;strong&gt;coltello da cucina&lt;/strong&gt; e circa &lt;strong&gt;un grammo di marijuana&lt;/strong&gt;, sequestrati insieme al veicolo. Il passeggero è invece risultato estraneo ai fatti.&lt;/p&gt;
+&lt;p&gt;Il conducente è stato arrestato in flagranza. Dopo i controlli sanitari all'ospedale di Alghero, dove gli accertamenti hanno dato esito positivo per la presenza di &lt;strong&gt;alcol&lt;/strong&gt;, è stato accompagnato presso la propria abitazione, dove si trova agli &lt;strong&gt;arresti domiciliari&lt;/strong&gt; in attesa del giudizio direttissimo. Vale per lui la presunzione di innocenza fino a sentenza irrevocabile di condanna.&lt;/p&gt;
+&lt;p&gt;Mettersi alla guida dopo aver assunto alcol o sostanze stupefacenti e sottrarsi a un controllo mette a rischio la vita propria e quella degli altri: in caso di necessità o per segnalare situazioni di pericolo è sempre possibile contattare il numero unico di emergenza &lt;strong&gt;112&lt;/strong&gt;.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1obzXt8_j_3Kb7N5vgd_S0SOJ8lRbO7lU=w1600" length="67956" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1obzXt8_j_3Kb7N5vgd_S0SOJ8lRbO7lU=w1600" type="image/jpeg" medium="image">
+        <media:title>Alghero, arrestato 22enne dopo la fuga all'alt dei Carabinieri</media:title>
+        <media:description>Alghero, arrestato 22enne dopo la fuga all'alt dei Carabinieri</media:description>
+      </media:content>
+      <sn:alias>alghero-fuga-alt-carabinieri-schianto-arresto-22enne</sn:alias>
+      <sn:metadesc>Alghero, 22enne fugge all'alt dei Carabinieri e si schianta contro auto in sosta in via Einaudi: positivo all'alcol, arrestato e ai domiciliari.</sn:metadesc>
+      <sn:metakey>Alghero fuga Carabinieri, inseguimento Alghero, arresto 22enne Alghero, via Einaudi, cronaca Alghero</sn:metakey>
+      <sn:tags>Alghero|Carabinieri|inseguimento|arresto|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Pattuglia dei Carabinieri ad Alghero</sn:imageAlt>
+      <sn:imageTitle>Alghero, arrestato 22enne dopo la fuga all'alt dei Carabinieri</sn:imageTitle>
+      <sn:imageCaption>Alghero, arrestato 22enne dopo la fuga all'alt dei Carabinieri</sn:imageCaption>
     </item>
   </channel>
 </rss>
