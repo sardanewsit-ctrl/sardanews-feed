@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:39:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:49:06 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -77,6 +77,161 @@
       <sn:imageAlt>Convegno ADSI a Cagliari sull'intelligenza artificiale applicata alla conservazione del patrimonio storico</sn:imageAlt>
       <sn:imageTitle>Intelligenza artificiale e patrimonio storico a Cagliari</sn:imageTitle>
       <sn:imageCaption>Un momento del convegno “Intelligenza artificiale e patrimonio” ospitato nella Sala della Fondazione di Sardegna a Cagliari.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Guardie mediche in Ogliastra, le aperture del weekend 11-13 dicembre</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/guardie-mediche-ogliastra-weekend-11-13-dicembre-2026.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:guardie-mediche-ogliastra-weekend-11-13-dicembre-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 15:50:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Ogliastra</category>
+      <dc:subject>Ogliastra</dc:subject>
+      <category>guardie mediche</category>
+      <dc:subject>guardie mediche</dc:subject>
+      <category>continuità assistenziale</category>
+      <dc:subject>continuità assistenziale</dc:subject>
+      <category>ASL Ogliastra</category>
+      <dc:subject>ASL Ogliastra</dc:subject>
+      <category>Lanusei</category>
+      <dc:subject>Lanusei</dc:subject>
+      <category>sanità Sardegna</category>
+      <dc:subject>sanità Sardegna</dc:subject>
+      <description>Guardie mediche in Ogliastra nel weekend 11-13 dicembre 2026: sedi, orari di continuità assistenziale e numeri 116117 e 112 per le emergenze.</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;Nel weekend dall'11 al 13 dicembre 2026 la continuità assistenziale in Ogliastra è garantita secondo i turni comunicati dall'ASL: per l'assistenza non urgente il riferimento è il 116117, per le emergenze il 112.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LANUSEI&lt;/strong&gt; – Chi avrà bisogno del medico di guardia nel fine settimana in &lt;strong&gt;Ogliastra&lt;/strong&gt; potrà contare sulle sedi di continuità assistenziale attive secondo il calendario diffuso dall'ASL Ogliastra.&lt;/p&gt;
+&lt;h2&gt;Sedi pienamente operative&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Baunei, Gairo e Perdasdefogu&lt;/strong&gt; sono operativi venerdì 11 dicembre dalle 20 alle 8 di sabato 12 e poi da sabato alle 10 fino alle 8 di lunedì 14 dicembre. Anche &lt;strong&gt;Seui&lt;/strong&gt; assicura la copertura in continuità dalle 20 di venerdì alle 8 di lunedì.&lt;/p&gt;
+&lt;h2&gt;Gli altri turni del fine settimana&lt;/h2&gt;
+&lt;p&gt;A &lt;strong&gt;Bari Sardo&lt;/strong&gt; il servizio è attivo venerdì dalle 20 alle 8, sabato dalle 20 alle 8 e domenica dalle 22 alle 8 di lunedì. &lt;strong&gt;Ilbono, Talana e Tertenia&lt;/strong&gt; coprono le notti di venerdì e sabato, dalle 20 alle 8. A &lt;strong&gt;Jerzu&lt;/strong&gt; i turni sono venerdì 20-8, sabato dalle 10 alle 8 di domenica e domenica 20-8. &lt;strong&gt;Tortolì&lt;/strong&gt; è operativo nelle notti di venerdì e sabato e di nuovo da domenica sera alle 8 di lunedì, mentre &lt;strong&gt;Villagrande Strisaili&lt;/strong&gt; copre sabato dalle 10 alle 8 di domenica e domenica dalle 20 alle 8 di lunedì.&lt;/p&gt;
+&lt;p&gt;L'ASL avvisa che, in base al nuovo accordo integrativo tra sindacati e Regione Sardegna, i turni diurni del sabato e dei prefestivi potrebbero subire variazioni: prima di recarsi in sede è consigliabile telefonare al &lt;strong&gt;116117&lt;/strong&gt;.&lt;/p&gt;</content:encoded>
+      <sn:alias>guardie-mediche-ogliastra-weekend-11-13-dicembre-2026</sn:alias>
+      <sn:metadesc>Guardie mediche in Ogliastra nel weekend 11-13 dicembre 2026: sedi, orari di continuità assistenziale e numeri 116117 e 112 per le emergenze.</sn:metadesc>
+      <sn:metakey>guardie mediche Ogliastra, continuità assistenziale Ogliastra, ASL Ogliastra, medico di guardia Lanusei, 116117 Sardegna</sn:metakey>
+      <sn:tags>Ogliastra|guardie mediche|continuità assistenziale|ASL Ogliastra|Lanusei|sanità Sardegna</sn:tags>
+      <sn:imageAlt />
+      <sn:imageTitle />
+      <sn:imageCaption />
+    </item>
+    <item>
+      <title>Fiera Regionale del Libro a Nuoro dal 17 al 19 dicembre: editoria sarda protagonista</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/fiera-regionale-libro-nuoro-17-19-dicembre-2026.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:fiera-regionale-libro-nuoro-17-19-dicembre-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 15:51:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Nuoro</category>
+      <dc:subject>Nuoro</dc:subject>
+      <category>Fiera del Libro</category>
+      <dc:subject>Fiera del Libro</dc:subject>
+      <category>editoria sarda</category>
+      <dc:subject>editoria sarda</dc:subject>
+      <category>Associazione Editori Sardi</category>
+      <dc:subject>Associazione Editori Sardi</dc:subject>
+      <category>libri Sardegna</category>
+      <dc:subject>libri Sardegna</dc:subject>
+      <category>cultura</category>
+      <dc:subject>cultura</dc:subject>
+      <description>Fiera Regionale del Libro a Nuoro dal 17 al 19 dicembre 2026: terza edizione con editori sardi, autori, presentazioni, laboratori e scuole.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1bZbpVt6z6AL2YvGV9XbBQmNty-3Frl3C=w1600" alt="Visitatrice che sfoglia libri a un tavolo espositivo della Fiera Regionale del Libro" title="Fiera Regionale del Libro a Nuoro"&gt;&lt;figcaption&gt;Una precedente edizione della Fiera Regionale del Libro dedicata all&amp;#x27;editoria sarda.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Dal 17 al 19 dicembre 2026 Nuoro ospita la terza edizione della Fiera Regionale del Libro, promossa dall'Associazione Editori Sardi con stand, presentazioni, autori e laboratori.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;NUORO&lt;/strong&gt; – Tre giornate dedicate all'editoria dell'Isola e alla promozione della lettura: la &lt;strong&gt;Fiera Regionale del Libro&lt;/strong&gt; torna a &lt;strong&gt;Nuoro&lt;/strong&gt; con il tema “un'Isola e i suoi libri”.&lt;/p&gt;
+&lt;h2&gt;Stand, autori e presentazioni&lt;/h2&gt;
+&lt;p&gt;La fiera riunisce gli editori sardi con i loro stand e un calendario di presentazioni e incontri con gli autori. Un appuntamento pensato per dare visibilità alla filiera del libro in Sardegna e avvicinare nuovi lettori alle pubblicazioni isolane.&lt;/p&gt;
+&lt;h2&gt;Laboratori e giovani lettori&lt;/h2&gt;
+&lt;p&gt;Accanto agli incontri, il programma prevede laboratori e attività rivolte anche a scuole e giovani lettori, per fare della lettura un'esperienza condivisa fin dall'infanzia. Per gli organizzatori la manifestazione è un investimento culturale sul territorio e sulle nuove generazioni.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1bZbpVt6z6AL2YvGV9XbBQmNty-3Frl3C=w1600" length="259337" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1bZbpVt6z6AL2YvGV9XbBQmNty-3Frl3C=w1600" type="image/jpeg" medium="image">
+        <media:title>Fiera Regionale del Libro a Nuoro</media:title>
+        <media:description>Una precedente edizione della Fiera Regionale del Libro dedicata all'editoria sarda.</media:description>
+      </media:content>
+      <sn:alias>fiera-regionale-libro-nuoro-17-19-dicembre-2026</sn:alias>
+      <sn:metadesc>Fiera Regionale del Libro a Nuoro dal 17 al 19 dicembre 2026: terza edizione con editori sardi, autori, presentazioni, laboratori e scuole.</sn:metadesc>
+      <sn:metakey>Fiera Regionale del Libro Nuoro, editoria sarda, Associazione Editori Sardi, libri Sardegna, eventi Nuoro dicembre</sn:metakey>
+      <sn:tags>Nuoro|Fiera del Libro|editoria sarda|Associazione Editori Sardi|libri Sardegna|cultura</sn:tags>
+      <sn:imageAlt>Visitatrice che sfoglia libri a un tavolo espositivo della Fiera Regionale del Libro</sn:imageAlt>
+      <sn:imageTitle>Fiera Regionale del Libro a Nuoro</sn:imageTitle>
+      <sn:imageCaption>Una precedente edizione della Fiera Regionale del Libro dedicata all'editoria sarda.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Mostra JANAS a Cagliari, viaggio nella Sardegna preistorica fino al 31 gennaio</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/mostra-janas-cagliari-domus-de-janas-fiera.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:mostra-janas-cagliari-domus-de-janas-fiera</guid>
+      <pubDate>Sat, 12 Dec 2026 15:52:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>mostra JANAS</category>
+      <dc:subject>mostra JANAS</dc:subject>
+      <category>Domus de Janas</category>
+      <dc:subject>Domus de Janas</dc:subject>
+      <category>UNESCO</category>
+      <dc:subject>UNESCO</dc:subject>
+      <category>Sardegna preistorica</category>
+      <dc:subject>Sardegna preistorica</dc:subject>
+      <category>Fiera di Cagliari</category>
+      <dc:subject>Fiera di Cagliari</dc:subject>
+      <category>cultura</category>
+      <dc:subject>cultura</dc:subject>
+      <description>Mostra JANAS a Cagliari, alla Fiera fino al 31 gennaio 2027: ingresso gratuito, orari e percorso sulle Domus de Janas patrimonio UNESCO.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1TX9xuoLElpuL2WpRAOvwfO6EDzWi3tX1=w1600" alt="Inaugurazione della mostra JANAS alla Fiera di Cagliari dedicata alle Domus de Janas" title="Mostra JANAS a Cagliari"&gt;&lt;figcaption&gt;L&amp;#x27;inaugurazione della mostra “JANAS” nel Padiglione dell&amp;#x27;Agricoltura della Fiera di Cagliari.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Inaugurata alla Fiera di Cagliari la mostra “JANAS”, aperta gratuitamente fino al 31 gennaio 2027: un viaggio nella Sardegna preistorica e nelle Domus de Janas patrimonio UNESCO.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – È stata inaugurata l'&lt;strong&gt;11 dicembre 2026&lt;/strong&gt;, nel Padiglione dell'Agricoltura della &lt;strong&gt;Fiera di Cagliari&lt;/strong&gt;, la mostra esperienziale &lt;strong&gt;“JANAS. Vivere, credere, morire nella Sardegna preistorica”&lt;/strong&gt;, aperta al pubblico dal 12 dicembre 2026 al 31 gennaio 2027.&lt;/p&gt;
+&lt;h2&gt;Le Domus de Janas patrimonio UNESCO&lt;/h2&gt;
+&lt;p&gt;Il percorso racconta le antiche culture dell'Isola e le Domus de Janas, riconosciute nel luglio 2025 Patrimonio Mondiale UNESCO. All'inaugurazione l'assessora regionale alla Cultura &lt;strong&gt;Ilaria Portas&lt;/strong&gt; ha sottolineato che il riconoscimento non è un punto di arrivo ma l'inizio di un nuovo cammino, ricordando che le domus vanno ben oltre le 18 riconosciute dall'UNESCO e rappresentano un patrimonio da svelare al mondo, soprattutto ai giovani.&lt;/p&gt;
+&lt;h2&gt;Orari e visite&lt;/h2&gt;
+&lt;p&gt;La mostra, ideata dal Centro Studi Identità e Memoria con curatela scientifica di Peppina Tanda e Luca Doro e il sostegno di Regione e Camera di Commercio di Cagliari-Oristano, attraversa oltre quattromila anni di storia tra reperti, ricostruzioni e contenuti multimediali interattivi. È visitabile gratuitamente in viale Armando Diaz 221 tutti i giorni dalle 9 alle 13 e, venerdì, sabato e domenica, anche dalle 16 alle 20. Info e prenotazioni su www.mostrajanas.it.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1TX9xuoLElpuL2WpRAOvwfO6EDzWi3tX1=w1600" length="232533" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1TX9xuoLElpuL2WpRAOvwfO6EDzWi3tX1=w1600" type="image/jpeg" medium="image">
+        <media:title>Mostra JANAS a Cagliari</media:title>
+        <media:description>L'inaugurazione della mostra “JANAS” nel Padiglione dell'Agricoltura della Fiera di Cagliari.</media:description>
+      </media:content>
+      <sn:alias>mostra-janas-cagliari-domus-de-janas-fiera</sn:alias>
+      <sn:metadesc>Mostra JANAS a Cagliari, alla Fiera fino al 31 gennaio 2027: ingresso gratuito, orari e percorso sulle Domus de Janas patrimonio UNESCO.</sn:metadesc>
+      <sn:metakey>mostra JANAS Cagliari, Domus de Janas UNESCO, Sardegna preistorica, Fiera di Cagliari mostre, eventi Cagliari</sn:metakey>
+      <sn:tags>Cagliari|mostra JANAS|Domus de Janas|UNESCO|Sardegna preistorica|Fiera di Cagliari|cultura</sn:tags>
+      <sn:imageAlt>Inaugurazione della mostra JANAS alla Fiera di Cagliari dedicata alle Domus de Janas</sn:imageAlt>
+      <sn:imageTitle>Mostra JANAS a Cagliari</sn:imageTitle>
+      <sn:imageCaption>L'inaugurazione della mostra “JANAS” nel Padiglione dell'Agricoltura della Fiera di Cagliari.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Treno veloce da Cagliari, Salaris chiede la fermata a Macomer</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/treno-veloce-cagliari-macomer-fermata-salaris.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:treno-veloce-cagliari-macomer-fermata-salaris</guid>
+      <pubDate>Sat, 12 Dec 2026 15:53:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Macomer</category>
+      <dc:subject>Macomer</dc:subject>
+      <category>treni Sardegna</category>
+      <dc:subject>treni Sardegna</dc:subject>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Marghine</category>
+      <dc:subject>Marghine</dc:subject>
+      <category>Aldo Salaris</category>
+      <dc:subject>Aldo Salaris</dc:subject>
+      <category>Riformatori Sardi</category>
+      <dc:subject>Riformatori Sardi</dc:subject>
+      <category>trasporti</category>
+      <dc:subject>trasporti</dc:subject>
+      <description>Treno veloce delle 19.37 da Cagliari: il consigliere Aldo Salaris chiede la fermata a Macomer per pendolari del Marghine e centro Sardegna.</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;Il treno veloce in partenza da Cagliari alle 19.37 dovrebbe fermare anche a Macomer: lo chiede il consigliere regionale Aldo Salaris a beneficio dei pendolari del Marghine.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;MACOMER&lt;/strong&gt; – Una fermata in più per collegare meglio il centro Sardegna: è la proposta avanzata da &lt;strong&gt;Aldo Salaris&lt;/strong&gt;, consigliere regionale dei Riformatori Sardi, per il treno veloce serale da &lt;strong&gt;Cagliari&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Pendolari penalizzati&lt;/h2&gt;
+&lt;p&gt;Senza la fermata a Macomer, chi deve raggiungere il Marghine e il territorio circostante è costretto a soluzioni più lente o a cambi penalizzanti, con tempi di viaggio più lunghi per lavoro e studio.&lt;/p&gt;
+&lt;h2&gt;La richiesta a Regione e Trenitalia&lt;/h2&gt;
+&lt;p&gt;Salaris sollecita Regione e Trenitalia a valutare l'inserimento della fermata nel quadro degli orari e del contratto di servizio, sottolineando il ruolo del collegamento ferroviario per la mobilità interna dell'Isola e per ridurre l'isolamento delle aree interne. Al momento si tratta di una proposta: non è stata annunciata alcuna decisione né data di attuazione.&lt;/p&gt;</content:encoded>
+      <sn:alias>treno-veloce-cagliari-macomer-fermata-salaris</sn:alias>
+      <sn:metadesc>Treno veloce delle 19.37 da Cagliari: il consigliere Aldo Salaris chiede la fermata a Macomer per pendolari del Marghine e centro Sardegna.</sn:metadesc>
+      <sn:metakey>treno veloce Cagliari Macomer, fermata Macomer, Aldo Salaris, Riformatori Sardi, treni Sardegna pendolari</sn:metakey>
+      <sn:tags>Macomer|treni Sardegna|Cagliari|Marghine|Aldo Salaris|Riformatori Sardi|trasporti</sn:tags>
+      <sn:imageAlt />
+      <sn:imageTitle />
+      <sn:imageCaption />
     </item>
   </channel>
 </rss>
