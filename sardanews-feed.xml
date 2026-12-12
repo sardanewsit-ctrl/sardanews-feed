@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:30:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:39:19 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -30,7 +30,7 @@
       <dc:subject>Università di Cagliari</dc:subject>
       <description>Intelligenza artificiale e patrimonio storico a Cagliari: al convegno ADSI tecnologie per conservare e valorizzare gli oltre 400 beni vincolati in Sardegna.</description>
       <content:encoded>&lt;figure&gt;
-  &lt;img src="https://drive.usercontent.google.com/download?id=1SkCIz1z2w7KF_-J5-qBb7IaCFOqQw7QU&amp;export=download&amp;confirm=t" alt="Convegno ADSI a Cagliari sull'intelligenza artificiale applicata alla conservazione del patrimonio storico" title="Intelligenza artificiale e patrimonio storico a Cagliari"&gt;
+  &lt;img src="https://lh3.googleusercontent.com/d/1SkCIz1z2w7KF_-J5-qBb7IaCFOqQw7QU=w1600" alt="Convegno ADSI a Cagliari sull'intelligenza artificiale applicata alla conservazione del patrimonio storico" title="Intelligenza artificiale e patrimonio storico a Cagliari"&gt;
   &lt;figcaption&gt;Un momento del convegno “Intelligenza artificiale e patrimonio” ospitato nella Sala della Fondazione di Sardegna a Cagliari.&lt;/figcaption&gt;
 &lt;/figure&gt;
 
@@ -65,8 +65,8 @@
 &lt;p&gt;Nel corso dell&amp;#x27;iniziativa è stato richiamato anche il Bando nazionale ADSI per le Tesi di Laurea, attivo dal 2019. Il progetto sostiene gli studi dedicati agli immobili privati sottoposti a vincolo e alle loro componenti, dalle decorazioni agli spazi verdi. Un modo per coinvolgere nuove generazioni di ricercatori nella conoscenza e nella tutela del patrimonio storico italiano.&lt;/p&gt;
 
 &lt;p&gt;Da Cagliari arriva dunque un messaggio chiaro: l&amp;#x27;intelligenza artificiale può contribuire a proteggere la memoria materiale della Sardegna, ma il suo valore dipende dalla qualità dei dati, dalla competenza di chi li interpreta e dalla capacità di mantenere al centro il bene culturale e la sua storia.&lt;/p&gt;</content:encoded>
-      <enclosure url="https://drive.usercontent.google.com/download?id=1SkCIz1z2w7KF_-J5-qBb7IaCFOqQw7QU&amp;export=download&amp;confirm=t" length="314137" type="image/jpeg" />
-      <media:content url="https://drive.usercontent.google.com/download?id=1SkCIz1z2w7KF_-J5-qBb7IaCFOqQw7QU&amp;export=download&amp;confirm=t" type="image/jpeg" medium="image">
+      <enclosure url="https://lh3.googleusercontent.com/d/1SkCIz1z2w7KF_-J5-qBb7IaCFOqQw7QU=w1600" length="314137" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1SkCIz1z2w7KF_-J5-qBb7IaCFOqQw7QU=w1600" type="image/jpeg" medium="image">
         <media:title>Intelligenza artificiale e patrimonio storico a Cagliari</media:title>
         <media:description>Un momento del convegno “Intelligenza artificiale e patrimonio” ospitato nella Sala della Fondazione di Sardegna a Cagliari.</media:description>
       </media:content>
