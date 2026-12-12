@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:52:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:53:50 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -182,6 +182,202 @@
       <sn:imageAlt>Uccelli in volo su un'area naturale (foto generica)</sn:imageAlt>
       <sn:imageTitle>Molentargius, bracconieri arrestati a Quartu: sequestrati oltre 300 storni</sn:imageTitle>
       <sn:imageCaption>Bracconaggio a Molentargius, oltre 300 storni sequestrati (foto generica)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Phica, blitz della polizia anche in Sardegna: 42 perquisizioni e due arresti</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/phica-piattaforma-sessista-perquisizioni-sardegna.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:phica-piattaforma-sessista-perquisizioni-sardegna</guid>
+      <pubDate>Sat, 12 Dec 2026 18:53:50 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>polizia</category>
+      <dc:subject>polizia</dc:subject>
+      <category>Phica</category>
+      <dc:subject>Phica</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <description>Blitz nazionale sul caso Phica con perquisizioni anche in Sardegna: 42 decreti della Procura di Roma, due arresti in flagranza e 40 persone denunciate.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.anteprima24.it/wp-content/uploads/2026/12/phica.jpg" alt="Operazione della polizia sul caso Phica (Foto ANSA)" title="Phica, blitz della polizia anche in Sardegna: 42 perquisizioni e due arresti"&gt;&lt;figcaption&gt;Phica, blitz della polizia anche in Sardegna: 42 perquisizioni e due arresti (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Perquisizioni anche in Sardegna nel blitz nazionale della polizia sul caso Phica, la piattaforma finita al centro delle indagini per la pubblicazione di foto di donne senza consenso: 42 decreti eseguiti in tutta Italia, due arresti in flagranza e 40 persone denunciate.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – L'operazione è scattata sabato 12 dicembre 2026, come riportato dall'ANSA. Gli agenti hanno eseguito 42 decreti di perquisizione personale, domiciliare e informatica emessi dalla Procura della Repubblica di Roma nei confronti di altrettanti indagati, a vario titolo, per diffamazione, detenzione e divulgazione di materiale pedopornografico.&lt;/p&gt;
+&lt;h2&gt;Due arresti in flagranza&lt;/h2&gt;
+&lt;p&gt;Nel corso delle operazioni sono stati arrestati in flagranza un 43enne di Reggio Emilia e un 53enne della provincia di Milano, trovati in possesso di una ingente quantità di materiale pedopornografico. Altre 40 persone sono state denunciate in stato di libertà, dopo che nei loro confronti sono emersi diversi elementi nel corso dell'attività investigativa.&lt;/p&gt;
+&lt;h2&gt;Il caso della piattaforma&lt;/h2&gt;
+&lt;p&gt;Phica era il sito, poi chiuso, sul quale venivano pubblicate immagini di donne senza il loro consenso, accompagnate da commenti sessisti. Tra le vittime anche esponenti delle istituzioni, che avevano presentato denuncia. L'inchiesta, coordinata dalla Procura di Roma, ha portato ora al maxi intervento su tutto il territorio nazionale, Sardegna compresa.&lt;/p&gt;
+&lt;p&gt;Gli indagati sono presunti innocenti fino a eventuale condanna definitiva e le accuse dovranno essere verificate nel corso del procedimento.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.anteprima24.it/wp-content/uploads/2026/12/phica.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.anteprima24.it/wp-content/uploads/2026/12/phica.jpg" type="image/jpeg" medium="image">
+        <media:title>Phica, blitz della polizia anche in Sardegna: 42 perquisizioni e due arresti</media:title>
+        <media:description>Phica, blitz della polizia anche in Sardegna: 42 perquisizioni e due arresti (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>phica-piattaforma-sessista-perquisizioni-sardegna</sn:alias>
+      <sn:metadesc>Blitz nazionale sul caso Phica con perquisizioni anche in Sardegna: 42 decreti della Procura di Roma, due arresti in flagranza e 40 persone denunciate.</sn:metadesc>
+      <sn:metakey>Phica, piattaforma sessista, perquisizioni Sardegna, polizia, Procura di Roma, Cagliari</sn:metakey>
+      <sn:tags>Sardegna|Cagliari|polizia|Phica|cronaca</sn:tags>
+      <sn:imageAlt>Operazione della polizia sul caso Phica (Foto ANSA)</sn:imageAlt>
+      <sn:imageTitle>Phica, blitz della polizia anche in Sardegna: 42 perquisizioni e due arresti</sn:imageTitle>
+      <sn:imageCaption>Phica, blitz della polizia anche in Sardegna: 42 perquisizioni e due arresti (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Grazia Deledda, a Cervia il verdetto del pubblico: il Nobel fu vera gloria</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/grazia-deledda-processo-cervia-nobel-vera-gloria.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:grazia-deledda-processo-cervia-nobel-vera-gloria</guid>
+      <pubDate>Sat, 12 Dec 2026 18:53:50 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Grazia Deledda</category>
+      <dc:subject>Grazia Deledda</dc:subject>
+      <category>Nobel</category>
+      <dc:subject>Nobel</dc:subject>
+      <category>Cervia</category>
+      <dc:subject>Cervia</dc:subject>
+      <category>cultura</category>
+      <dc:subject>cultura</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <description>A Cervia il processo teatrale a Grazia Deledda si chiude con il verdetto del pubblico: per la giuria popolare il Nobel alla scrittrice sarda fu vera gloria.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://images.pexels.com/photos/713149/pexels-photo-713149.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Palco teatrale con sipario rosso (foto generica)" title="Grazia Deledda, a Cervia il verdetto del pubblico: il Nobel fu vera gloria"&gt;&lt;figcaption&gt;Grazia Deledda, a Cervia il verdetto del pubblico: il Nobel fu vera gloria (foto generica)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Il pubblico di Cervia ha emesso il suo verdetto: il premio Nobel per la Letteratura assegnato a Grazia Deledda fu vera gloria. Si è chiuso così il processo teatrale dedicato alla scrittrice sarda nel centenario del riconoscimento.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CERVIA&lt;/strong&gt; – La serata si è svolta mercoledì 9 dicembre 2026 al Teatro Comunale, come riportato dall'ANSA, e ha concluso le celebrazioni per i cento anni dall'assegnazione del Nobel alla scrittrice nuorese, cittadina onoraria della Città del Sale. Sul palco, trasformato in un'aula di tribunale, si sono confrontate la giornalista e scrittrice Lia Celi, nei panni dell'accusa, e la saggista Rossana Dedola per la difesa, con la moderazione di Maria Vittoria Fariselli.&lt;/p&gt;
+&lt;h2&gt;Accusa e difesa a confronto&lt;/h2&gt;
+&lt;p&gt;Il dibattito ha ripercorso le controversie che da sempre accompagnano la figura di Deledda: dalle accuse di vicinanza al fascismo ai presunti rapporti opportunistici, fino alla rappresentazione folkloristica e regionale alla quale la sua opera è stata a lungo relegata. Spazio anche alle dinamiche familiari e al rapporto con il marito e agente letterario Palmiro Madesani.&lt;/p&gt;
+&lt;h2&gt;Il voto della giuria popolare&lt;/h2&gt;
+&lt;p&gt;Al termine delle arringhe è stato il pubblico, paletta alla mano, a pronunciare la sentenza sulla legittimità del Nobel assegnato alla prima e tuttora unica italiana a ricevere il riconoscimento per la letteratura. E le celebrazioni non sono finite: nel 2027 Cervia festeggerà i cento anni dalla nomina di Grazia Deledda a cittadina onoraria.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://images.pexels.com/photos/713149/pexels-photo-713149.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" length="0" type="image/jpeg" />
+      <media:content url="https://images.pexels.com/photos/713149/pexels-photo-713149.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" type="image/jpeg" medium="image">
+        <media:title>Grazia Deledda, a Cervia il verdetto del pubblico: il Nobel fu vera gloria</media:title>
+        <media:description>Grazia Deledda, a Cervia il verdetto del pubblico: il Nobel fu vera gloria (foto generica)</media:description>
+      </media:content>
+      <sn:alias>grazia-deledda-processo-cervia-nobel-vera-gloria</sn:alias>
+      <sn:metadesc>A Cervia il processo teatrale a Grazia Deledda si chiude con il verdetto del pubblico: per la giuria popolare il Nobel alla scrittrice sarda fu vera gloria.</sn:metadesc>
+      <sn:metakey>Grazia Deledda, Nobel letteratura, Cervia, processo Deledda, centenario Nobel, Nuoro</sn:metakey>
+      <sn:tags>Grazia Deledda|Nobel|Cervia|cultura|Sardegna</sn:tags>
+      <sn:imageAlt>Palco teatrale con sipario rosso (foto generica)</sn:imageAlt>
+      <sn:imageTitle>Grazia Deledda, a Cervia il verdetto del pubblico: il Nobel fu vera gloria</sn:imageTitle>
+      <sn:imageCaption>Grazia Deledda, a Cervia il verdetto del pubblico: il Nobel fu vera gloria (foto generica)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, applausi per Figlie di maggio: le sigaraie del 1906 conquistano il Lirico</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/figlie-di-maggio-sigaraie-cagliari-opera-lirico.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:figlie-di-maggio-sigaraie-cagliari-opera-lirico</guid>
+      <pubDate>Sat, 12 Dec 2026 18:53:50 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Teatro Lirico</category>
+      <dc:subject>Teatro Lirico</dc:subject>
+      <category>opera lirica</category>
+      <dc:subject>opera lirica</dc:subject>
+      <category>sigaraie</category>
+      <dc:subject>sigaraie</dc:subject>
+      <category>cultura Sardegna</category>
+      <dc:subject>cultura Sardegna</dc:subject>
+      <description>Applausi al Teatro Lirico di Cagliari per Figlie di maggio-Fillas de maju, opera di Cristian Carrara sulle sigaraie protagoniste dei moti del 1906.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://images.pexels.com/photos/4061506/pexels-photo-4061506.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pubblico in teatro durante uno spettacolo (foto generica)" title="Cagliari, applausi per Figlie di maggio: le sigaraie del 1906 conquistano il Lirico"&gt;&lt;figcaption&gt;Cagliari, applausi per Figlie di maggio: le sigaraie del 1906 conquistano il Lirico (foto generica)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Applausi al Teatro Lirico di Cagliari per la prima di Figlie di maggio-Fillas de maju, l'opera di Cristian Carrara che porta in scena le sigaraie cagliaritane protagoniste dei moti del maggio 1906.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – La nuova opera in due atti, commissionata dal Teatro Lirico, ha debuttato venerdì 11 dicembre 2026 in prima esecuzione assoluta, con replica sabato 12 dicembre, come riportato dall'ANSA. È la prima opera lirica interamente ambientata a Cagliari: libretto di Guido Barbieri, soggetto dello stesso Barbieri con lo scrittore Francesco Abate, direzione di Nir Kabaretti e regia di Gianni Marras.&lt;/p&gt;
+&lt;h2&gt;La rivolta del pane del 1906&lt;/h2&gt;
+&lt;p&gt;La vicenda ripercorre le giornate in cui le giovanissime operaie della Regia Manifattura Tabacchi incrociarono le braccia per chiedere pane, dignità e orari di lavoro umani, innescando una rivolta popolare che si estese a tutta la città e venne repressa nel sangue: a Cagliari furono uccisi due giovani lavoratori e centinaia di manifestanti rimasero feriti o arrestati. A raccontare quei fatti è Maria Boi, detta sa rana, interpretata da giovane da Elena Antonini e da anziana da Cristina Melis.&lt;/p&gt;
+&lt;h2&gt;Centoventi anni dopo&lt;/h2&gt;
+&lt;p&gt;Il debutto cade a 120 anni dai moti del 1906 e chiude un percorso di memoria che ha visto la città intitolare alle sigaraie le scalette tra la Manifattura e piazza Ingrao e posare targhe in ricordo dei giovani uccisi. Un modo per restituire a Cagliari una pagina fondamentale e a lungo rimossa della sua storia.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://images.pexels.com/photos/4061506/pexels-photo-4061506.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" length="0" type="image/jpeg" />
+      <media:content url="https://images.pexels.com/photos/4061506/pexels-photo-4061506.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" type="image/jpeg" medium="image">
+        <media:title>Cagliari, applausi per Figlie di maggio: le sigaraie del 1906 conquistano il Lirico</media:title>
+        <media:description>Cagliari, applausi per Figlie di maggio: le sigaraie del 1906 conquistano il Lirico (foto generica)</media:description>
+      </media:content>
+      <sn:alias>figlie-di-maggio-sigaraie-cagliari-opera-lirico</sn:alias>
+      <sn:metadesc>Applausi al Teatro Lirico di Cagliari per Figlie di maggio-Fillas de maju, opera di Cristian Carrara sulle sigaraie protagoniste dei moti del 1906.</sn:metadesc>
+      <sn:metakey>Figlie di maggio, Fillas de maju, sigaraie Cagliari, Teatro Lirico, Cristian Carrara, moti 1906</sn:metakey>
+      <sn:tags>Cagliari|Teatro Lirico|opera lirica|sigaraie|cultura Sardegna</sn:tags>
+      <sn:imageAlt>Pubblico in teatro durante uno spettacolo (foto generica)</sn:imageAlt>
+      <sn:imageTitle>Cagliari, applausi per Figlie di maggio: le sigaraie del 1906 conquistano il Lirico</sn:imageTitle>
+      <sn:imageCaption>Cagliari, applausi per Figlie di maggio: le sigaraie del 1906 conquistano il Lirico (foto generica)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Valutazioni ambientali, nel 2025 via libera nel 63% dei casi: pesano i no all'energia</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/valutazioni-ambientali-via-libera-63-per-cento-2025.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:valutazioni-ambientali-via-libera-63-per-cento-2025</guid>
+      <pubDate>Sat, 12 Dec 2026 18:53:50 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>ambiente</category>
+      <dc:subject>ambiente</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>energia</category>
+      <dc:subject>energia</dc:subject>
+      <category>rinnovabili</category>
+      <dc:subject>rinnovabili</dc:subject>
+      <category>valutazioni ambientali</category>
+      <dc:subject>valutazioni ambientali</dc:subject>
+      <description>Valutazioni ambientali in calo: nel 2025 il via libera è arrivato nel 63% dei casi, con il peso dei no ai nuovi impianti energetici. I dati e il contesto.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://unifab.it/unipress/wp-content/uploads/2026/10/unifab-1-183-unifab-fotovoltaico-1793182173-1024x687.png" alt="Impianto fotovoltaico (Foto ANSA)" title="Valutazioni ambientali, nel 2025 via libera nel 63% dei casi: pesano i no all&amp;#x27;energia"&gt;&lt;figcaption&gt;Valutazioni ambientali, nel 2025 via libera nel 63% dei casi: pesano i no all&amp;#x27;energia (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Cala la quota di opere che ottengono il via libera nelle valutazioni ambientali: nel 2025 le procedure si sono chiuse con esito positivo nel 63% dei casi, con un peso determinante dei no ai nuovi impianti energetici.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – È il dato che emerge dalle procedure di valutazione ambientale, come riportato dall'ANSA. Prima di realizzare determinati tipi di opere, dagli impianti per la produzione di energia alle infrastrutture, è necessaria una valutazione che accerti gli effetti sull'ambiente e la possibilità di evitarli o ridurli: il via libera non è un permesso automatico, ma l'esito di un'istruttoria tecnica.&lt;/p&gt;
+&lt;h2&gt;Il peso dei no ai nuovi impianti&lt;/h2&gt;
+&lt;p&gt;A far scendere la percentuale degli esiti positivi sono soprattutto le bocciature dei progetti di nuovi impianti energetici, tema particolarmente sensibile in Sardegna, dove negli ultimi anni si è acceso un confronto acceso su eolico e fotovoltaico, aree idonee e tutela del paesaggio. Il dato percentuale, da solo, non racconta però tutta la storia: contano anche quanti progetti vengono presentati, la completezza delle domande e le opposizioni locali.&lt;/p&gt;
+&lt;h2&gt;Un equilibrio da trovare&lt;/h2&gt;
+&lt;p&gt;Il calo dei via libera riapre il dibattito sull'equilibrio tra transizione energetica e protezione del territorio: se i no riguardano impianti rinnovabili, possono rallentare il percorso verso gli obiettivi climatici; se servono a fermare progetti impattanti o mal collocati, rappresentano uno strumento di tutela. Serviranno i dati completi e le motivazioni delle singole decisioni per capire la reale portata del fenomeno.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://unifab.it/unipress/wp-content/uploads/2026/10/unifab-1-183-unifab-fotovoltaico-1793182173-1024x687.png" length="0" type="image/jpeg" />
+      <media:content url="https://unifab.it/unipress/wp-content/uploads/2026/10/unifab-1-183-unifab-fotovoltaico-1793182173-1024x687.png" type="image/jpeg" medium="image">
+        <media:title>Valutazioni ambientali, nel 2025 via libera nel 63% dei casi: pesano i no all'energia</media:title>
+        <media:description>Valutazioni ambientali, nel 2025 via libera nel 63% dei casi: pesano i no all'energia (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>valutazioni-ambientali-via-libera-63-per-cento-2025</sn:alias>
+      <sn:metadesc>Valutazioni ambientali in calo: nel 2025 il via libera è arrivato nel 63% dei casi, con il peso dei no ai nuovi impianti energetici. I dati e il contesto.</sn:metadesc>
+      <sn:metakey>valutazioni ambientali, via libera opere, impianti energetici, Sardegna, rinnovabili, VIA</sn:metakey>
+      <sn:tags>ambiente|Sardegna|energia|rinnovabili|valutazioni ambientali</sn:tags>
+      <sn:imageAlt>Impianto fotovoltaico (Foto ANSA)</sn:imageAlt>
+      <sn:imageTitle>Valutazioni ambientali, nel 2025 via libera nel 63% dei casi: pesano i no all'energia</sn:imageTitle>
+      <sn:imageCaption>Valutazioni ambientali, nel 2025 via libera nel 63% dei casi: pesano i no all'energia (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/trame-urbane-sassari-cultura-autobus-atp.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:trame-urbane-sassari-cultura-autobus-atp</guid>
+      <pubDate>Sat, 12 Dec 2026 18:53:50 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sassari</category>
+      <dc:subject>Sassari</dc:subject>
+      <category>ATP</category>
+      <dc:subject>ATP</dc:subject>
+      <category>cultura</category>
+      <dc:subject>cultura</dc:subject>
+      <category>eventi Sardegna</category>
+      <dc:subject>eventi Sardegna</dc:subject>
+      <category>Il Colombre</category>
+      <dc:subject>Il Colombre</dc:subject>
+      <description>A Sassari dal 19 dicembre al 9 gennaio TRAMe urbane porta musica, teatro e narrazioni sugli autobus ATP: nove appuntamenti con artisti under 30.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://i0.wp.com/loftcultura.it/wp-content/uploads/2026/12/20261211_100823.jpg?fit=1000%2C563&amp;ssl=1" alt="Presentazione di TRAMe urbane a Sassari (Foto ANSA)" title="Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre"&gt;&lt;figcaption&gt;Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;A Sassari la cultura sale sull'autobus: dal 19 dicembre 2026 al 9 gennaio 2027 TRAMe urbane porterà musica, teatro, arti visive e narrazioni a bordo dei mezzi del trasporto pubblico cittadino.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;SASSARI&lt;/strong&gt; – Il progetto, ideato dall'associazione Il Colombre e accolto da ATP Sassari, è stato presentato venerdì 11 dicembre nella sede dell'azienda, alla presenza del sindaco Giuseppe Mascia, del presidente ATP Alessandro Zara e del direttore generale Roberto Mura, come riportato dall'ANSA. Il nome gioca sulla consuetudine sassarese di chiamare tram gli autobus.&lt;/p&gt;
+&lt;h2&gt;Nove appuntamenti, artisti under 30&lt;/h2&gt;
+&lt;p&gt;Il programma prevede nove appuntamenti in sei proposte artistiche, tutti affidati ad artisti e artiste sotto i 30 anni: dalla musica dal vivo dei Krasa alle incursioni teatrali di Shedan Theater, da Frammenti di Lello Olivieri al laboratorio di tessitura collettiva di Giuliana Rais, fino al dj set itinerante Disco Tram del 5 gennaio e al tour narrativo sulle storie e leggende di Sassari in chiusura, il 9 gennaio.&lt;/p&gt;
+&lt;h2&gt;Arte fuori dai luoghi consueti&lt;/h2&gt;
+&lt;p&gt;L'obiettivo è sperimentare nuove forme di socialità e partecipazione culturale, portando le espressioni artistiche fuori da teatri e sale da concerto e intercettando anche chi quei luoghi li frequenta poco. Per ATP si tratta di valorizzare la dimensione sociale del trasporto pubblico, riconoscendo nella mobilità collettiva uno strumento di inclusione e accessibilità.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://i0.wp.com/loftcultura.it/wp-content/uploads/2026/12/20261211_100823.jpg?fit=1000%2C563&amp;ssl=1" length="0" type="image/jpeg" />
+      <media:content url="https://i0.wp.com/loftcultura.it/wp-content/uploads/2026/12/20261211_100823.jpg?fit=1000%2C563&amp;ssl=1" type="image/jpeg" medium="image">
+        <media:title>Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre</media:title>
+        <media:description>Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>trame-urbane-sassari-cultura-autobus-atp</sn:alias>
+      <sn:metadesc>A Sassari dal 19 dicembre al 9 gennaio TRAMe urbane porta musica, teatro e narrazioni sugli autobus ATP: nove appuntamenti con artisti under 30.</sn:metadesc>
+      <sn:metakey>TRAMe urbane Sassari, ATP Sassari, Il Colombre, cultura autobus, eventi Sassari dicembre</sn:metakey>
+      <sn:tags>Sassari|ATP|cultura|eventi Sardegna|Il Colombre</sn:tags>
+      <sn:imageAlt>Presentazione di TRAMe urbane a Sassari (Foto ANSA)</sn:imageAlt>
+      <sn:imageTitle>Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre</sn:imageTitle>
+      <sn:imageCaption>Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre (Foto ANSA)</sn:imageCaption>
     </item>
   </channel>
 </rss>
