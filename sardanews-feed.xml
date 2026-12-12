@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:50:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:56:06 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -246,6 +246,170 @@
       <sn:imageAlt>Treno passeggeri in una stazione ferroviaria, immagine generica</sn:imageAlt>
       <sn:imageTitle>Treno veloce Cagliari-Macomer</sn:imageTitle>
       <sn:imageCaption>Un treno in stazione. Foto generica Pexels.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Il Pagante e Black Tie a Golfo Aranci il 20 dicembre, concerto gratuito in Piazza Cossiga</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/il-pagante-black-tie-golfo-aranci-20-dicembre-2026.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:il-pagante-black-tie-golfo-aranci-20-dicembre-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 15:56:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Golfo Aranci</category>
+      <dc:subject>Golfo Aranci</dc:subject>
+      <category>Il Pagante</category>
+      <dc:subject>Il Pagante</dc:subject>
+      <category>Black Tie</category>
+      <dc:subject>Black Tie</dc:subject>
+      <category>concerti Sardegna</category>
+      <dc:subject>concerti Sardegna</dc:subject>
+      <category>Natale 2026</category>
+      <dc:subject>Natale 2026</dc:subject>
+      <category>Gallura</category>
+      <dc:subject>Gallura</dc:subject>
+      <description>Il Pagante e Black Tie in concerto gratuito a Golfo Aranci il 20 dicembre 2026 alle 17.30 in Piazza Cossiga per il calendario natalizio.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1GoBHbvCa4JTYbcNTYEnFLdZoG_H6OGci=w1600" alt="Il Pagante in concerto" title="Il Pagante e Black Tie a Golfo Aranci"&gt;&lt;figcaption&gt;Il Pagante, atteso a Golfo Aranci il 20 dicembre con Black Tie.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Domenica 20 dicembre 2026 alle 17.30, in Piazza Cossiga a Golfo Aranci, concerto gratuito de Il Pagante e Black Tie.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;GOLFO ARANCI&lt;/strong&gt; – La musica dal vivo accende il Natale in Gallura: &lt;strong&gt;Il Pagante&lt;/strong&gt; e &lt;strong&gt;Black Tie&lt;/strong&gt; saranno in concerto &lt;strong&gt;domenica 20 dicembre 2026 alle 17.30&lt;/strong&gt; in &lt;strong&gt;Piazza Cossiga&lt;/strong&gt;, con &lt;strong&gt;ingresso gratuito&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Nel calendario “Golfo Aranci mon amour”&lt;/h2&gt;
+&lt;p&gt;L'appuntamento è organizzato da R&amp;amp;GMusic con il supporto del Comune di Golfo Aranci ed è inserito tra gli eventi del calendario natalizio “Golfo Aranci mon amour”, pensato per animare il paese nelle settimane delle festività.&lt;/p&gt;
+&lt;h2&gt;Un pomeriggio di musica in piazza&lt;/h2&gt;
+&lt;p&gt;Un'occasione per residenti e visitatori di vivere il centro del paese tra musica e atmosfera natalizia, senza biglietto e all'aperto.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1GoBHbvCa4JTYbcNTYEnFLdZoG_H6OGci=w1600" length="167365" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1GoBHbvCa4JTYbcNTYEnFLdZoG_H6OGci=w1600" type="image/jpeg" medium="image">
+        <media:title>Il Pagante e Black Tie a Golfo Aranci</media:title>
+        <media:description>Il Pagante, atteso a Golfo Aranci il 20 dicembre con Black Tie.</media:description>
+      </media:content>
+      <sn:alias>il-pagante-black-tie-golfo-aranci-20-dicembre-2026</sn:alias>
+      <sn:metadesc>Il Pagante e Black Tie in concerto gratuito a Golfo Aranci il 20 dicembre 2026 alle 17.30 in Piazza Cossiga per il calendario natalizio.</sn:metadesc>
+      <sn:metakey>Il Pagante Golfo Aranci, Black Tie concerto, concerti Natale Sardegna, Piazza Cossiga, Gallura eventi</sn:metakey>
+      <sn:tags>Golfo Aranci|Il Pagante|Black Tie|concerti Sardegna|Natale 2026|Gallura</sn:tags>
+      <sn:imageAlt>Il Pagante in concerto</sn:imageAlt>
+      <sn:imageTitle>Il Pagante e Black Tie a Golfo Aranci</sn:imageTitle>
+      <sn:imageCaption>Il Pagante, atteso a Golfo Aranci il 20 dicembre con Black Tie.</sn:imageCaption>
+    </item>
+    <item>
+      <title>M.AI Festival a Cagliari dal 18 al 20 dicembre: 70 corti con intelligenza artificiale</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/mai-festival-cagliari-cinema-intelligenza-artificiale.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:mai-festival-cagliari-cinema-intelligenza-artificiale</guid>
+      <pubDate>Sat, 12 Dec 2026 15:57:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>M.AI Festival</category>
+      <dc:subject>M.AI Festival</dc:subject>
+      <category>cinema</category>
+      <dc:subject>cinema</dc:subject>
+      <category>intelligenza artificiale</category>
+      <dc:subject>intelligenza artificiale</dc:subject>
+      <category>Sa Manifattura</category>
+      <dc:subject>Sa Manifattura</dc:subject>
+      <category>cortometraggi</category>
+      <dc:subject>cortometraggi</dc:subject>
+      <description>M.AI Festival a Cagliari dal 18 al 20 dicembre 2026 a Sa Manifattura: 70 cortometraggi finalisti, ospiti internazionali e sette residenze artistiche.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1eEh1baj19QOUh71uU8UJ5hqhLsfTMNLj=w1600" alt="Grafica del M.AI Festival di Cagliari dedicato al cinema e all&amp;#x27;intelligenza artificiale" title="M.AI Festival Cagliari"&gt;&lt;figcaption&gt;Il M.AI Festival a Sa Manifattura di Cagliari dal 18 al 20 dicembre.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Dal 18 al 20 dicembre 2026 a Sa Manifattura di Cagliari, la prima edizione di M.AI: 70 cortometraggi finalisti che sperimentano con l'intelligenza artificiale.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Arrivano da &lt;strong&gt;104 Paesi&lt;/strong&gt; le &lt;strong&gt;2.896 candidature&lt;/strong&gt; alla prima edizione di &lt;strong&gt;M.AI&lt;/strong&gt;, festival internazionale del cortometraggio dedicato alla sperimentazione con l'intelligenza artificiale. Sono &lt;strong&gt;70 i film finalisti&lt;/strong&gt;, in programma &lt;strong&gt;da venerdì 18 a domenica 20 dicembre 2026&lt;/strong&gt; a &lt;strong&gt;Sa Manifattura&lt;/strong&gt;, con proiezioni, panel e incontri con gli autori fino alla premiazione finale.&lt;/p&gt;
+&lt;h2&gt;Ospiti internazionali&lt;/h2&gt;
+&lt;p&gt;Tra gli ospiti, &lt;strong&gt;Wenhui Lim, in arte Niceaunties&lt;/strong&gt;, artista di Singapore in giuria per sperimentazione e innovazione visiva, e il regista sudcoreano &lt;strong&gt;Roy Oh&lt;/strong&gt;, fondatore di ODDY STUDIO. Il filosofo e artista &lt;strong&gt;Francesco D'Isa&lt;/strong&gt; terrà una lectio su creatività e potere nell'era dell'IA, mentre &lt;strong&gt;Francesca Fini&lt;/strong&gt; presenterà &lt;em&gt;Il gesto impossibile&lt;/em&gt;.&lt;/p&gt;
+&lt;h2&gt;Sette residenze artistiche da gennaio&lt;/h2&gt;
+&lt;p&gt;Durante il festival sarà presentato &lt;strong&gt;AIR&lt;/strong&gt;, programma di residenze promosso da Arttificio con il supporto della Fondazione di Sardegna: da &lt;strong&gt;gennaio 2027&lt;/strong&gt; partiranno &lt;strong&gt;sette residenze interamente retribuite&lt;/strong&gt; per opere inedite realizzate con l'intelligenza artificiale, dando continuità in Sardegna agli scambi avviati durante la manifestazione.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1eEh1baj19QOUh71uU8UJ5hqhLsfTMNLj=w1600" length="165060" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1eEh1baj19QOUh71uU8UJ5hqhLsfTMNLj=w1600" type="image/jpeg" medium="image">
+        <media:title>M.AI Festival Cagliari</media:title>
+        <media:description>Il M.AI Festival a Sa Manifattura di Cagliari dal 18 al 20 dicembre.</media:description>
+      </media:content>
+      <sn:alias>mai-festival-cagliari-cinema-intelligenza-artificiale</sn:alias>
+      <sn:metadesc>M.AI Festival a Cagliari dal 18 al 20 dicembre 2026 a Sa Manifattura: 70 cortometraggi finalisti, ospiti internazionali e sette residenze artistiche.</sn:metadesc>
+      <sn:metakey>M.AI Festival Cagliari, cinema intelligenza artificiale, Sa Manifattura, cortometraggi IA, residenze artistiche Sardegna</sn:metakey>
+      <sn:tags>Cagliari|M.AI Festival|cinema|intelligenza artificiale|Sa Manifattura|cortometraggi</sn:tags>
+      <sn:imageAlt>Grafica del M.AI Festival di Cagliari dedicato al cinema e all'intelligenza artificiale</sn:imageAlt>
+      <sn:imageTitle>M.AI Festival Cagliari</sn:imageTitle>
+      <sn:imageCaption>Il M.AI Festival a Sa Manifattura di Cagliari dal 18 al 20 dicembre.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Lanusei, riaprono UTIC e degenza di Cardiologia: conferenza stampa il 16 dicembre</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/lanusei-riapertura-utic-cardiologia-ospedale-mercede.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:lanusei-riapertura-utic-cardiologia-ospedale-mercede</guid>
+      <pubDate>Sat, 12 Dec 2026 15:58:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Lanusei</category>
+      <dc:subject>Lanusei</dc:subject>
+      <category>ASL Ogliastra</category>
+      <dc:subject>ASL Ogliastra</dc:subject>
+      <category>Cardiologia</category>
+      <dc:subject>Cardiologia</dc:subject>
+      <category>UTIC</category>
+      <dc:subject>UTIC</dc:subject>
+      <category>ospedale Mercede</category>
+      <dc:subject>ospedale Mercede</dc:subject>
+      <category>sanità Sardegna</category>
+      <dc:subject>sanità Sardegna</dc:subject>
+      <description>A Lanusei riaprono UTIC e degenza di Cardiologia dell'ospedale Nostra Signora della Mercede: conferenza stampa ASL Ogliastra il 16 dicembre alle 11.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1HV3ucPz6S7AE0UyAF79hS8N0WgYQVAsw=w1600" alt="Monitor per il controllo del battito cardiaco in ospedale, immagine generica" title="UTIC e Cardiologia a Lanusei"&gt;&lt;figcaption&gt;Monitor cardiaco in un reparto ospedaliero. Foto generica Pexels.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Riaprono a Lanusei l'Unità di terapia intensiva coronarica e la degenza ordinaria di Cardiologia dell'ospedale Nostra Signora della Mercede.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LANUSEI&lt;/strong&gt; – Tornano operative l'&lt;strong&gt;Unità di terapia intensiva coronarica (UTIC)&lt;/strong&gt; e la &lt;strong&gt;degenza ordinaria del reparto di Cardiologia&lt;/strong&gt; dell'ospedale &lt;strong&gt;Nostra Signora della Mercede&lt;/strong&gt; di Lanusei, punto di riferimento sanitario per l'Ogliastra.&lt;/p&gt;
+&lt;h2&gt;Conferenza stampa il 16 dicembre&lt;/h2&gt;
+&lt;p&gt;L'ASL Ogliastra presenta la riapertura in conferenza stampa &lt;strong&gt;mercoledì 16 dicembre 2026 alle 11&lt;/strong&gt;, nella direzione del presidio ospedaliero in via dottor Giuseppe Pilia, con il direttore generale &lt;strong&gt;Andrea Fabbo&lt;/strong&gt;, il direttore sanitario &lt;strong&gt;Nicola Vargas&lt;/strong&gt; e la direttrice della struttura di Cardiologia e UTIC &lt;strong&gt;Simonetta Bonano&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Un presidio chiave per l'Ogliastra&lt;/h2&gt;
+&lt;p&gt;La riattivazione dei posti di terapia intensiva coronarica e della degenza cardiologica rafforza l'assistenza ai pazienti cardiopatici del territorio, riducendo la necessità di trasferimenti verso altri ospedali dell'Isola.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1HV3ucPz6S7AE0UyAF79hS8N0WgYQVAsw=w1600" length="100040" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1HV3ucPz6S7AE0UyAF79hS8N0WgYQVAsw=w1600" type="image/jpeg" medium="image">
+        <media:title>UTIC e Cardiologia a Lanusei</media:title>
+        <media:description>Monitor cardiaco in un reparto ospedaliero. Foto generica Pexels.</media:description>
+      </media:content>
+      <sn:alias>lanusei-riapertura-utic-cardiologia-ospedale-mercede</sn:alias>
+      <sn:metadesc>A Lanusei riaprono UTIC e degenza di Cardiologia dell'ospedale Nostra Signora della Mercede: conferenza stampa ASL Ogliastra il 16 dicembre alle 11.</sn:metadesc>
+      <sn:metakey>UTIC Lanusei, Cardiologia ospedale Mercede, ASL Ogliastra, sanità Ogliastra, riapertura reparto</sn:metakey>
+      <sn:tags>Lanusei|ASL Ogliastra|Cardiologia|UTIC|ospedale Mercede|sanità Sardegna</sn:tags>
+      <sn:imageAlt>Monitor per il controllo del battito cardiaco in ospedale, immagine generica</sn:imageAlt>
+      <sn:imageTitle>UTIC e Cardiologia a Lanusei</sn:imageTitle>
+      <sn:imageCaption>Monitor cardiaco in un reparto ospedaliero. Foto generica Pexels.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Presepe 2026 a Nuoro, statuina su IA e talento umano consegnata al vescovo Mura</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/presepe-2026-nuoro-statuina-vescovo-mura-confartigianato-coldiretti.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:presepe-2026-nuoro-statuina-vescovo-mura-confartigianato-coldiretti</guid>
+      <pubDate>Sat, 12 Dec 2026 15:59:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Nuoro</category>
+      <dc:subject>Nuoro</dc:subject>
+      <category>Presepe 2026</category>
+      <dc:subject>Presepe 2026</dc:subject>
+      <category>Confartigianato</category>
+      <dc:subject>Confartigianato</dc:subject>
+      <category>Coldiretti</category>
+      <dc:subject>Coldiretti</dc:subject>
+      <category>vescovo Mura</category>
+      <dc:subject>vescovo Mura</dc:subject>
+      <category>Natale Sardegna</category>
+      <dc:subject>Natale Sardegna</dc:subject>
+      <description>A Nuoro Confartigianato e Coldiretti hanno consegnato al vescovo Antonello Mura la statuina del Presepe 2026 dedicata a intelligenza artificiale e talento umano.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1meLjZua5ZNkIz0fQIfu_4unG85bbk3HH=w1600" alt="Consegna della statuina del Presepe 2026 al vescovo di Nuoro Antonello Mura" title="Presepe 2026 a Nuoro"&gt;&lt;figcaption&gt;La consegna della statuina del Presepe 2026 al vescovo Antonello Mura a Nuoro.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Confartigianato e Coldiretti Nuoro-Ogliastra hanno consegnato al vescovo Antonello Mura la statuina del Presepe 2026, dedicata a intelligenza artificiale e talento umano.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;NUORO&lt;/strong&gt; – Per il &lt;strong&gt;settimo anno consecutivo&lt;/strong&gt;, &lt;strong&gt;Confartigianato Nuoro-Ogliastra&lt;/strong&gt; e &lt;strong&gt;Coldiretti Nuoro Ogliastra&lt;/strong&gt; hanno consegnato a &lt;strong&gt;Monsignor Antonello Mura&lt;/strong&gt;, vescovo delle diocesi di Nuoro e Lanusei, la tradizionale statuina presepiale. Quest'anno l'opera rappresenta il dialogo tra &lt;strong&gt;intelligenza artificiale e talento umano&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Tradizione e innovazione&lt;/h2&gt;
+&lt;p&gt;La statuina, realizzata dal maestro presepista &lt;strong&gt;Raffaele Scuotto&lt;/strong&gt; della bottega “La Scarabattola” di Napoli, unisce simbolicamente tradizione e innovazione: l'IA può supportare i processi produttivi, ma è il sapere artigiano a dare significato, qualità e unicità al lavoro. Negli anni scorsi il tema è stato la solidarietà nel Covid, l'innovazione digitale, la sostenibilità, la formazione, la qualità del cibo e la sicurezza sul lavoro.&lt;/p&gt;
+&lt;h2&gt;Il grazie del vescovo&lt;/h2&gt;
+&lt;p&gt;Il vescovo Mura ha espresso apprezzamento per un gesto che unisce la tradizione presepiale al lavoro quotidiano delle imprese del territorio, sottolineando l'importanza di una tecnologia al servizio della persona.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1meLjZua5ZNkIz0fQIfu_4unG85bbk3HH=w1600" length="289413" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1meLjZua5ZNkIz0fQIfu_4unG85bbk3HH=w1600" type="image/jpeg" medium="image">
+        <media:title>Presepe 2026 a Nuoro</media:title>
+        <media:description>La consegna della statuina del Presepe 2026 al vescovo Antonello Mura a Nuoro.</media:description>
+      </media:content>
+      <sn:alias>presepe-2026-nuoro-statuina-vescovo-mura-confartigianato-coldiretti</sn:alias>
+      <sn:metadesc>A Nuoro Confartigianato e Coldiretti hanno consegnato al vescovo Antonello Mura la statuina del Presepe 2026 dedicata a intelligenza artificiale e talento umano.</sn:metadesc>
+      <sn:metakey>Presepe 2026 Nuoro, statuina vescovo Mura, Confartigianato Nuoro Ogliastra, Coldiretti, intelligenza artificiale talento umano</sn:metakey>
+      <sn:tags>Nuoro|Presepe 2026|Confartigianato|Coldiretti|vescovo Mura|Natale Sardegna</sn:tags>
+      <sn:imageAlt>Consegna della statuina del Presepe 2026 al vescovo di Nuoro Antonello Mura</sn:imageAlt>
+      <sn:imageTitle>Presepe 2026 a Nuoro</sn:imageTitle>
+      <sn:imageCaption>La consegna della statuina del Presepe 2026 al vescovo Antonello Mura a Nuoro.</sn:imageCaption>
     </item>
   </channel>
 </rss>
