@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:53:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:06:10 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -378,6 +378,46 @@
       <sn:imageAlt>Presentazione di TRAMe urbane a Sassari (Foto ANSA)</sn:imageAlt>
       <sn:imageTitle>Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre</sn:imageTitle>
       <sn:imageCaption>Sassari, con TRAMe urbane la cultura sale sugli autobus dal 19 dicembre (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Carbonia, arrestato un 31enne per spaccio di hashish: obbligo di firma</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/carbonia-arresto-31enne-spaccio-hashish.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:carbonia-arresto-31enne-spaccio-hashish</guid>
+      <pubDate>Sun, 13 Dec 2026 00:06:10 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Carbonia</category>
+      <dc:subject>Carbonia</dc:subject>
+      <category>Polizia</category>
+      <dc:subject>Polizia</dc:subject>
+      <category>spaccio</category>
+      <dc:subject>spaccio</dc:subject>
+      <category>hashish</category>
+      <dc:subject>hashish</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Carbonia, 31enne arrestato per spaccio: la Polizia trova hashish, materiale per le dosi e contanti. Il giudice convalida l'arresto e dispone l'obbligo di firma.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://images.pexels.com/photos/923681/pexels-photo-923681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Controllo di polizia in città (foto generica)" title="Carbonia, arrestato un 31enne per spaccio di hashish"&gt;&lt;figcaption&gt;Carbonia, arrestato un 31enne per spaccio di hashish (foto generica)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CARBONIA.&lt;/strong&gt; Un controllo di routine si è trasformato in un arresto per droga: la Polizia ha fermato un &lt;strong&gt;31enne&lt;/strong&gt; con l'accusa di &lt;strong&gt;detenzione ai fini di spaccio&lt;/strong&gt;. L'uomo, già noto alle forze dell'ordine, è stato trovato in casa con hashish, materiale per confezionare le dosi e denaro contante. Per lui il giudice ha convalidato l'arresto disponendo l'obbligo di firma.&lt;/p&gt;
+&lt;h2&gt;Il controllo della Volante&lt;/h2&gt;
+&lt;p&gt;Tutto è iniziato venerdì sera, durante un servizio di pattugliamento del territorio. Gli agenti della Squadra Volanti del Commissariato hanno notato un uomo allontanarsi in fretta da un appartamento e lo hanno fermato per un controllo. L'uomo ha consegnato spontaneamente una dose di stupefacente, raccontando di averla appena acquistata da una persona che abitava in quella palazzina.&lt;/p&gt;
+&lt;p&gt;Le indicazioni hanno permesso ai poliziotti di risalire al presunto venditore. Raggiunta l'abitazione del 31enne, gli agenti hanno avvertito un forte odore riconducibile a sostanze stupefacenti. Alla vista della pattuglia il giovane, dapprima agitato, ha ammesso di detenere droga e ha consegnato spontaneamente &lt;strong&gt;25,5 grammi di hashish&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Perquisizione e convalida&lt;/h2&gt;
+&lt;p&gt;A quel punto è scattata la perquisizione personale e dell'abitazione, che ha portato al rinvenimento di altro stupefacente, di materiale utilizzato per il confezionamento delle dosi e di banconote di vario taglio, ritenute il provento dell'attività di spaccio.&lt;/p&gt;
+&lt;p&gt;Gli elementi raccolti dagli agenti sono stati trasmessi all'autorità giudiziaria. Nella mattinata di sabato si è svolta l'udienza per direttissima: il giudice per le indagini preliminari ha convalidato l'arresto e ha applicato nei confronti del 31enne la misura dell'obbligo di firma. Resta ferma, come in ogni procedimento, la presunzione di innocenza fino a sentenza definitiva.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://images.pexels.com/photos/923681/pexels-photo-923681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" length="0" type="image/jpeg" />
+      <media:content url="https://images.pexels.com/photos/923681/pexels-photo-923681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" type="image/jpeg" medium="image">
+        <media:title>Carbonia, arrestato un 31enne per spaccio di hashish</media:title>
+        <media:description>Carbonia, arrestato un 31enne per spaccio di hashish (foto generica)</media:description>
+      </media:content>
+      <sn:alias>carbonia-arresto-31enne-spaccio-hashish</sn:alias>
+      <sn:metadesc>Carbonia, 31enne arrestato per spaccio: la Polizia trova hashish, materiale per le dosi e contanti. Il giudice convalida l'arresto e dispone l'obbligo di firma.</sn:metadesc>
+      <sn:metakey>Carbonia arresto spaccio, hashish Carbonia, Polizia Carbonia, Commissariato Carbonia, obbligo di firma</sn:metakey>
+      <sn:tags>Carbonia|Polizia|spaccio|hashish|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Controllo di polizia in città (foto generica)</sn:imageAlt>
+      <sn:imageTitle>Carbonia, arrestato un 31enne per spaccio di hashish</sn:imageTitle>
+      <sn:imageCaption>Carbonia, arrestato un 31enne per spaccio di hashish (foto generica)</sn:imageCaption>
     </item>
   </channel>
 </rss>
