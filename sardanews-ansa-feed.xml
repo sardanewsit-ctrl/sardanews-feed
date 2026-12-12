@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:23:01 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -542,6 +542,47 @@
       <sn:imageAlt>Pattuglia dei Carabinieri ad Alghero</sn:imageAlt>
       <sn:imageTitle>Alghero, arrestato 22enne dopo la fuga all'alt dei Carabinieri</sn:imageTitle>
       <sn:imageCaption>Alghero, arrestato 22enne dopo la fuga all'alt dei Carabinieri</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sassari, Capodanno sicuro: controlli sui fuochi d'artificio in tutta la provincia</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sassari-capodanno-controlli-fuochi-artificio-questura.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sassari-capodanno-controlli-fuochi-artificio-questura</guid>
+      <pubDate>Sun, 13 Dec 2026 00:25:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sassari</category>
+      <dc:subject>Sassari</dc:subject>
+      <category>Capodanno</category>
+      <dc:subject>Capodanno</dc:subject>
+      <category>fuochi d'artificio</category>
+      <dc:subject>fuochi d'artificio</dc:subject>
+      <category>Questura</category>
+      <dc:subject>Questura</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Sassari, controlli della Questura sui fuochi d'artificio per Capodanno in tutta la provincia: categorie, regole di vendita e rischi dei botti illegali.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1TMDrz4R1MMgxw9qz0tOfGCWCZFsazBIR=w1600" alt="Controlli della Polizia di Stato di Sassari sui botti di Capodanno" title="Sassari, controlli sui fuochi d&amp;#x27;artificio per Capodanno"&gt;&lt;figcaption&gt;Sassari, controlli sui fuochi d&amp;#x27;artificio per Capodanno&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SASSARI.&lt;/strong&gt; Con l'avvicinarsi di Capodanno scatta in tutta la provincia la stretta sui &lt;strong&gt;fuochi d'artificio illegali&lt;/strong&gt;. La Questura di Sassari ha intensificato i controlli per prevenire incidenti e contrastare il commercio di materiale esplodente fuori dalle regole: verifiche in corso su rivenditori, autorizzazioni e modalità di conservazione dei prodotti in vendita.&lt;/p&gt;
+&lt;h2&gt;Verifiche in tutta la provincia&lt;/h2&gt;
+&lt;p&gt;Gli agenti della Squadra di Polizia Amministrativa della Questura e dei Commissariati stanno controllando la regolarità degli artifici esposti e venduti, il possesso delle autorizzazioni necessarie e il rispetto delle norme su conservazione e commercializzazione. L'obiettivo è intercettare prodotti artigianali, modificati o privi dei requisiti di legge prima che finiscano nelle mani di chi li userà la notte di San Silvestro.&lt;/p&gt;
+&lt;p&gt;Nei giorni scorsi, a &lt;strong&gt;Porto Cervo&lt;/strong&gt;, un giovane è stato arrestato per nove bombe carta nascoste in casa, con il padre denunciato: un episodio che conferma quanto il fenomeno degli esplosivi illegali resti concreto anche in Gallura e perché i controlli preventivi siano stati rafforzati.&lt;/p&gt;
+&lt;h2&gt;Le categorie e chi può acquistare&lt;/h2&gt;
+&lt;p&gt;Le regole cambiano in base alla categoria del prodotto. La &lt;strong&gt;F1&lt;/strong&gt;, a rischio e rumorosità trascurabili, è vendibile dai 14 anni. La &lt;strong&gt;F2&lt;/strong&gt;, da usare all'aperto, è riservata ai maggiorenni con documento. La &lt;strong&gt;F3&lt;/strong&gt; richiede, oltre alla maggiore età, porto d'armi o nulla osta del Questore. La &lt;strong&gt;F4&lt;/strong&gt;, la più pericolosa, è destinata solo a pirotecnici abilitati e vietata al pubblico indistinto.&lt;/p&gt;
+&lt;p&gt;Tutti i fuochi devono riportare etichettatura regolare e &lt;strong&gt;marcatura CE&lt;/strong&gt;. È vietata la vendita di prodotti artigianali, modificati o privi delle indicazioni di sicurezza: un artificio illegale o manomesso può trasformarsi in un serio pericolo per chi lo utilizza e per chi si trova nelle vicinanze.&lt;/p&gt;
+&lt;p&gt;La Questura invita ad acquistare soltanto presso rivenditori autorizzati, evitando prodotti di dubbia provenienza. Prima dell'uso occorre controllare integrità e istruzioni in italiano, non modificare mai gli artifici, usarli all'aperto a distanza di sicurezza e non riaccendere mai un fuoco che non si è acceso.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1TMDrz4R1MMgxw9qz0tOfGCWCZFsazBIR=w1600" length="73630" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1TMDrz4R1MMgxw9qz0tOfGCWCZFsazBIR=w1600" type="image/jpeg" medium="image">
+        <media:title>Sassari, controlli sui fuochi d'artificio per Capodanno</media:title>
+        <media:description>Sassari, controlli sui fuochi d'artificio per Capodanno</media:description>
+      </media:content>
+      <sn:alias>sassari-capodanno-controlli-fuochi-artificio-questura</sn:alias>
+      <sn:metadesc>Sassari, controlli della Questura sui fuochi d'artificio per Capodanno in tutta la provincia: categorie, regole di vendita e rischi dei botti illegali.</sn:metadesc>
+      <sn:metakey>Sassari controlli fuochi artificio, Capodanno botti illegali, Questura Sassari, fuochi artificio categorie, Porto Cervo bombe carta</sn:metakey>
+      <sn:tags>Sassari|Capodanno|fuochi d'artificio|Questura|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Controlli della Polizia di Stato di Sassari sui botti di Capodanno</sn:imageAlt>
+      <sn:imageTitle>Sassari, controlli sui fuochi d'artificio per Capodanno</sn:imageTitle>
+      <sn:imageCaption>Sassari, controlli sui fuochi d'artificio per Capodanno</sn:imageCaption>
     </item>
   </channel>
 </rss>
