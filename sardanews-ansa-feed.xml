@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 13 Dec 2026 14:45:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:39:11 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -801,6 +801,51 @@
       <sn:imageAlt>Babbo Natale distribuisce regali ai bambini durante la festa al Caip di Abbasanta</sn:imageAlt>
       <sn:imageTitle>Abbasanta, Babbo Natale 2026 al Caip</sn:imageTitle>
       <sn:imageCaption>Abbasanta, Babbo Natale consegna i doni ai bambini durante la festa organizzata al Caip</sn:imageCaption>
+    </item>
+    <item>
+      <title>Nuoro, Radio Barbagia compie 50 anni: mostra sulle radio libere aperta fino al 22 dicembre</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/radio-barbagia-50-anni-nuoro-mostra-radio-libere.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:radio-barbagia-50-anni-nuoro-mostra-radio-libere</guid>
+      <pubDate>Sun, 13 Dec 2026 20:40:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Nuoro</category>
+      <dc:subject>Nuoro</dc:subject>
+      <category>Radio Barbagia</category>
+      <dc:subject>Radio Barbagia</dc:subject>
+      <category>radio libere</category>
+      <dc:subject>radio libere</dc:subject>
+      <category>mostre in Sardegna</category>
+      <dc:subject>mostre in Sardegna</dc:subject>
+      <category>Diocesi di Nuoro</category>
+      <dc:subject>Diocesi di Nuoro</dc:subject>
+      <category>Barbagia</category>
+      <dc:subject>Barbagia</dc:subject>
+      <category>cultura in Sardegna</category>
+      <dc:subject>cultura in Sardegna</dc:subject>
+      <description>Nuoro celebra i 50 anni di Radio Barbagia con una mostra dedicata alle radio libere nella Sala San Giovanni Paolo II, aperta fino al 22 dicembre.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.diocesidinuoro.it/wp-content/uploads/sites/2/2026/11/RAdio-50-800x1218.jpeg" alt="Locandina della mostra per i 50 anni di Radio Barbagia a Nuoro" title="Nuoro, i 50 anni di Radio Barbagia"&gt;&lt;figcaption&gt;Nuoro, la locandina della mostra dedicata ai 50 anni di Radio Barbagia e alla storia delle radio libere&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Radio Barbagia compie 50 anni e Nuoro celebra il mezzo secolo dell'emittente diocesana con una mostra dedicata alla stagione delle radio libere, aperta fino a martedì 22 dicembre 2026.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;NUORO&lt;/strong&gt; – Cinquant'anni di voci, notizie e vita di comunità raccontati attraverso un'esposizione che, come riportato dall'ANSA, è l'unica del suo genere in Sardegna. La mostra per i &lt;strong&gt;50 anni di Radio Barbagia&lt;/strong&gt; è ospitata nella &lt;strong&gt;Sala San Giovanni Paolo II, in piazza Vittorio Emanuele a Nuoro&lt;/strong&gt;, dove è stata inaugurata lunedì 30 novembre alle ore 17.&lt;/p&gt;
+&lt;h2&gt;Orari di apertura fino al 22 dicembre&lt;/h2&gt;
+&lt;p&gt;L'esposizione è visitabile &lt;strong&gt;dal 1° al 22 dicembre 2026, ogni giorno dalle 10 alle 13 e dalle 17 alle 19.30&lt;/strong&gt;. Restano quindi ancora alcuni giorni per chi vuole ripercorrere la storia di una delle emittenti più longeve del centro Sardegna e, insieme, quella di un'intera epoca della comunicazione locale: quella in cui le &lt;strong&gt;radio libere&lt;/strong&gt; portarono microfoni, musica e informazione di prossimità in paesi e città dell'isola.&lt;/p&gt;
+&lt;p&gt;Per Nuoro e per la Barbagia, la ricorrenza ha un valore che va oltre l'anniversario di una singola emittente. In mezzo secolo, la radio locale ha accompagnato generazioni di ascoltatori, dando spazio alle cronache del territorio, alle tradizioni, alla lingua e alla vita delle comunità barbaricine, in un rapporto quotidiano con il pubblico che i nuovi media non hanno cancellato.&lt;/p&gt;
+&lt;h2&gt;Una storia lunga mezzo secolo&lt;/h2&gt;
+&lt;p&gt;Radio Barbagia, &lt;strong&gt;emittente della Diocesi di Nuoro&lt;/strong&gt;, festeggia dunque un traguardo che poche radio locali sarde possono vantare. I suoi cinquant'anni attraversano l'intera parabola della radiofonia privata italiana: dagli anni Settanta delle prime frequenze libere fino all'era digitale, tra streaming, social e nuovi modi di ascoltare, senza perdere il legame con il territorio da cui trasmette.&lt;/p&gt;
+&lt;p&gt;La mostra nuorese diventa così anche un'occasione per riflettere sul ruolo dell'informazione locale in Sardegna e sul valore degli archivi sonori e della memoria collettiva custoditi dalle emittenti del territorio. Per visitatori e appassionati, l'appuntamento è nella Sala San Giovanni Paolo II di piazza Vittorio Emanuele, con ingresso negli orari di apertura mattutini e pomeridiani fino al &lt;strong&gt;22 dicembre 2026&lt;/strong&gt;.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.diocesidinuoro.it/wp-content/uploads/sites/2/2026/11/RAdio-50-800x1218.jpeg" length="0" type="image/jpeg" />
+      <media:content url="https://www.diocesidinuoro.it/wp-content/uploads/sites/2/2026/11/RAdio-50-800x1218.jpeg" type="image/jpeg" medium="image">
+        <media:title>Nuoro, i 50 anni di Radio Barbagia</media:title>
+        <media:description>Nuoro, la locandina della mostra dedicata ai 50 anni di Radio Barbagia e alla storia delle radio libere</media:description>
+      </media:content>
+      <sn:alias>radio-barbagia-50-anni-nuoro-mostra-radio-libere</sn:alias>
+      <sn:metadesc>Nuoro celebra i 50 anni di Radio Barbagia con una mostra dedicata alle radio libere nella Sala San Giovanni Paolo II, aperta fino al 22 dicembre.</sn:metadesc>
+      <sn:metakey>Radio Barbagia Nuoro, 50 anni Radio Barbagia, mostra radio libere Nuoro, Sala San Giovanni Paolo II Nuoro, radio diocesana Nuoro, Barbagia cultura</sn:metakey>
+      <sn:tags>Nuoro|Radio Barbagia|radio libere|mostre in Sardegna|Diocesi di Nuoro|Barbagia|cultura in Sardegna</sn:tags>
+      <sn:imageAlt>Locandina della mostra per i 50 anni di Radio Barbagia a Nuoro</sn:imageAlt>
+      <sn:imageTitle>Nuoro, i 50 anni di Radio Barbagia</sn:imageTitle>
+      <sn:imageCaption>Nuoro, la locandina della mostra dedicata ai 50 anni di Radio Barbagia e alla storia delle radio libere</sn:imageCaption>
     </item>
   </channel>
 </rss>
