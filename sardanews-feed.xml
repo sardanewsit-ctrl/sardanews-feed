@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:49:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:27:28 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -980,6 +980,55 @@
       <sn:imageAlt>Controller PlayStation 5 DualSense sulla console, immagine generica</sn:imageAlt>
       <sn:imageTitle>GTA 6 su PS5, quanto costa gioco e console</sn:imageTitle>
       <sn:imageCaption>PlayStation 5 con controller DualSense. Foto generica Pexels.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Quartucciu, collega la mail a Muse e va in panico: «Mi rubano i soldi?» Ecco come funziona davvero</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/quartucciu-muse-mail-panico-soldi.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:quartucciu-muse-mail-panico-soldi</guid>
+      <pubDate>Sun, 13 Dec 2026 23:27:28 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Quartucciu</category>
+      <dc:subject>Quartucciu</dc:subject>
+      <category>Muse</category>
+      <dc:subject>Muse</dc:subject>
+      <category>Meta</category>
+      <dc:subject>Meta</dc:subject>
+      <category>intelligenza artificiale</category>
+      <dc:subject>intelligenza artificiale</dc:subject>
+      <category>sicurezza online</category>
+      <dc:subject>sicurezza online</dc:subject>
+      <category>tecnologia</category>
+      <dc:subject>tecnologia</dc:subject>
+      <description>Quartucciu, 45enne in panico dopo aver collegato la mail a Muse: come funziona l'assistente Meta, i permessi e come scollegare tutto in sicurezza.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1PvTQzj9Z6-mwp-0fo3L7EpgGugdMo4Fv=w1600" alt="Uomo preoccupato guarda lo smartphone, immagine generica" title="Quartucciu, panico dopo aver collegato la mail a Muse"&gt;&lt;figcaption&gt;Un uomo guarda preoccupato lo smartphone. Foto generica Pexels.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;QUARTUCCIU&lt;/strong&gt; – «Ho collegato la mia mail e ora non riesco più a scollegarla. Mi possono rubare i soldi?» È la domanda, scritta di getto e con più di un errore di battitura, arrivata alla nostra redazione da un lettore sardo di &lt;strong&gt;45 anni, di Quartucciu&lt;/strong&gt;, che si è iscritto a &lt;strong&gt;Muse&lt;/strong&gt;, l'assistente personale di intelligenza artificiale di Meta, e dopo aver collegato la posta elettronica è entrato nel panico.&lt;/p&gt;
+&lt;p&gt;Niente di cui vergognarsi: quando un servizio chiede l'accesso alla mail, la prima reazione di molti è proprio la diffidenza. La buona notizia è che collegare una casella di posta a Muse &lt;strong&gt;non significa consegnare le chiavi del conto in banca&lt;/strong&gt;, e che il collegamento si può revocare. Ecco come funziona, spiegato senza tecnicismi.&lt;/p&gt;
+&lt;h2&gt;Che cos'è Muse e perché chiede la mail&lt;/h2&gt;
+&lt;p&gt;Muse è un &lt;strong&gt;agente personale di Meta&lt;/strong&gt;: ogni utente ha il proprio assistente, con cui parla in chat da app o da sito, e può chiedergli di cercare informazioni, scrivere testi, organizzare impegni o svolgere attività online. Collegare servizi come Gmail è facoltativo e serve a fargli fare cose concrete: per esempio cercare un messaggio, riassumere le mail importanti o preparare una risposta.&lt;/p&gt;
+&lt;p&gt;Il collegamento avviene tramite il sistema di autorizzazione del fornitore, come Google: l'utente accede con le proprie credenziali sulla pagina ufficiale e concede permessi specifici. Muse non riceve la password della mail e non può usarla per entrare dove vuole. Inoltre, nelle impostazioni è possibile limitare le singole azioni: per esempio consentire la lettura dei messaggi e negare l'invio.&lt;/p&gt;
+&lt;h2&gt;Possono rubarmi i soldi dalla mail collegata?&lt;/h2&gt;
+&lt;p&gt;La mail, da sola, non è un conto corrente. Collegarla non dà accesso a banca, carta di credito o PayPal, che sono servizi separati e richiedono le loro credenziali. Per gli acquisti, Muse usa un portafoglio dedicato e &lt;strong&gt;ogni pagamento richiede un'approvazione esplicita dell'utente&lt;/strong&gt;: senza il suo sì, la spesa non parte. Anche invii di email e pubblicazioni passano in genere da una scheda di approvazione, così l'utente vede cosa sta per succedere e può rifiutare.&lt;/p&gt;
+&lt;p&gt;Le password dei siti, quando vengono salvate, finiscono in un archivio sicuro separato: l'assistente può usarle per accedere con il permesso dell'utente, ma &lt;strong&gt;non può vederle né leggerle&lt;/strong&gt;. E tutto ciò che Muse fa resta registrato nelle sezioni Attività e Approvazioni dell'app, consultabili in qualsiasi momento.&lt;/p&gt;
+&lt;p&gt;Il vero pericolo, semmai, sono le truffe che imitano i servizi veri: messaggi che chiedono password, codici di verifica o dati della carta in chat o via email. Quelle informazioni non vanno mai condivise, con Muse o con chiunque altro. Se una richiesta sembra strana, la regola è semplice: fermarsi, non cliccare e verificare dall'app o dal sito ufficiale.&lt;/p&gt;
+&lt;h2&gt;Come scollegare la mail da Muse&lt;/h2&gt;
+&lt;p&gt;Chi cambia idea può revocare tutto in pochi passaggi. Nell'app Muse si entra nelle &lt;strong&gt;Impostazioni&lt;/strong&gt;, poi nella sezione &lt;strong&gt;Connettori&lt;/strong&gt;, si sceglie il servizio collegato, per esempio Gmail, e si usa l'opzione di disconnessione: i permessi vengono rimossi e Muse non può più accedere alla casella. Dalla stessa area si possono anche ridurre i permessi senza scollegare del tutto, lasciando per esempio solo la lettura.&lt;/p&gt;
+&lt;p&gt;Per una doppia sicurezza, si può revocare l'accesso anche dal lato Google, nella sezione del proprio account dedicata alle app e ai servizi di terze parti collegati. Fatto questo, il collegamento è chiuso da entrambi i lati. Resta distinto l'eventuale abbonamento a Muse: scollegare la mail non lo annulla, e annullare l'abbonamento non scollega la mail. Sono due cose separate.&lt;/p&gt;
+&lt;h2&gt;La regola per non finire nel panico&lt;/h2&gt;
+&lt;p&gt;Al nostro lettore di Quartucciu, e a chi si riconosce nella sua ansia, il consiglio è di procedere per gradi: prima usare l'assistente senza collegare nulla, poi aggiungere un servizio alla volta, leggendo con calma i permessi richiesti e sapendo che ogni collegamento è reversibile. La tecnologia deve togliere lavoro, non aggiungere paura: se una schermata non è chiara, ci si ferma e si chiede. Anche a una redazione, come ha fatto lui.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1PvTQzj9Z6-mwp-0fo3L7EpgGugdMo4Fv=w1600" length="117052" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1PvTQzj9Z6-mwp-0fo3L7EpgGugdMo4Fv=w1600" type="image/jpeg" medium="image">
+        <media:title>Quartucciu, panico dopo aver collegato la mail a Muse</media:title>
+        <media:description>Un uomo guarda preoccupato lo smartphone. Foto generica Pexels.</media:description>
+      </media:content>
+      <sn:alias>quartucciu-muse-mail-panico-soldi</sn:alias>
+      <sn:metadesc>Quartucciu, 45enne in panico dopo aver collegato la mail a Muse: come funziona l'assistente Meta, i permessi e come scollegare tutto in sicurezza.</sn:metadesc>
+      <sn:metakey>Muse Meta, collegare mail Muse, scollegare Gmail Muse, Quartucciu, sicurezza intelligenza artificiale, permessi app</sn:metakey>
+      <sn:tags>Quartucciu|Muse|Meta|intelligenza artificiale|sicurezza online|tecnologia</sn:tags>
+      <sn:imageAlt>Uomo preoccupato guarda lo smartphone, immagine generica</sn:imageAlt>
+      <sn:imageTitle>Quartucciu, panico dopo aver collegato la mail a Muse</sn:imageTitle>
+      <sn:imageCaption>Un uomo guarda preoccupato lo smartphone. Foto generica Pexels.</sn:imageCaption>
     </item>
   </channel>
 </rss>
