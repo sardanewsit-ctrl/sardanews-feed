@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:04:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:38:07 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -595,6 +595,49 @@
       <sn:imageAlt>Locandina del concerto dei Nomadi a Nurri, Piazza Santa Rosa, 19 dicembre 2026</sn:imageAlt>
       <sn:imageTitle>Nomadi a Nurri il 19 dicembre 2026, concerto gratuito</sn:imageTitle>
       <sn:imageCaption>La locandina del concerto gratuito dei Nomadi a Nurri, in Piazza Santa Rosa, sabato 19 dicembre 2026 alle 21:00.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Quartu, incidente sulla Vecchia Orientale: auto abbatte un cervo, due feriti lievi</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/incidente-vecchia-orientale-cervo-auto-quartu.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:incidente-vecchia-orientale-cervo-auto-quartu</guid>
+      <pubDate>Sun, 13 Dec 2026 04:38:07 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Quartu Sant'Elena</category>
+      <dc:subject>Quartu Sant'Elena</dc:subject>
+      <category>incidente stradale</category>
+      <dc:subject>incidente stradale</dc:subject>
+      <category>Vecchia Orientale Sarda</category>
+      <dc:subject>Vecchia Orientale Sarda</dc:subject>
+      <category>cervo</category>
+      <dc:subject>cervo</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Incidente sulla Vecchia Orientale Sarda tra Villaggio delle Mimose e Villaggio dei Gigli: auto investe un cervo, animale morto e due occupanti leggermente feriti.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1skityJ-z_Q36XB8ME0OMCShf1s1F52Jy=w1600" alt="Auto delle forze dell&amp;#x27;ordine di notte su una strada (foto generica)" title="Incidente Vecchia Orientale Sarda, auto investe cervo a Quartu"&gt;&lt;figcaption&gt;Incidente sulla Vecchia Orientale Sarda: un&amp;#x27;auto ha investito un cervo tra il Villaggio delle Mimose e il Villaggio dei Gigli (foto generica).&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Un cervo morto e due persone leggermente ferite: è il bilancio dell'incidente avvenuto sulla Vecchia Orientale Sarda, nel tratto tra il Villaggio delle Mimose e il Villaggio dei Gigli, dove un'auto ha investito l'animale che aveva improvvisamente attraversato la carreggiata.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;QUARTU SANT'ELENA&lt;/strong&gt; – L'impatto è stato violento: il cervo, sbucato all'improvviso sulla strada, è stato travolto in pieno ed è &lt;strong&gt;morto sul colpo&lt;/strong&gt;. L'auto ha riportato &lt;strong&gt;danni nella parte anteriore&lt;/strong&gt;, a conferma della forza dello scontro con un animale di grossa taglia.&lt;/p&gt;
+&lt;p&gt;I &lt;strong&gt;due occupanti del mezzo&lt;/strong&gt; hanno riportato ferite lievi. Sul posto sono intervenuti i &lt;strong&gt;Carabinieri del Nucleo Radiomobile di Quartu&lt;/strong&gt; per i rilievi e la gestione della viabilità nel tratto interessato, insieme a un &lt;strong&gt;veterinario della ASL&lt;/strong&gt; per gli accertamenti del caso sulla carcassa dell'animale.&lt;/p&gt;
+&lt;h2&gt;Animali selvatici in strada, pericolo crescente in Sardegna&lt;/h2&gt;
+&lt;p&gt;L'episodio riaccende l'attenzione sul rischio degli attraversamenti di fauna selvatica sulle strade sarde, in particolare nelle ore serali e notturne e nei tratti che costeggiano aree verdi e zone umide, come quello della Vecchia Orientale tra Quartu e il litorale. Cervi e cinghiali possono comparire all'improvviso, lasciando agli automobilisti pochissimo tempo per frenare o sterzare in sicurezza.&lt;/p&gt;
+&lt;p&gt;La raccomandazione per chi percorre queste strade è di &lt;strong&gt;moderare la velocità&lt;/strong&gt;, soprattutto al buio, e di prestare attenzione ai margini della carreggiata: in caso di avvistamento, meglio frenare in modo deciso restando nella propria corsia piuttosto che compiere manovre brusche che possono far perdere il controllo del veicolo.&lt;/p&gt;
+&lt;h2&gt;Accertamenti in corso&lt;/h2&gt;
+&lt;p&gt;I Carabinieri hanno ricostruito la dinamica dell'incidente, mentre il veterinario della ASL ha effettuato le verifiche sull'animale morto. Per i due occupanti dell'auto, fortunatamente, le conseguenze sono state lievi nonostante la violenza dell'impatto.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1skityJ-z_Q36XB8ME0OMCShf1s1F52Jy=w1600" length="143556" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1skityJ-z_Q36XB8ME0OMCShf1s1F52Jy=w1600" type="image/jpeg" medium="image">
+        <media:title>Incidente Vecchia Orientale Sarda, auto investe cervo a Quartu</media:title>
+        <media:description>Incidente sulla Vecchia Orientale Sarda: un'auto ha investito un cervo tra il Villaggio delle Mimose e il Villaggio dei Gigli (foto generica).</media:description>
+      </media:content>
+      <sn:alias>incidente-vecchia-orientale-cervo-auto-quartu</sn:alias>
+      <sn:metadesc>Incidente sulla Vecchia Orientale Sarda tra Villaggio delle Mimose e Villaggio dei Gigli: auto investe un cervo, animale morto e due occupanti leggermente feriti.</sn:metadesc>
+      <sn:metakey>incidente Vecchia Orientale Sarda, cervo investito Quartu, Villaggio delle Mimose, Villaggio dei Gigli, Carabinieri Quartu, fauna selvatica strade Sardegna</sn:metakey>
+      <sn:tags>Quartu Sant'Elena|incidente stradale|Vecchia Orientale Sarda|cervo|Carabinieri|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Auto delle forze dell'ordine di notte su una strada (foto generica)</sn:imageAlt>
+      <sn:imageTitle>Incidente Vecchia Orientale Sarda, auto investe cervo a Quartu</sn:imageTitle>
+      <sn:imageCaption>Incidente sulla Vecchia Orientale Sarda: un'auto ha investito un cervo tra il Villaggio delle Mimose e il Villaggio dei Gigli (foto generica).</sn:imageCaption>
     </item>
   </channel>
 </rss>
