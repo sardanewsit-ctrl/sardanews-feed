@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:22:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:44:10 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -2002,6 +2002,53 @@
       <sn:imageAlt>Andrea Monaco con la medaglia d'oro e il diploma sul podio dei Campionati Italiani Esordienti B di judo</sn:imageAlt>
       <sn:imageTitle>Andrea Monaco campione italiano Esordienti B di judo</sn:imageTitle>
       <sn:imageCaption>Andrea Monaco, del Judo Club Alghero, sul podio con la medaglia d'oro e il diploma di campione italiano Esordienti B.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Tumori del pancreas, nuovo farmaco gratuito in tutta Italia: per la Sardegna la sfida è l'accesso alle cure</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/tumori-pancreas-daraxonrasib-cure-sardegna.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:tumori-pancreas-daraxonrasib-cure-sardegna</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:10 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>tumori del pancreas</category>
+      <dc:subject>tumori del pancreas</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>salute</category>
+      <dc:subject>salute</dc:subject>
+      <category>Aifa</category>
+      <dc:subject>Aifa</dc:subject>
+      <category>daraxonrasib</category>
+      <dc:subject>daraxonrasib</dc:subject>
+      <category>oncologia</category>
+      <dc:subject>oncologia</dc:subject>
+      <category>Pancreas Unit</category>
+      <dc:subject>Pancreas Unit</dc:subject>
+      <category>Fimp</category>
+      <dc:subject>Fimp</dc:subject>
+      <description>Tumori del pancreas: Aifa rende gratuito in tutta Italia il daraxonrasib. Per la Sardegna resta il nodo dell'accesso a diagnosi e centri specializzati.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/17WvIAfQepWI5zE2Qa-80OFrSkMd9vGM0=w1600" alt="Ricercatrice in camice e mascherina al lavoro con un microscopio in un laboratorio di ricerca medica" title="Ricerca sui tumori del pancreas in laboratorio"&gt;&lt;figcaption&gt;Ricerca medica in laboratorio. Foto generica Pexels.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;SARDEGNA&lt;/strong&gt; – Per i pazienti sardi con un &lt;strong&gt;tumore del pancreas&lt;/strong&gt; arriva una novità importante sul fronte delle terapie: l'Aifa ha reso &lt;strong&gt;gratuito su tutto il territorio nazionale&lt;/strong&gt; l'accesso al &lt;strong&gt;daraxonrasib&lt;/strong&gt;, nuovo inibitore di Ras destinato agli adulti con adenocarcinoma pancreatico metastatico già trattati con almeno una terapia sistemica, attraverso la Legge 648/96. Una decisione che riguarda anche l'Isola e che è stata al centro dell'evento «Pancreas: sfide e prospettive», svoltosi lunedì 14 dicembre alla Camera dei deputati su iniziativa dell'onorevole Maria Paola Boscaini e promosso dalla Fimp, la Fondazione italiana per la ricerca sulle malattie del pancreas.&lt;/p&gt;
+&lt;h2&gt;Quattordicimila nuove diagnosi l'anno in Italia&lt;/h2&gt;
+&lt;p&gt;Nel nostro Paese si registrano circa &lt;strong&gt;14mila nuove diagnosi&lt;/strong&gt; di tumore del pancreas ogni anno e la sopravvivenza a cinque anni si ferma al &lt;strong&gt;12%&lt;/strong&gt;. Secondo le stime richiamate dal Ministero della Salute nel febbraio 2025, nei prossimi trent'anni incidenza e mortalità per adenocarcinoma pancreatico potrebbero aumentare rispettivamente del 34% e del 37%. Una malattia spesso silenziosa nelle fasi iniziali, che proprio per questo viene scoperta quando è già avanzata e richiede diagnosi tempestive, caratterizzazione molecolare e reti assistenziali ben organizzate.&lt;/p&gt;
+&lt;h2&gt;Il divario tra Nord e Isole negli interventi&lt;/h2&gt;
+&lt;p&gt;Il punto più delicato, anche per chi vive in Sardegna, resta l'equità di accesso alle cure. I dati del Programma Nazionale Esiti 2026 di Agenas mostrano che tra il 2019 e il 2025 le resezioni pancreatiche sono aumentate del 12%, da 3.519 a 3.944, e i centri con almeno 50 interventi l'anno sono passati da 10 a 20. Ma la quota di operazioni eseguite in centri ad alto volume è del 63% al Nord e del 70% al Centro, contro appena il &lt;strong&gt;33% al Sud e nelle Isole&lt;/strong&gt;. E la mortalità operatoria, secondo il Ministero della Salute, scende dal 12,4% negli ospedali con meno di cinque interventi l'anno al 2,6% in quelli che ne eseguono tra 90 e 100.&lt;/p&gt;
+&lt;p&gt;«Non possiamo accettare che il codice di avviamento postale di un paziente contribuisca a determinarne le possibilità di cura», ha dichiarato Aldo Scarpa, presidente della Fimp, chiedendo che i risultati della ricerca non siano vanificati da ritardi organizzativi e disuguaglianze territoriali.&lt;/p&gt;
+&lt;h2&gt;Pancreas Unit in tutte le Regioni&lt;/h2&gt;
+&lt;p&gt;Dal confronto alla Camera è emersa la richiesta di realizzare le &lt;strong&gt;Pancreas Unit&lt;/strong&gt; in tutte le Regioni: reti specializzate, sul modello delle Breast Unit, in cui centri di riferimento altamente specializzati lavorano insieme alle strutture territoriali per garantire continuità delle cure vicino alla residenza del paziente. Il decreto ministeriale del 22 febbraio 2024 ha istituito la Cabina di regia che nel febbraio 2025 ha proposto requisiti e standard di qualità.&lt;/p&gt;
+&lt;p&gt;Per i pazienti sardi la posta in gioco è concreta: diagnosi il più possibile tempestiva, valutazione multidisciplinare specializzata, accesso alle terapie più appropriate e innovative come il daraxonrasib, interventi complessi in centri esperti e continuità assistenziale senza essere costretti ad allontanarsi dal proprio contesto familiare. «È il momento delle decisioni e dell'attuazione», ha concluso Scarpa, chiedendo a istituzioni nazionali e regionali impegni concreti, con tempi definiti, standard condivisi e risultati misurabili.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/17WvIAfQepWI5zE2Qa-80OFrSkMd9vGM0=w1600" length="78076" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/17WvIAfQepWI5zE2Qa-80OFrSkMd9vGM0=w1600" type="image/jpeg" medium="image">
+        <media:title>Ricerca sui tumori del pancreas in laboratorio</media:title>
+        <media:description>Ricerca medica in laboratorio. Foto generica Pexels.</media:description>
+      </media:content>
+      <sn:alias>tumori-pancreas-daraxonrasib-cure-sardegna</sn:alias>
+      <sn:metadesc>Tumori del pancreas: Aifa rende gratuito in tutta Italia il daraxonrasib. Per la Sardegna resta il nodo dell'accesso a diagnosi e centri specializzati.</sn:metadesc>
+      <sn:metakey>tumori pancreas Sardegna, daraxonrasib Aifa, adenocarcinoma pancreatico, Pancreas Unit, Fimp, cure oncologiche Sardegna</sn:metakey>
+      <sn:tags>tumori del pancreas|Sardegna|salute|Aifa|daraxonrasib|oncologia|Pancreas Unit|Fimp</sn:tags>
+      <sn:imageAlt>Ricercatrice in camice e mascherina al lavoro con un microscopio in un laboratorio di ricerca medica</sn:imageAlt>
+      <sn:imageTitle>Ricerca sui tumori del pancreas in laboratorio</sn:imageTitle>
+      <sn:imageCaption>Ricerca medica in laboratorio. Foto generica Pexels.</sn:imageCaption>
     </item>
   </channel>
 </rss>
