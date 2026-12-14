@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:07:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:20:18 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -1762,6 +1762,40 @@
       <sn:imageAlt>Conferenza stampa del Sistema camerale del Nord Sardegna sul progetto SEI per l'export</sn:imageAlt>
       <sn:imageTitle>Nord Sardegna internazionalizzazione primo posto</sn:imageTitle>
       <sn:imageCaption>La presentazione dei risultati del Sistema camerale del Nord Sardegna per l'internazionalizzazione delle imprese.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sinnai, auto danneggiata in sosta in via Garibaldi e responsabile fuggito: «Area videosorvegliata, denuncio»</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sinnai-auto-danneggiata-via-garibaldi.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sinnai-auto-danneggiata-via-garibaldi</guid>
+      <pubDate>Mon, 14 Dec 2026 13:20:17 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sinnai</category>
+      <dc:subject>Sinnai</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <category>auto danneggiata</category>
+      <dc:subject>auto danneggiata</dc:subject>
+      <description>A Sinnai auto danneggiata in sosta nel vicolo di via Garibaldi e responsabile fuggito: l'appello del proprietario, area videosorvegliata e denuncia in arrivo.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1dVQRWkOcLqjGXUMNuW4wAgu9COU2Qrf2=w1600" alt="Auto danneggiata in sosta a Sinnai in via Garibaldi" title="Sinnai auto danneggiata via Garibaldi"&gt;&lt;figcaption&gt;L&amp;#x27;auto danneggiata nel vicolo di via Garibaldi a Sinnai.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SINNAI&lt;/strong&gt; – Una brutta sorpresa al risveglio per un residente di Sinnai, che domenica mattina ha trovato la propria auto &lt;strong&gt;gravemente danneggiata&lt;/strong&gt; mentre era parcheggiata nel &lt;strong&gt;vicolo di via Garibaldi&lt;/strong&gt;. La fiancata destra della vettura, una Renault scura, presenta &lt;strong&gt;ammaccature profonde sulla portiera anteriore&lt;/strong&gt;, graffi e la modanatura inferiore divelta: segni evidenti di un urto con un altro veicolo, il cui conducente si è allontanato senza lasciare alcun recapito.&lt;/p&gt;
+&lt;p&gt;Il proprietario ha raccontato l'accaduto nel gruppo Facebook «Sinnai e dintorni», pubblicando la foto dei danni e lanciando un appello al responsabile perché si faccia avanti spontaneamente. Nell'avviso fa sapere che &lt;strong&gt;l'area è videosorvegliata&lt;/strong&gt; e che si sarebbe recato a &lt;strong&gt;sporgere denuncia&lt;/strong&gt; alle forze dell'ordine.&lt;/p&gt;
+&lt;h2&gt;La solidarietà e i consigli dei residenti&lt;/h2&gt;
+&lt;p&gt;Il post ha raccolto numerosi commenti di solidarietà: diversi sinnaesi raccontano esperienze simili, tra auto danneggiate in sosta e targhe rubate, e consigliano di presentare denuncia ai carabinieri e all'assicurazione, allegando le prove video. C'è anche chi suggerisce l'installazione di una dashcam per tutelarsi in futuro.&lt;/p&gt;
+&lt;p&gt;Resta l'amarezza per l'ennesimo caso di «pirata» della sosta: chi urta un'auto parcheggiata e fugge commette un illecito e lascia il proprietario a pagare i danni di tasca propria. L'appello è che il responsabile si presenti e risolva la questione in modo civile, prima che le immagini delle telecamere lo individuino.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1dVQRWkOcLqjGXUMNuW4wAgu9COU2Qrf2=w1600" length="200582" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1dVQRWkOcLqjGXUMNuW4wAgu9COU2Qrf2=w1600" type="image/jpeg" medium="image">
+        <media:title>Sinnai auto danneggiata via Garibaldi</media:title>
+        <media:description>L'auto danneggiata nel vicolo di via Garibaldi a Sinnai.</media:description>
+      </media:content>
+      <sn:alias>sinnai-auto-danneggiata-via-garibaldi</sn:alias>
+      <sn:metadesc>A Sinnai auto danneggiata in sosta nel vicolo di via Garibaldi e responsabile fuggito: l'appello del proprietario, area videosorvegliata e denuncia in arrivo.</sn:metadesc>
+      <sn:metakey>Sinnai auto danneggiata via Garibaldi, urto in sosta, pirata della strada Sinnai</sn:metakey>
+      <sn:tags>Sinnai|cronaca|auto danneggiata</sn:tags>
+      <sn:imageAlt>Auto danneggiata in sosta a Sinnai in via Garibaldi</sn:imageAlt>
+      <sn:imageTitle>Sinnai auto danneggiata via Garibaldi</sn:imageTitle>
+      <sn:imageCaption>L'auto danneggiata nel vicolo di via Garibaldi a Sinnai.</sn:imageCaption>
     </item>
   </channel>
 </rss>
