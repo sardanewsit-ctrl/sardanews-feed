@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:39:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:37:16 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -983,6 +983,133 @@
       <sn:imageAlt>Panorama di Cagliari dal porto (foto generica)</sn:imageAlt>
       <sn:imageTitle>Cagliari prima nel Mezzogiorno per qualità della vita</sn:imageTitle>
       <sn:imageCaption>Cagliari, prima provincia del Mezzogiorno nella classifica sulla qualità della vita (foto generica)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Ilbono, duplice omicidio Contu: indagini a tutto campo, attesa l'autopsia</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/ilbono-duplice-omicidio-contu-indagini-autopsia.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:ilbono-duplice-omicidio-contu-indagini-autopsia</guid>
+      <pubDate>Mon, 14 Dec 2026 15:40:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Ilbono</category>
+      <dc:subject>Ilbono</dc:subject>
+      <category>Ogliastra</category>
+      <dc:subject>Ogliastra</dc:subject>
+      <category>duplice omicidio</category>
+      <dc:subject>duplice omicidio</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <category>Nuoro</category>
+      <dc:subject>Nuoro</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Ilbono, proseguono le indagini sul duplice omicidio di Luigi e Andrea Contu: carabinieri al lavoro sul territorio, in attesa dell'autopsia sui corpi.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://images.corrierealpi.it/view/acePublic/alias/contentid/1vrgv86vwn4q7oglfnl/0/duplice-omicidio-nel-nuorese-uccisi-padre-e-figlio.webp?f=16%3A9&amp;w=840" alt="Ilbono, le indagini sul duplice omicidio di padre e figlio (Foto ANSA)" title="Ilbono, indagini sul duplice omicidio Contu"&gt;&lt;figcaption&gt;Ilbono, indagini a tutto campo sul duplice omicidio di Luigi e Andrea Contu (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;A Ilbono, in Ogliastra, le indagini sul duplice omicidio di Luigi e Andrea Contu proseguono a tutto campo, mentre si attende il conferimento dell'incarico per l'autopsia sui corpi di padre e figlio.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ILBONO&lt;/strong&gt; – Il paese ogliastrino si è svegliato lunedì 14 dicembre 2026 con il peso di un delitto che ha spezzato il clima di festa dei giorni precedenti: sabato 12 si era svolta «Sa Coa de Sa Festa», poi l'agguato in cui &lt;strong&gt;Luigi Contu, 60 anni, e il figlio Andrea, 28&lt;/strong&gt;, sono stati uccisi a colpi di fucile da uno o più responsabili, dileguatisi subito dopo, come riportato dall'ANSA. I corpi erano stati ritrovati domenica mattina nelle campagne del paese.&lt;/p&gt;
+&lt;h2&gt;Carabinieri al lavoro sul territorio&lt;/h2&gt;
+&lt;p&gt;Già nella giornata di domenica i &lt;strong&gt;carabinieri del Comando provinciale di Nuoro&lt;/strong&gt; hanno ascoltato diverse persone, mentre i rilievi sulla scena sono stati curati dalla &lt;strong&gt;Sezione Rilievi del Nucleo Investigativo del Reparto Operativo&lt;/strong&gt;. Non si esclude che nei prossimi giorni possano arrivare a Ilbono anche gli specialisti del &lt;strong&gt;Ris di Cagliari&lt;/strong&gt;, per gli accertamenti tecnici più delicati. Gli investigatori stanno ricostruendo gli ultimi movimenti delle due vittime e scavando nel loro passato, anche recente, alla ricerca di un possibile movente.&lt;/p&gt;
+&lt;h2&gt;Il legame con il delitto di Bari Sardo&lt;/h2&gt;
+&lt;p&gt;Andrea Contu era già finito nelle cronache, ma come vittima. Il &lt;strong&gt;1° marzo 2025 a Bari Sardo&lt;/strong&gt;, durante i festeggiamenti per il carnevale, il giovane era stato aggredito e ferito in una lite in cui perse la vita il suo amico &lt;strong&gt;Marco Mameli, 22 anni&lt;/strong&gt;, anche lui di Ilbono, colpito da tre coltellate, una al cuore. Per quel delitto è in corso davanti alla &lt;strong&gt;Corte d'assise di Cagliari&lt;/strong&gt; il processo a carico di &lt;strong&gt;Giampaolo Migali, 28 anni, di Girasole&lt;/strong&gt;, accusato di omicidio volontario con l'aggravante dei futili motivi; in quel procedimento Andrea Contu si era costituito parte civile.&lt;/p&gt;
+&lt;p&gt;Al momento gli inquirenti non hanno reso note ipotesi ufficiali sul movente del duplice omicidio di Ilbono e mantengono il massimo riserbo. Le risposte più importanti sono attese dagli esami medico-legali e dagli accertamenti balistici, oltre che dalle testimonianze raccolte in paese in queste ore.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://images.corrierealpi.it/view/acePublic/alias/contentid/1vrgv86vwn4q7oglfnl/0/duplice-omicidio-nel-nuorese-uccisi-padre-e-figlio.webp?f=16%3A9&amp;w=840" length="0" type="image/webp" />
+      <media:content url="https://images.corrierealpi.it/view/acePublic/alias/contentid/1vrgv86vwn4q7oglfnl/0/duplice-omicidio-nel-nuorese-uccisi-padre-e-figlio.webp?f=16%3A9&amp;w=840" type="image/webp" medium="image">
+        <media:title>Ilbono, indagini sul duplice omicidio Contu</media:title>
+        <media:description>Ilbono, indagini a tutto campo sul duplice omicidio di Luigi e Andrea Contu (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>ilbono-duplice-omicidio-contu-indagini-autopsia</sn:alias>
+      <sn:metadesc>Ilbono, proseguono le indagini sul duplice omicidio di Luigi e Andrea Contu: carabinieri al lavoro sul territorio, in attesa dell'autopsia sui corpi.</sn:metadesc>
+      <sn:metakey>Ilbono duplice omicidio, Luigi Andrea Contu, indagini carabinieri Ogliastra, autopsia Ilbono, Marco Mameli Bari Sardo</sn:metakey>
+      <sn:tags>Ilbono|Ogliastra|duplice omicidio|Carabinieri|Nuoro|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Ilbono, le indagini sul duplice omicidio di padre e figlio (Foto ANSA)</sn:imageAlt>
+      <sn:imageTitle>Ilbono, indagini sul duplice omicidio Contu</sn:imageTitle>
+      <sn:imageCaption>Ilbono, indagini a tutto campo sul duplice omicidio di Luigi e Andrea Contu (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna, musica in 1.561 locali: Fipe chiede il riconoscimento del settore</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-musica-locali-fipe-1561-pubblici-esercizi.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-musica-locali-fipe-1561-pubblici-esercizi</guid>
+      <pubDate>Mon, 14 Dec 2026 15:40:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>Fipe</category>
+      <dc:subject>Fipe</dc:subject>
+      <category>Confcommercio</category>
+      <dc:subject>Confcommercio</dc:subject>
+      <category>musica dal vivo</category>
+      <dc:subject>musica dal vivo</dc:subject>
+      <category>pubblici esercizi</category>
+      <dc:subject>pubblici esercizi</dc:subject>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Siae</category>
+      <dc:subject>Siae</dc:subject>
+      <description>Musica nei locali in Sardegna: nel 2025 ben 1.561 pubblici esercizi e 16.433 giornate di intrattenimento. Fipe e Silb chiedono politiche di sostegno.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://images.pexels.com/photos/6174060/pexels-photo-6174060.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Musicista con chitarra sul palco di un locale davanti al pubblico (foto generica)" title="Sardegna, musica in 1.561 locali: i dati Fipe"&gt;&lt;figcaption&gt;Sardegna, musica in 1.561 pubblici esercizi nel 2025 secondo i dati Siae (foto generica)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;In Sardegna la musica nei locali è un fenomeno diffuso e radicato: nel 2025 sono stati 1.561 i pubblici esercizi che hanno ospitato intrattenimento musicale senza ballo, per un totale di 16.433 giornate.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – È la fotografia che emerge dai &lt;strong&gt;dati Siae relativi al 2025&lt;/strong&gt;, rilanciati da &lt;strong&gt;Fipe e Silb Confcommercio Sud Sardegna&lt;/strong&gt;, come riportato dall'ANSA. Bar, ristoranti, pizzerie e pub dell'isola hanno proposto musica per oltre sedicimila giornate in un anno, un'attività che per le due associazioni non è solo intrattenimento, ma un pezzo di economia e di vita sociale dei territori, tra imprenditori che investono, lavoratori e artisti che si esibiscono.&lt;/p&gt;
+&lt;h2&gt;I numeri tra Cagliari e Sud Sardegna&lt;/h2&gt;
+&lt;p&gt;Nel dettaglio, alla voce &lt;strong&gt;Cagliari risultano 259 locali e 3.775 giornate&lt;/strong&gt; di intrattenimento musicale, mentre nell'area del &lt;strong&gt;Sud Sardegna gli esercizi sono 363, per 2.359 giornate&lt;/strong&gt;: insieme, le due aree raccolgono 622 attività e 6.134 giornate. A livello regionale la parte più consistente è legata ai &lt;strong&gt;bar: 1.090 quelli censiti, con 12.241 giornate&lt;/strong&gt;, circa tre quarti del totale. Seguono &lt;strong&gt;417 ristoranti con 3.069 giornate&lt;/strong&gt;, 41 pub, birrerie e disco pub con 1.082 giornate e 13 pizzerie con 41 giornate. Distinta è invece la rilevazione sulla musica d'ambiente, che nel 2025 conta &lt;strong&gt;4.093 locali sardi&lt;/strong&gt; censiti.&lt;/p&gt;
+&lt;h2&gt;La richiesta alle istituzioni&lt;/h2&gt;
+&lt;p&gt;«Per un bar o un ristorante, proporre musica significa costruire un'esperienza, dare visibilità agli artisti e contribuire all'attrattività di una strada, di un quartiere, di un paese», ha dichiarato &lt;strong&gt;Emanuele Frongia, presidente di Fipe Confcommercio Sud Sardegna&lt;/strong&gt;, chiedendo che questo impegno trovi riconoscimento nelle politiche per commercio, cultura e turismo, con un confronto stabile con le amministrazioni e condizioni che permettano alle imprese di programmare e investire.&lt;/p&gt;
+&lt;p&gt;Sulla stessa linea &lt;strong&gt;Andrea Massa, presidente di Silb Confcommercio Sud Sardegna&lt;/strong&gt;, secondo cui i numeri raccontano una domanda radicata di musica e di occasioni per stare insieme, da sostenere con professionalità, sicurezza e capacità di organizzazione, valorizzando l'offerta musicale sarda durante tutto l'anno, per residenti e visitatori. La richiesta si inserisce nel percorso nazionale di Fipe, presentato il 20 novembre a Milano durante la Milano Music Week.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://images.pexels.com/photos/6174060/pexels-photo-6174060.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" length="0" type="image/jpeg" />
+      <media:content url="https://images.pexels.com/photos/6174060/pexels-photo-6174060.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" type="image/jpeg" medium="image">
+        <media:title>Sardegna, musica in 1.561 locali: i dati Fipe</media:title>
+        <media:description>Sardegna, musica in 1.561 pubblici esercizi nel 2025 secondo i dati Siae (foto generica)</media:description>
+      </media:content>
+      <sn:alias>sardegna-musica-locali-fipe-1561-pubblici-esercizi</sn:alias>
+      <sn:metadesc>Musica nei locali in Sardegna: nel 2025 ben 1.561 pubblici esercizi e 16.433 giornate di intrattenimento. Fipe e Silb chiedono politiche di sostegno.</sn:metadesc>
+      <sn:metakey>musica locali Sardegna, Fipe Confcommercio Sud Sardegna, pubblici esercizi Sardegna, dati Siae 2025, Silb Confcommercio</sn:metakey>
+      <sn:tags>Sardegna|Fipe|Confcommercio|musica dal vivo|pubblici esercizi|Cagliari|Siae</sn:tags>
+      <sn:imageAlt>Musicista con chitarra sul palco di un locale davanti al pubblico (foto generica)</sn:imageAlt>
+      <sn:imageTitle>Sardegna, musica in 1.561 locali: i dati Fipe</sn:imageTitle>
+      <sn:imageCaption>Sardegna, musica in 1.561 pubblici esercizi nel 2025 secondo i dati Siae (foto generica)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sassari, a Platamona la scultura di sabbia per Beniamino Zuncheddu</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sassari-platamona-scultura-sabbia-beniamino-zuncheddu.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sassari-platamona-scultura-sabbia-beniamino-zuncheddu</guid>
+      <pubDate>Mon, 14 Dec 2026 15:40:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sassari</category>
+      <dc:subject>Sassari</dc:subject>
+      <category>Platamona</category>
+      <dc:subject>Platamona</dc:subject>
+      <category>Beniamino Zuncheddu</category>
+      <dc:subject>Beniamino Zuncheddu</dc:subject>
+      <category>Nicola Urru</category>
+      <dc:subject>Nicola Urru</dc:subject>
+      <category>Burcei</category>
+      <dc:subject>Burcei</dc:subject>
+      <category>errore giudiziario</category>
+      <dc:subject>errore giudiziario</dc:subject>
+      <description>Platamona, Sassari: Nicola Urru realizza in sabbia il volto di Beniamino Zuncheddu dietro le sbarre, 10 metri per otto per i 33 anni da innocente in carcere.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://images.corrierealpi.it/view/acePublic/alias/contentid/1vrds5o1vx2hary4t96/0/bassorilievo-sulla-sabbia-a-sassari-per-beniamino-zuncheddu.webp?f=16%3A9&amp;w=840" alt="La scultura di sabbia dedicata a Beniamino Zuncheddu a Platamona (Foto ANSA)" title="Sassari, scultura di sabbia per Beniamino Zuncheddu a Platamona"&gt;&lt;figcaption&gt;Sassari, a Platamona la maxi scultura di sabbia di Nicola Urru per Beniamino Zuncheddu (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Sulla spiaggia di Platamona, a Sassari, la storia di Beniamino Zuncheddu ha preso forma nella sabbia: una scultura di 10 metri per otto raffigura il volto del pastore di Burcei dietro le sbarre di una cella.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;SASSARI&lt;/strong&gt; – L'opera, realizzata dall'artista &lt;strong&gt;Nicola Urru in circa quattro ore di lavoro&lt;/strong&gt;, richiama l'attenzione sull'errore giudiziario che ha segnato la vita di Zuncheddu, rimasto &lt;strong&gt;33 anni in carcere da innocente&lt;/strong&gt; e assolto solo nel &lt;strong&gt;gennaio 2024&lt;/strong&gt; dai giudici della Corte d'appello di Roma, al termine del processo di revisione, come riportato dall'ANSA. Zuncheddu era stato condannato all'ergastolo con l'accusa di essere l'autore della strage nelle campagne di Sinnai dell'&lt;strong&gt;8 gennaio 1991&lt;/strong&gt;, in cui morirono tre persone e una quarta rimase gravemente ferita.&lt;/p&gt;
+&lt;h2&gt;«Nel buio più fondo, non ha mai venduto la sua anima»&lt;/h2&gt;
+&lt;p&gt;Ad accompagnare la scultura è una riflessione affidata da Urru ai suoi canali social. L'artista ricorda i ventisei anni di Beniamino, l'età in cui «l'orizzonte sembra infinito come il mare» e le mani profumano «di terra, di latte e di fatica onesta», prima che l'ombra calasse sulla sua vita in quella sera d'inverno del 1991. Nel racconto viene ricordato anche il rifiuto di scendere a compromessi per ottenere benefici penitenziari: «Nel buio più fondo, non ha mai venduto la sua anima. Gli avevano offerto sconti di pena in cambio di una bugia, in cambio di una confessione che avrebbe placato i tribunali ma ucciso la sua dignità. Lui ha scelto di restare sepolto vivo piuttosto che tradire la verità del proprio cuore».&lt;/p&gt;
+&lt;h2&gt;La battaglia per il risarcimento&lt;/h2&gt;
+&lt;p&gt;Sul fronte giudiziario prosegue intanto la partita per il risarcimento. Attraverso il suo legale, l'avvocato &lt;strong&gt;Mauro Trogu&lt;/strong&gt;, Zuncheddu ha presentato allo Stato una richiesta di indennizzo di &lt;strong&gt;quasi 16,5 milioni di euro&lt;/strong&gt; per l'ingiusta detenzione subita. La &lt;strong&gt;Corte d'appello di Roma&lt;/strong&gt;, chiamata a pronunciarsi sull'istanza, ha fissato la prossima udienza per il &lt;strong&gt;5 marzo 2027&lt;/strong&gt;: i giudici dovranno decidere anche se il processo debba essere celebrato a porte aperte, come richiesto dalla difesa e con il parere contrario della Procura generale.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://images.corrierealpi.it/view/acePublic/alias/contentid/1vrds5o1vx2hary4t96/0/bassorilievo-sulla-sabbia-a-sassari-per-beniamino-zuncheddu.webp?f=16%3A9&amp;w=840" length="0" type="image/webp" />
+      <media:content url="https://images.corrierealpi.it/view/acePublic/alias/contentid/1vrds5o1vx2hary4t96/0/bassorilievo-sulla-sabbia-a-sassari-per-beniamino-zuncheddu.webp?f=16%3A9&amp;w=840" type="image/webp" medium="image">
+        <media:title>Sassari, scultura di sabbia per Beniamino Zuncheddu a Platamona</media:title>
+        <media:description>Sassari, a Platamona la maxi scultura di sabbia di Nicola Urru per Beniamino Zuncheddu (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>sassari-platamona-scultura-sabbia-beniamino-zuncheddu</sn:alias>
+      <sn:metadesc>Platamona, Sassari: Nicola Urru realizza in sabbia il volto di Beniamino Zuncheddu dietro le sbarre, 10 metri per otto per i 33 anni da innocente in carcere.</sn:metadesc>
+      <sn:metakey>Beniamino Zuncheddu Platamona, scultura sabbia Sassari, Nicola Urru, errore giudiziario Zuncheddu, risarcimento ingiusta detenzione</sn:metakey>
+      <sn:tags>Sassari|Platamona|Beniamino Zuncheddu|Nicola Urru|Burcei|errore giudiziario</sn:tags>
+      <sn:imageAlt>La scultura di sabbia dedicata a Beniamino Zuncheddu a Platamona (Foto ANSA)</sn:imageAlt>
+      <sn:imageTitle>Sassari, scultura di sabbia per Beniamino Zuncheddu a Platamona</sn:imageTitle>
+      <sn:imageCaption>Sassari, a Platamona la maxi scultura di sabbia di Nicola Urru per Beniamino Zuncheddu (Foto ANSA)</sn:imageCaption>
     </item>
   </channel>
 </rss>
