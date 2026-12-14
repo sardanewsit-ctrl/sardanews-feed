@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:37:35 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -1600,6 +1600,42 @@
       <sn:imageAlt>Gli allievi dell'Accademia J.S. Bach al pianoforte</sn:imageAlt>
       <sn:imageTitle>Concerto di Natale Accademia J.S. Bach a Golfo Aranci</sn:imageTitle>
       <sn:imageCaption>Gli allievi dell'Accademia J.S. Bach al pianoforte.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Auto rubata a Decimomannu, Lancia Ypsilon rossa targa FV 346NX: l'appello per ritrovarla</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/auto-rubata-decimomannu-fv346nx.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:auto-rubata-decimomannu-fv346nx</guid>
+      <pubDate>Mon, 14 Dec 2026 12:37:35 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Decimomannu</category>
+      <dc:subject>Decimomannu</dc:subject>
+      <category>auto rubata</category>
+      <dc:subject>auto rubata</dc:subject>
+      <category>appello</category>
+      <dc:subject>appello</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <description>Lancia Ypsilon rossa rubata a Decimomannu, zona Is Bagantinus, targa FV 346NX: finestrino spaccato e danni da urto. Appello e numero per segnalare avvistamenti.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1RXikUHhd0pcml5CI3-YgzpnHXgCE9O01=w1600" alt="Lancia Ypsilon rossa rubata a Decimomannu targa FV346NX" title="Auto rubata Decimomannu FV346NX"&gt;&lt;figcaption&gt;La Lancia Ypsilon rossa rubata a Decimomannu, targa FV 346NX.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;DECIMOMANNU&lt;/strong&gt; – Appello per ritrovare un'auto rubata nella notte tra &lt;strong&gt;sabato 12 e domenica 13 dicembre&lt;/strong&gt;, intorno alle &lt;strong&gt;3 del mattino&lt;/strong&gt;, in &lt;strong&gt;zona Is Bagantinus a Decimomannu&lt;/strong&gt;. Si tratta di una &lt;strong&gt;Lancia Ypsilon rossa&lt;/strong&gt;, targa &lt;strong&gt;FV 346NX&lt;/strong&gt;, riconoscibile per le &lt;strong&gt;macchie bianche sulla fiancata destra&lt;/strong&gt;, all'altezza della portiera e del parafango anteriore.&lt;/p&gt;
+&lt;p&gt;Secondo l'appello diffuso dalla proprietaria, durante il furto l'auto ha &lt;strong&gt;urtato un palo&lt;/strong&gt; e potrebbe avere &lt;strong&gt;gravi danni&lt;/strong&gt;; inoltre ha il &lt;strong&gt;finestrino lato guidatore spaccato&lt;/strong&gt;. Dettagli che la rendono facilmente individuabile, anche se fosse stata abbandonata in qualche strada secondaria, in un parcheggio o in campagna.&lt;/p&gt;
+&lt;h2&gt;Come segnalare un avvistamento&lt;/h2&gt;
+&lt;p&gt;Chiunque abbia visto la Ypsilon rossa FV 346NX, o abbia notato qualcosa di sospetto nella zona di Is Bagantinus nella notte tra sabato e domenica, è invitato a contattare subito il numero &lt;strong&gt;340 8492150&lt;/strong&gt;. Anche una segnalazione apparentemente piccola, come un'auto danneggiata vista in sosta o in transito, può essere decisiva per ritrovarla.&lt;/p&gt;
+&lt;p&gt;Si raccomanda di non intervenire direttamente e di segnalare luogo e orario dell'avvistamento, avvisando anche le forze dell'ordine.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1RXikUHhd0pcml5CI3-YgzpnHXgCE9O01=w1600" length="154287" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1RXikUHhd0pcml5CI3-YgzpnHXgCE9O01=w1600" type="image/jpeg" medium="image">
+        <media:title>Auto rubata Decimomannu FV346NX</media:title>
+        <media:description>La Lancia Ypsilon rossa rubata a Decimomannu, targa FV 346NX.</media:description>
+      </media:content>
+      <sn:alias>auto-rubata-decimomannu-fv346nx</sn:alias>
+      <sn:metadesc>Lancia Ypsilon rossa rubata a Decimomannu, zona Is Bagantinus, targa FV 346NX: finestrino spaccato e danni da urto. Appello e numero per segnalare avvistamenti.</sn:metadesc>
+      <sn:metakey>auto rubata Decimomannu, Lancia Ypsilon rossa FV346NX, furto auto Sardegna</sn:metakey>
+      <sn:tags>Decimomannu|auto rubata|appello|cronaca</sn:tags>
+      <sn:imageAlt>Lancia Ypsilon rossa rubata a Decimomannu targa FV346NX</sn:imageAlt>
+      <sn:imageTitle>Auto rubata Decimomannu FV346NX</sn:imageTitle>
+      <sn:imageCaption>La Lancia Ypsilon rossa rubata a Decimomannu, targa FV 346NX.</sn:imageCaption>
     </item>
   </channel>
 </rss>
