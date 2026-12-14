@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:08:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:50:37 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -1198,6 +1198,42 @@
       <sn:imageAlt>Salina, gatta siamese a pelo lungo smarrita a Sorso</sn:imageAlt>
       <sn:imageTitle>Gatta Salina smarrita tra Sorso e Sassari</sn:imageTitle>
       <sn:imageCaption>Salina, la gatta siamese a pelo lungo scomparsa da Lu Padru, a Sorso.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Lancia Ypsilon rubata a Sestu, targa EV 926ZF: l'appello per ritrovarla</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/lancia-ypsilon-rubata-sestu.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:lancia-ypsilon-rubata-sestu</guid>
+      <pubDate>Mon, 14 Dec 2026 08:50:37 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sestu</category>
+      <dc:subject>Sestu</dc:subject>
+      <category>auto rubata</category>
+      <dc:subject>auto rubata</dc:subject>
+      <category>appello</category>
+      <dc:subject>appello</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <description>Lancia Ypsilon bianca rubata a Sestu, targa EV 926ZF: l'appello della proprietaria per ritrovarla. Segnalazioni al 392 5001217.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1piB8qqjoNGh0wh2ZISngaI47EUCdhe9N=w1600" alt="Lancia Ypsilon bianca rubata a Sestu, targa EV 926ZF" title="Lancia Ypsilon rubata a Sestu"&gt;&lt;figcaption&gt;La Lancia Ypsilon bianca rubata a Sestu, targa EV 926ZF.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SESTU&lt;/strong&gt; – «Dicono che la speranza sia l'ultima a morire, io ci provo ancora». È l'appello lanciato sui social da una cittadina di Sestu dopo il furto della sua auto, una &lt;strong&gt;Lancia Ypsilon bianca targata EV 926ZF&lt;/strong&gt;. La proprietaria chiede a chiunque dovesse vederla di avvisarla subito al numero &lt;strong&gt;392 5001217&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;«Immagino che fine possa aver fatto la mia macchina. Tutti sappiamo quanti sacrifici ci sono dietro l'avere un'auto, anche per poter andare a lavoro. Oltretutto non stiamo parlando di macchinoni», scrive la donna nel gruppo degli abitanti di Sestu, accompagnando l'appello con la foto della vettura e la scritta «Rubata».&lt;/p&gt;
+&lt;h2&gt;Come riconoscere l'auto&lt;/h2&gt;
+&lt;p&gt;La vettura è una &lt;strong&gt;Lancia Ypsilon di colore bianco&lt;/strong&gt;, riconoscibile dalla targa &lt;strong&gt;EV 926ZF&lt;/strong&gt;. Chi la avvistasse parcheggiata o in circolazione, a Sestu o nei comuni vicini, è invitato a segnalarlo immediatamente alla proprietaria al &lt;strong&gt;392 5001217&lt;/strong&gt;, indicando luogo e orario dell'avvistamento, senza avvicinarsi in caso di persone a bordo.&lt;/p&gt;
+&lt;p&gt;La condivisione dell'appello può aiutare: più occhi vedono la targa, più aumentano le possibilità di ritrovare l'auto.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1piB8qqjoNGh0wh2ZISngaI47EUCdhe9N=w1600" length="116463" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1piB8qqjoNGh0wh2ZISngaI47EUCdhe9N=w1600" type="image/jpeg" medium="image">
+        <media:title>Lancia Ypsilon rubata a Sestu</media:title>
+        <media:description>La Lancia Ypsilon bianca rubata a Sestu, targa EV 926ZF.</media:description>
+      </media:content>
+      <sn:alias>lancia-ypsilon-rubata-sestu</sn:alias>
+      <sn:metadesc>Lancia Ypsilon bianca rubata a Sestu, targa EV 926ZF: l'appello della proprietaria per ritrovarla. Segnalazioni al 392 5001217.</sn:metadesc>
+      <sn:metakey>auto rubata Sestu, Lancia Ypsilon rubata, EV 926ZF, furto auto Sardegna, appello Sestu</sn:metakey>
+      <sn:tags>Sestu|auto rubata|appello|cronaca</sn:tags>
+      <sn:imageAlt>Lancia Ypsilon bianca rubata a Sestu, targa EV 926ZF</sn:imageAlt>
+      <sn:imageTitle>Lancia Ypsilon rubata a Sestu</sn:imageTitle>
+      <sn:imageCaption>La Lancia Ypsilon bianca rubata a Sestu, targa EV 926ZF.</sn:imageCaption>
     </item>
   </channel>
 </rss>
