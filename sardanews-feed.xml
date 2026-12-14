@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:48:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:03:54 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -2205,6 +2205,46 @@
       <sn:imageAlt>Scena dello spettacolo Rumore al Festival Impronte di Quartu Sant'Elena</sn:imageAlt>
       <sn:imageTitle>Festival Impronte Quartu Sant'Elena Rumore</sn:imageTitle>
       <sn:imageCaption>Una scena di «Rumore», in programma il 17 dicembre a Sa Dom'e Farra.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Alà dei Sardi, perde il controllo dell'auto e finisce contro un albero in fondo a una scarpata: un ferito</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/ala-dei-sardi-incidente-auto-scarpata-albero.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:ala-dei-sardi-incidente-auto-scarpata-albero</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:30 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Alà dei Sardi</category>
+      <dc:subject>Alà dei Sardi</dc:subject>
+      <category>incidente stradale</category>
+      <dc:subject>incidente stradale</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <category>Ozieri</category>
+      <dc:subject>Ozieri</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <description>Alà dei Sardi, auto fuori strada nella notte finisce contro un albero in una scarpata: conducente ferito, estratto dai Vigili del Fuoco di Ozieri.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1Kz6j7pjpnzO8VyfiXQ7CzKmY_ui19UO-=w1600" alt="Vigili del Fuoco soccorrono un automobilista finito con l&amp;#x27;auto in una scarpata ad Alà dei Sardi" title="Incidente Alà dei Sardi auto in scarpata"&gt;&lt;figcaption&gt;I Vigili del Fuoco durante il soccorso ad Alà dei Sardi. (Foto Vigili del Fuoco)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ALÀ DEI SARDI&lt;/strong&gt; – Paura nella notte nel territorio di &lt;strong&gt;Alà dei Sardi&lt;/strong&gt;, dove un automobilista ha perso il controllo della propria auto ed è finito &lt;strong&gt;contro un albero in fondo a una scarpata&lt;/strong&gt;. L’incidente è avvenuto lungo una &lt;strong&gt;strada chiusa&lt;/strong&gt;, per cause ancora da accertare. L’uomo è rimasto ferito ed è stato soccorso sul posto.&lt;/p&gt;
+&lt;h2&gt;L’auto fuori strada nella notte&lt;/h2&gt;
+&lt;p&gt;Secondo quanto emerso nelle prime ore dopo l’incidente, il conducente stava percorrendo la strada quando, per motivi che dovranno essere chiariti, ha perso il controllo del veicolo. L’auto è uscita dalla sede stradale e ha terminato la sua corsa in fondo alla scarpata, urtando un albero. Un impatto che ha reso necessario l’intervento dei soccorritori per raggiungere il mezzo e mettere in sicurezza l’area.&lt;/p&gt;
+&lt;p&gt;La dinamica esatta non è ancora stata ricostruita: saranno gli accertamenti a stabilire che cosa abbia provocato la perdita di controllo e l’uscita di strada lungo quel tratto, chiuso al traffico.&lt;/p&gt;
+&lt;h2&gt;Estratto dai Vigili del Fuoco di Ozieri&lt;/h2&gt;
+&lt;p&gt;Sul posto sono intervenuti i &lt;strong&gt;Vigili del Fuoco di Ozieri&lt;/strong&gt;, che hanno raggiunto l’auto finita nella scarpata ed estratto l’uomo dall’abitacolo. Il ferito è stato poi affidato alle cure del personale sanitario del &lt;strong&gt;118&lt;/strong&gt;, intervenuto per prestargli assistenza.&lt;/p&gt;
+&lt;p&gt;I rilievi per ricostruire l’accaduto sono stati affidati ai &lt;strong&gt;Carabinieri della locale stazione&lt;/strong&gt;, che dovranno chiarire le cause dell’incidente avvenuto nella notte tra domenica 13 e lunedì 14 dicembre.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1Kz6j7pjpnzO8VyfiXQ7CzKmY_ui19UO-=w1600" length="122608" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1Kz6j7pjpnzO8VyfiXQ7CzKmY_ui19UO-=w1600" type="image/jpeg" medium="image">
+        <media:title>Incidente Alà dei Sardi auto in scarpata</media:title>
+        <media:description>I Vigili del Fuoco durante il soccorso ad Alà dei Sardi. (Foto Vigili del Fuoco)</media:description>
+      </media:content>
+      <sn:alias>ala-dei-sardi-incidente-auto-scarpata-albero</sn:alias>
+      <sn:metadesc>Alà dei Sardi, auto fuori strada nella notte finisce contro un albero in una scarpata: conducente ferito, estratto dai Vigili del Fuoco di Ozieri.</sn:metadesc>
+      <sn:metakey>incidente Alà dei Sardi, auto scarpata, Vigili del Fuoco Ozieri, cronaca Sardegna</sn:metakey>
+      <sn:tags>Alà dei Sardi|incidente stradale|Vigili del Fuoco|Ozieri|cronaca</sn:tags>
+      <sn:imageAlt>Vigili del Fuoco soccorrono un automobilista finito con l'auto in una scarpata ad Alà dei Sardi</sn:imageAlt>
+      <sn:imageTitle>Incidente Alà dei Sardi auto in scarpata</sn:imageTitle>
+      <sn:imageCaption>I Vigili del Fuoco durante il soccorso ad Alà dei Sardi. (Foto Vigili del Fuoco)</sn:imageCaption>
     </item>
   </channel>
 </rss>
