@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:46:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:02:18 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -1653,7 +1653,7 @@
       <category>Sardegna</category>
       <dc:subject>Sardegna</dc:subject>
       <description>A Serrenti spazzatura per terra nell'area giochi nonostante tre cestini vuoti: la denuncia dei residenti su Facebook e la richiesta di telecamere e multe.</description>
-      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1r-g9ryHQRjdeZdzQhXzTba_yngimGioE=w1600" alt="Spazzatura abbandonata in un parco, foto generica" title="Serrenti parco spazzatura"&gt;&lt;figcaption&gt;Foto generica di rifiuti abbandonati in un&amp;#x27;area verde.&lt;/figcaption&gt;&lt;/figure&gt;
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1c7pzlZNI0PBDK0xwSHn7N4cKB0ajY-pT=w1600" alt="Area giochi a Serrenti con spazzatura per terra e cestino vuoto" title="Serrenti parco spazzatura"&gt;&lt;figcaption&gt;L&amp;#x27;area giochi di Serrenti con i rifiuti per terra e il cestino vuoto.&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;&lt;strong&gt;SERRENTI&lt;/strong&gt; – Tre cestini vuoti e la spazzatura sparsa per terra, tra tavoli, panchine e giochi per bambini. È la denuncia arrivata domenica mattina dal gruppo Facebook del paese, dove una residente ha pubblicato le foto dell'area ricreativa ridotta a discarica a cielo aperto, nonostante i contenitori per i rifiuti fossero lì, a pochi passi, e completamente vuoti.&lt;/p&gt;
 &lt;p&gt;Le immagini mostrano carte, lattine e involucri abbandonati sul prato e intorno ai tavoli da picnic, in uno spazio pensato per le famiglie e per i più piccoli. Una scena che ha scatenato la rabbia dei serrentesi: in poche ore il post ha raccolto decine di reazioni e commenti, quasi tutti di indignazione.&lt;/p&gt;
@@ -1662,18 +1662,18 @@
 &lt;p&gt;Il problema, secondo molti residenti, non è la mancanza di cestini ma il rispetto delle regole più elementari: usare i contenitori invece di lasciare i rifiuti per terra. Un gesto semplice che eviterebbe di trasformare un'area giochi in un luogo degradato, proprio nei giorni in cui le famiglie vorrebbero viverla.&lt;/p&gt;
 &lt;h2&gt;Appello al rispetto degli spazi comuni&lt;/h2&gt;
 &lt;p&gt;La vicenda riapre il tema del decoro urbano e della cura degli spazi pubblici nei piccoli centri: parchi e aree verdi sono un bene di tutti e la loro pulizia dipende prima di tutto dal comportamento di chi li frequenta. I residenti chiedono più controlli e sanzioni per gli incivili, ma anche un cambio di mentalità, a partire dall'educazione dei più giovani.&lt;/p&gt;</content:encoded>
-      <enclosure url="https://lh3.googleusercontent.com/d/1r-g9ryHQRjdeZdzQhXzTba_yngimGioE=w1600" length="171113" type="image/jpeg" />
-      <media:content url="https://lh3.googleusercontent.com/d/1r-g9ryHQRjdeZdzQhXzTba_yngimGioE=w1600" type="image/jpeg" medium="image">
+      <enclosure url="https://lh3.googleusercontent.com/d/1c7pzlZNI0PBDK0xwSHn7N4cKB0ajY-pT=w1600" length="250178" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1c7pzlZNI0PBDK0xwSHn7N4cKB0ajY-pT=w1600" type="image/jpeg" medium="image">
         <media:title>Serrenti parco spazzatura</media:title>
-        <media:description>Foto generica di rifiuti abbandonati in un'area verde.</media:description>
+        <media:description>L'area giochi di Serrenti con i rifiuti per terra e il cestino vuoto.</media:description>
       </media:content>
       <sn:alias>serrenti-parco-spazzatura-cestini-vuoti</sn:alias>
       <sn:metadesc>A Serrenti spazzatura per terra nell'area giochi nonostante tre cestini vuoti: la denuncia dei residenti su Facebook e la richiesta di telecamere e multe.</sn:metadesc>
       <sn:metakey>Serrenti spazzatura parco, cestini vuoti, degrado urbano Sardegna, inciviltà</sn:metakey>
       <sn:tags>Serrenti|degrado urbano|ambiente|Sardegna</sn:tags>
-      <sn:imageAlt>Spazzatura abbandonata in un parco, foto generica</sn:imageAlt>
+      <sn:imageAlt>Area giochi a Serrenti con spazzatura per terra e cestino vuoto</sn:imageAlt>
       <sn:imageTitle>Serrenti parco spazzatura</sn:imageTitle>
-      <sn:imageCaption>Foto generica di rifiuti abbandonati in un'area verde.</sn:imageCaption>
+      <sn:imageCaption>L'area giochi di Serrenti con i rifiuti per terra e il cestino vuoto.</sn:imageCaption>
     </item>
   </channel>
 </rss>
