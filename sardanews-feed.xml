@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:02:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:07:55 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -1674,6 +1674,94 @@
       <sn:imageAlt>Area giochi a Serrenti con spazzatura per terra e cestino vuoto</sn:imageAlt>
       <sn:imageTitle>Serrenti parco spazzatura</sn:imageTitle>
       <sn:imageCaption>L'area giochi di Serrenti con i rifiuti per terra e il cestino vuoto.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna protagonista ad Artigiano in Fiera a Milano: 39 imprese in vetrina davanti a un milione di visitatori</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-artigiano-fiera-milano-2026.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-artigiano-fiera-milano-2026</guid>
+      <pubDate>Mon, 14 Dec 2026 13:09:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>artigianato</category>
+      <dc:subject>artigianato</dc:subject>
+      <category>Artigiano in Fiera</category>
+      <dc:subject>Artigiano in Fiera</dc:subject>
+      <category>Milano</category>
+      <dc:subject>Milano</dc:subject>
+      <category>imprese</category>
+      <dc:subject>imprese</dc:subject>
+      <description>Ad Artigiano in Fiera 2026 a Milano la Sardegna ha portato 39 imprese in 893 metri quadrati: un milione di visitatori per la 31ª edizione della manifestazione.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/166wreFn--ARXzB5DLBHu2Hh4BbulQVle=w1600" alt="Visitatori tra gli stand della Sardegna ad Artigiano in Fiera a Milano" title="Sardegna ad Artigiano in Fiera Milano"&gt;&lt;figcaption&gt;Gli stand della Sardegna ad Artigiano in Fiera 2026 a Fiera Milano Rho.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MILANO&lt;/strong&gt; – Trentanove imprese, &lt;strong&gt;893 metri quadrati&lt;/strong&gt; di spazio espositivo e un pubblico da &lt;strong&gt;un milione di visitatori&lt;/strong&gt;: è il bilancio della presenza della Sardegna ad &lt;strong&gt;Artigiano in Fiera 2026&lt;/strong&gt;, la manifestazione internazionale dedicata all'artigianato e alle produzioni di qualità che si è svolta dal 5 al 13 dicembre nei padiglioni di Fiera Milano Rho.&lt;/p&gt;
+&lt;p&gt;L'Isola si è presentata alla 31ª edizione della rassegna con un percorso che ha messo in vetrina tradizioni, creatività e competenze: dalla ceramica alla tessitura, dalla lavorazione del legno e del sughero alla coltelleria, dal cuoio ai metalli preziosi, fino all'intreccio e alla lavorazione del corallo. Un mosaico di saperi tramandati da generazioni, capace di attirare l'attenzione dei visitatori e di raccontare l'identità produttiva sarda.&lt;/p&gt;
+&lt;h2&gt;Una vetrina internazionale per le imprese sarde&lt;/h2&gt;
+&lt;p&gt;Le dimensioni della manifestazione danno la misura dell'occasione: a Fiera Milano Rho erano presenti &lt;strong&gt;2.700 artigiani provenienti da 80 Paesi&lt;/strong&gt;, e l'edizione 2026 ha confermato i livelli di affluenza delle ultime edizioni raggiungendo il traguardo del milione di visitatori.&lt;/p&gt;
+&lt;p&gt;Al centro della partecipazione regionale ci sono state le 39 realtà artigiane sarde, che con i propri prodotti hanno rappresentato un comparto fondamentale per il tessuto economico e culturale dell'Isola. Un patrimonio di professionalità e identità territoriali che, secondo la Regione, merita di essere sostenuto e promosso anche oltre i confini regionali, attraverso il confronto con nuovi mercati e nuove opportunità commerciali.&lt;/p&gt;
+&lt;h2&gt;Il progetto «Pane Fresco» e le 800 tipologie di pane sardo&lt;/h2&gt;
+&lt;p&gt;Nel programma della presenza sarda ha trovato spazio anche la valorizzazione della panificazione tradizionale, con la presentazione del progetto regionale &lt;strong&gt;«Pane Fresco»&lt;/strong&gt;, svoltasi il 6 dicembre alla presenza dell'assessore regionale del Turismo, Artigianato e Commercio, &lt;strong&gt;Franco Cuccureddu&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;L'iniziativa ha acceso i riflettori sul lavoro dei panificatori artigiani, custodi di un patrimonio che in Sardegna conta circa &lt;strong&gt;800 tipologie di pane&lt;/strong&gt; e rappresenta un'espressione profonda della storia e delle tradizioni delle comunità locali.&lt;/p&gt;
+&lt;p&gt;La partecipazione ad Artigiano in Fiera si inserisce nell'impegno della Regione Sardegna per la promozione e il sostegno delle imprese artigiane, valorizzando un settore che custodisce competenze, tradizioni e identità e che costituisce al tempo stesso una risorsa economica e un elemento distintivo dell'immagine dell'Isola.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/166wreFn--ARXzB5DLBHu2Hh4BbulQVle=w1600" length="377206" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/166wreFn--ARXzB5DLBHu2Hh4BbulQVle=w1600" type="image/jpeg" medium="image">
+        <media:title>Sardegna ad Artigiano in Fiera Milano</media:title>
+        <media:description>Gli stand della Sardegna ad Artigiano in Fiera 2026 a Fiera Milano Rho.</media:description>
+      </media:content>
+      <sn:alias>sardegna-artigiano-fiera-milano-2026</sn:alias>
+      <sn:metadesc>Ad Artigiano in Fiera 2026 a Milano la Sardegna ha portato 39 imprese in 893 metri quadrati: un milione di visitatori per la 31ª edizione della manifestazione.</sn:metadesc>
+      <sn:metakey>Sardegna Artigiano in Fiera Milano, artigianato sardo, imprese sarde Milano, Pane Fresco Sardegna</sn:metakey>
+      <sn:tags>Sardegna|artigianato|Artigiano in Fiera|Milano|imprese</sn:tags>
+      <sn:imageAlt>Visitatori tra gli stand della Sardegna ad Artigiano in Fiera a Milano</sn:imageAlt>
+      <sn:imageTitle>Sardegna ad Artigiano in Fiera Milano</sn:imageTitle>
+      <sn:imageCaption>Gli stand della Sardegna ad Artigiano in Fiera 2026 a Fiera Milano Rho.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Nord Sardegna primo in Italia per l'internazionalizzazione: premiate Camera di Commercio e Promocamera</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/nord-sardegna-internazionalizzazione-primo-posto-italia.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:nord-sardegna-internazionalizzazione-primo-posto-italia</guid>
+      <pubDate>Mon, 14 Dec 2026 13:10:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Nord Sardegna</category>
+      <dc:subject>Nord Sardegna</dc:subject>
+      <category>Camera di Commercio</category>
+      <dc:subject>Camera di Commercio</dc:subject>
+      <category>Promocamera</category>
+      <dc:subject>Promocamera</dc:subject>
+      <category>export</category>
+      <dc:subject>export</dc:subject>
+      <category>imprese</category>
+      <dc:subject>imprese</dc:subject>
+      <category>Sassari</category>
+      <dc:subject>Sassari</dc:subject>
+      <description>La Camera di Commercio Nord Sardegna e Promocamera prime in Italia per l'internazionalizzazione: export a 257 milioni e 346 imprese assistite nel 2025.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1-VKCUefShC7PQnU-HW8pEmeWzZFqNKpk=w1600" alt="Conferenza stampa del Sistema camerale del Nord Sardegna sul progetto SEI per l&amp;#x27;export" title="Nord Sardegna internazionalizzazione primo posto"&gt;&lt;figcaption&gt;La presentazione dei risultati del Sistema camerale del Nord Sardegna per l&amp;#x27;internazionalizzazione delle imprese.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SASSARI&lt;/strong&gt; – Il &lt;strong&gt;Sistema camerale del Nord Sardegna&lt;/strong&gt; è primo in Italia per l'internazionalizzazione delle imprese. La &lt;strong&gt;Camera di Commercio Nord Sardegna&lt;/strong&gt; e la sua Azienda Speciale &lt;strong&gt;Promocamera&lt;/strong&gt; hanno conquistato il primo posto nella graduatoria nazionale per le attività realizzate nel biennio 2024-2025 nei programmi di supporto e assistenza all'internazionalizzazione delle imprese italiane, al termine della valutazione di una Commissione nazionale che ha esaminato &lt;strong&gt;60 Camere di Commercio e 63 Aziende Speciali&lt;/strong&gt; di tutta Italia.&lt;/p&gt;
+&lt;p&gt;A fare la differenza, secondo la valutazione, sono state la solidità delle performance, la qualità progettuale e la capacità di generare impatti concreti e misurabili per le imprese del territorio, coniugando radicamento locale e apertura ai mercati globali attraverso innovazione digitale, sinergie istituzionali e coinvolgimento attivo delle aziende.&lt;/p&gt;
+&lt;h2&gt;Export in crescita: dai 205 ai 257 milioni di euro&lt;/h2&gt;
+&lt;p&gt;I numeri del quinquennio 2021-2025 raccontano una crescita costante. Le imprese assistite dallo &lt;strong&gt;Sportello S.E.I.&lt;/strong&gt; sono passate da 185 a &lt;strong&gt;346&lt;/strong&gt;, con un incremento dell'87% e il record storico nel 2025, per un totale di 1.303 imprese formate e assistite; 536 aziende hanno beneficiato del voucher fiere. Le risorse a sostegno dell'export sono salite a &lt;strong&gt;1,38 milioni di euro nel 2025&lt;/strong&gt;, contro i 441 mila euro del 2024.&lt;/p&gt;
+&lt;p&gt;Sul fronte dei risultati, l'export del Nord Sardegna è passato dai 205 milioni di euro del 2021 ai &lt;strong&gt;257 milioni del 2025&lt;/strong&gt;. Accanto al comparto lattiero-caseario, primo per valore, cresce il peso della nautica. L'Europa assorbe il 45% delle esportazioni, in crescita di quasi dieci punti percentuali nel 2025.&lt;/p&gt;
+&lt;h2&gt;«Un lavoro di sistema costruito negli anni»&lt;/h2&gt;
+&lt;p&gt;«Questo primo posto è il frutto di un lavoro di sistema, costruito negli anni con competenza e continuità», ha dichiarato la presidente di Promocamera, &lt;strong&gt;Maria Amelia Lai&lt;/strong&gt;, sottolineando l'obiettivo di accompagnare le imprese «da una dimensione locale a una globale, valorizzando l'identità e l'eccellenza delle nostre produzioni».&lt;/p&gt;
+&lt;p&gt;Per il direttore di Promocamera, &lt;strong&gt;Luigi Chessa&lt;/strong&gt;, il riconoscimento «corona un percorso lungo oltre trent'anni dedicato all'internazionalizzazione e al sostegno concreto all'export delle nostre imprese», dalle prime reti europee alle attuali piattaforme digitali integrate.&lt;/p&gt;
+&lt;h2&gt;Il piano 2026-2027: budget da 9,3 milioni di euro&lt;/h2&gt;
+&lt;p&gt;Per il biennio 2026-2027 l'obiettivo è consolidare la crescita con un budget complessivo di &lt;strong&gt;9.315.000 euro&lt;/strong&gt;, sostenuto in larga parte dalle risorse della Regione Sardegna, affiancate da fondi di programmazione europea e dal bilancio camerale.&lt;/p&gt;
+&lt;p&gt;Lo Sportello S.E.I., parte del Progetto Sostegno all'Export dell'Italia promosso da Unioncamere, continuerà a offrire alle aziende servizi gratuiti di formazione, export check-up, analisi e scelta dei mercati, piani export e consulenza sull'accesso ai finanziamenti.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1-VKCUefShC7PQnU-HW8pEmeWzZFqNKpk=w1600" length="145710" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1-VKCUefShC7PQnU-HW8pEmeWzZFqNKpk=w1600" type="image/jpeg" medium="image">
+        <media:title>Nord Sardegna internazionalizzazione primo posto</media:title>
+        <media:description>La presentazione dei risultati del Sistema camerale del Nord Sardegna per l'internazionalizzazione delle imprese.</media:description>
+      </media:content>
+      <sn:alias>nord-sardegna-internazionalizzazione-primo-posto-italia</sn:alias>
+      <sn:metadesc>La Camera di Commercio Nord Sardegna e Promocamera prime in Italia per l'internazionalizzazione: export a 257 milioni e 346 imprese assistite nel 2025.</sn:metadesc>
+      <sn:metakey>Nord Sardegna internazionalizzazione, Camera di Commercio Nord Sardegna, Promocamera, export Sardegna, imprese Nord Sardegna</sn:metakey>
+      <sn:tags>Nord Sardegna|Camera di Commercio|Promocamera|export|imprese|Sassari</sn:tags>
+      <sn:imageAlt>Conferenza stampa del Sistema camerale del Nord Sardegna sul progetto SEI per l'export</sn:imageAlt>
+      <sn:imageTitle>Nord Sardegna internazionalizzazione primo posto</sn:imageTitle>
+      <sn:imageCaption>La presentazione dei risultati del Sistema camerale del Nord Sardegna per l'internazionalizzazione delle imprese.</sn:imageCaption>
     </item>
   </channel>
 </rss>
