@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:08:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:04:43 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -1321,6 +1321,43 @@
       <sn:imageAlt>Le attrici dei Barbariciridicoli in costume nei personaggi di Tottoni Braghetta, della Giudicessa e di Vera Passera</sn:imageAlt>
       <sn:imageTitle>Tottoni Braghetta e Vera Passera a Belvì, commedia dei Barbariciridicoli</sn:imageTitle>
       <sn:imageCaption>I personaggi di «Riuscirà Tottoni Braghetta ad avere un erede dalla signorina Vera Passera???», in scena a Belvì il 17 dicembre.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Beppe Dettori torna con «Come volare»: il videoclip tra Uri, Palmavera e Porticciolo</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/beppe-dettori-come-volare-sardegna.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:beppe-dettori-come-volare-sardegna</guid>
+      <pubDate>Mon, 14 Dec 2026 12:04:43 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Beppe Dettori</category>
+      <dc:subject>Beppe Dettori</dc:subject>
+      <category>Tazenda</category>
+      <dc:subject>Tazenda</dc:subject>
+      <category>musica sarda</category>
+      <dc:subject>musica sarda</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <description>Beppe Dettori, ex voce dei Tazenda, torna con «Come volare» dal 18 dicembre: videoclip girato tra Uri, Palmavera e Porticciolo con la figlia Eleonora.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1Inv1T9EzXcSw6vUHgKiT8V5F4uAurH6b=w1600" alt="Beppe Dettori, nuovo singolo Come volare" title="Beppe Dettori Come volare"&gt;&lt;figcaption&gt;Beppe Dettori torna con il singolo «Come volare».&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SARDEGNA&lt;/strong&gt; – La Sardegna come casa, la musica come ponte tra generazioni. &lt;strong&gt;Beppe Dettori&lt;/strong&gt;, storica voce dei &lt;strong&gt;Tazenda dal 2006 al 2012&lt;/strong&gt;, torna con &lt;strong&gt;«Come volare»&lt;/strong&gt;, nuovo singolo in uscita &lt;strong&gt;venerdì 18 dicembre&lt;/strong&gt; in radio e su tutte le piattaforme digitali per Red&amp;amp;Blue, distribuzione ADA Music Italy. Un ritorno che arriva dopo la partecipazione a &lt;strong&gt;«The Voice Senior» su Rai 1&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Il cantautore sardo, 61 anni, ha scelto sonorità tra &lt;strong&gt;pop, country e rock&lt;/strong&gt;, tornando ai suoi primi amori musicali, la west coast e il country. Al centro del brano c'è un dialogo immaginario tra padre e figlia: le distanze tra generazioni, il confronto, e la scoperta che un genitore può ancora imparare dai propri figli, guardando la vita con occhi nuovi.&lt;/p&gt;
+&lt;h2&gt;Il videoclip girato tra Uri, Palmavera e Porticciolo&lt;/h2&gt;
+&lt;p&gt;Il legame con l'isola è protagonista anche del videoclip, diretto da &lt;strong&gt;Beatrice Cirronis&lt;/strong&gt;: Beppe Dettori e la figlia &lt;strong&gt;Eleonora&lt;/strong&gt; registrano il brano nello studio «La Saletta» di &lt;strong&gt;Uri&lt;/strong&gt;, mentre le immagini scorrono tra il &lt;strong&gt;complesso nuragico di Palmavera&lt;/strong&gt;, &lt;strong&gt;Porticciolo&lt;/strong&gt; e la &lt;strong&gt;Torre di Bantine Sale&lt;/strong&gt;. Paesaggi identitari che accompagnano scrittura e interpretazione, restituendo il senso più autentico della canzone.&lt;/p&gt;
+&lt;h2&gt;Una visione ottimistica della vita&lt;/h2&gt;
+&lt;p&gt;«Come volare» è anche una riflessione sul tempo che cambia il nostro sguardo: Dettori racconta di aver voluto esplorare il rapporto tra generazioni con una visione ottimistica, alla continua ricerca delle cose belle che arricchiscono l'anima. Un invito ad ascoltarsi, a superare le proprie convinzioni e a riscoprire il valore del confronto reciproco, in famiglia come nella vita.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1Inv1T9EzXcSw6vUHgKiT8V5F4uAurH6b=w1600" length="43800" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1Inv1T9EzXcSw6vUHgKiT8V5F4uAurH6b=w1600" type="image/jpeg" medium="image">
+        <media:title>Beppe Dettori Come volare</media:title>
+        <media:description>Beppe Dettori torna con il singolo «Come volare».</media:description>
+      </media:content>
+      <sn:alias>beppe-dettori-come-volare-sardegna</sn:alias>
+      <sn:metadesc>Beppe Dettori, ex voce dei Tazenda, torna con «Come volare» dal 18 dicembre: videoclip girato tra Uri, Palmavera e Porticciolo con la figlia Eleonora.</sn:metadesc>
+      <sn:metakey>Beppe Dettori Come volare, Tazenda, musica sarda, The Voice Senior, videoclip Sardegna</sn:metakey>
+      <sn:tags>Beppe Dettori|Tazenda|musica sarda|Sardegna</sn:tags>
+      <sn:imageAlt>Beppe Dettori, nuovo singolo Come volare</sn:imageAlt>
+      <sn:imageTitle>Beppe Dettori Come volare</sn:imageTitle>
+      <sn:imageCaption>Beppe Dettori torna con il singolo «Come volare».</sn:imageCaption>
     </item>
   </channel>
 </rss>
