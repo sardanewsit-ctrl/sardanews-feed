@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:09:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:45:14 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -2049,6 +2049,43 @@
       <sn:imageAlt>Ricercatrice in camice e mascherina al lavoro con un microscopio in un laboratorio di ricerca medica</sn:imageAlt>
       <sn:imageTitle>Ricerca sui tumori del pancreas in laboratorio</sn:imageTitle>
       <sn:imageCaption>Ricerca medica in laboratorio. Foto generica Pexels.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Orgosolo, incendio in una casa in via Togliatti: due sorelle in ospedale a Sassari con l'elisoccorso</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/orgosolo-incendio-casa-via-togliatti.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:orgosolo-incendio-casa-via-togliatti</guid>
+      <pubDate>Mon, 14 Dec 2026 16:44:30 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Orgosolo</category>
+      <dc:subject>Orgosolo</dc:subject>
+      <category>incendio</category>
+      <dc:subject>incendio</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <description>Incendio in una casa di via Togliatti a Orgosolo: due sorelle di 70 e 65 anni trasportate con l'elisoccorso in ospedale a Sassari in via precauzionale.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1kaFjgIzePYcy_0imKB8lh8AdEjK0Cser=w1600" alt="Vigili del Fuoco al lavoro per l&amp;#x27;incendio in una casa di via Togliatti a Orgosolo" title="Incendio casa Orgosolo via Togliatti"&gt;&lt;figcaption&gt;L&amp;#x27;intervento dei Vigili del Fuoco a Orgosolo. (Foto Vigili del Fuoco)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ORGOSOLO&lt;/strong&gt; – Momenti di paura nella &lt;strong&gt;tarda mattinata di oggi, lunedì 14 dicembre&lt;/strong&gt;, per un &lt;strong&gt;incendio scoppiato in una casa di via Togliatti&lt;/strong&gt;. All'interno dell'abitazione si trovavano &lt;strong&gt;due sorelle di 70 e 65 anni&lt;/strong&gt;, soccorse e trasportate &lt;strong&gt;in ospedale a Sassari con l'elisoccorso&lt;/strong&gt; in via precauzionale.&lt;/p&gt;
+&lt;h2&gt;L'intervento dei Vigili del Fuoco&lt;/h2&gt;
+&lt;p&gt;Sul posto sono intervenuti i &lt;strong&gt;Vigili del Fuoco del Comando provinciale di Nuoro&lt;/strong&gt;, che hanno spento le fiamme e messo in sicurezza l'area. Le immagini dell'intervento mostrano i pompieri al lavoro tra i vicoli e le abitazioni del centro, con il fumo che avvolgeva i locali interessati dal rogo.&lt;/p&gt;
+&lt;h2&gt;Le possibili cause: guasto elettrico e pellet&lt;/h2&gt;
+&lt;p&gt;Secondo i primi accertamenti effettuati nell'immediatezza dell'evento, le cause dell'incendio sarebbero riconducibili a un &lt;strong&gt;guasto di natura elettrica&lt;/strong&gt;, che ha successivamente coinvolto una &lt;strong&gt;catasta di pellet&lt;/strong&gt; presente nei locali, alimentando le fiamme e il fumo.&lt;/p&gt;
+&lt;p&gt;Le due sorelle, che si trovavano all'interno della casa al momento in cui è scoppiato l'incendio, sono state trasferite a Sassari con l'elisoccorso in via precauzionale per gli accertamenti del caso. Sull'episodio restano in corso le verifiche per chiarire con precisione l'origine del rogo.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1kaFjgIzePYcy_0imKB8lh8AdEjK0Cser=w1600" length="119135" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1kaFjgIzePYcy_0imKB8lh8AdEjK0Cser=w1600" type="image/jpeg" medium="image">
+        <media:title>Incendio casa Orgosolo via Togliatti</media:title>
+        <media:description>L'intervento dei Vigili del Fuoco a Orgosolo. (Foto Vigili del Fuoco)</media:description>
+      </media:content>
+      <sn:alias>orgosolo-incendio-casa-via-togliatti</sn:alias>
+      <sn:metadesc>Incendio in una casa di via Togliatti a Orgosolo: due sorelle di 70 e 65 anni trasportate con l'elisoccorso in ospedale a Sassari in via precauzionale.</sn:metadesc>
+      <sn:metakey>Orgosolo incendio, via Togliatti Orgosolo, Vigili del Fuoco Nuoro, elisoccorso Sassari</sn:metakey>
+      <sn:tags>Orgosolo|incendio|Vigili del Fuoco|cronaca</sn:tags>
+      <sn:imageAlt>Vigili del Fuoco al lavoro per l'incendio in una casa di via Togliatti a Orgosolo</sn:imageAlt>
+      <sn:imageTitle>Incendio casa Orgosolo via Togliatti</sn:imageTitle>
+      <sn:imageCaption>L'intervento dei Vigili del Fuoco a Orgosolo. (Foto Vigili del Fuoco)</sn:imageCaption>
     </item>
   </channel>
 </rss>
