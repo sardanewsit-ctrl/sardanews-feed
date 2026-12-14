@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:44:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:51:57 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -1074,6 +1074,46 @@
       <sn:imageAlt>Locandina della Sagra della Salsiccia di Villanova Tulo, 20 dicembre 2026</sn:imageAlt>
       <sn:imageTitle>Sagra della Salsiccia a Villanova Tulo il 20 dicembre 2026</sn:imageTitle>
       <sn:imageCaption>La locandina della Sagra della Salsiccia di Villanova Tulo.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Gattina Maky smarrita a Quartu Sant'Elena: l'appello per ritrovarla, scomparsa a Quartello</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/gattina-maky-smarrita-quartu-sant-elena.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:gattina-maky-smarrita-quartu-sant-elena</guid>
+      <pubDate>Mon, 14 Dec 2026 01:51:57 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Quartu Sant'Elena</category>
+      <dc:subject>Quartu Sant'Elena</dc:subject>
+      <category>Quartello</category>
+      <dc:subject>Quartello</dc:subject>
+      <category>gattina smarrita</category>
+      <dc:subject>gattina smarrita</dc:subject>
+      <category>animali</category>
+      <dc:subject>animali</dc:subject>
+      <category>appello</category>
+      <dc:subject>appello</dc:subject>
+      <description>Gattina Maky smarrita a Quartu Sant'Elena, zona via Italia a Quartello: ha 7 mesi, è bianca e nera. Appello e contatti per segnalare avvistamenti.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1o1cnomoVCUSclv6_7SbmO8QsxcupAx36=w1600" alt="Appello per la gattina Maky smarrita a Quartu Sant&amp;#x27;Elena" title="Gattina Maky smarrita a Quartu Sant&amp;#x27;Elena"&gt;&lt;figcaption&gt;L&amp;#x27;appello per ritrovare Maky, gattina smarrita a Quartello.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;QUARTU SANT'ELENA&lt;/strong&gt; – Si chiama &lt;strong&gt;Maky&lt;/strong&gt;, ha circa &lt;strong&gt;7 mesi&lt;/strong&gt; ed è scomparsa il &lt;strong&gt;30 novembre 2026&lt;/strong&gt; in zona &lt;strong&gt;via Italia, a Quartello&lt;/strong&gt;. La sua famiglia la cerca da due settimane e chiede aiuto a chiunque viva o passi in zona: anche una segnalazione apparentemente piccola può fare la differenza.&lt;/p&gt;
+&lt;p&gt;Maky è una gattina &lt;strong&gt;bianca e nera&lt;/strong&gt;, con il caratteristico musetto bianco, macchioline nere sul naso e una piccola macchia nera sotto il mento. Ha gli occhi verdi e le orecchie nere, come si vede nella foto dell'appello.&lt;/p&gt;
+&lt;h2&gt;È abituata a vivere in casa, potrebbe essere nascosta&lt;/h2&gt;
+&lt;p&gt;La gattina è abituata a vivere in casa e fuori dal suo ambiente potrebbe essere &lt;strong&gt;molto spaventata e nascosta&lt;/strong&gt;, magari senza farsi vedere né sentire. Per questo la famiglia chiede gentilmente ai residenti della zona di controllare &lt;strong&gt;garage, cantine, giardini e ripostigli&lt;/strong&gt;, anche quelli che vengono aperti di rado: un gatto spaventato può restare immobile e in silenzio per giorni in un angolo riparato.&lt;/p&gt;
+&lt;p&gt;Chi dovesse avvistarla è invitato a non rincorrerla, per non spaventarla ulteriormente, ma a segnalare subito il luogo e l'orario dell'avvistamento.&lt;/p&gt;
+&lt;h2&gt;Come segnalare un avvistamento&lt;/h2&gt;
+&lt;p&gt;Per qualsiasi informazione è possibile contattare la famiglia al numero &lt;strong&gt;333 8270051&lt;/strong&gt; oppure via email all'indirizzo &lt;strong&gt;clamoruso@yahoo.it&lt;/strong&gt;. Condividere l'appello, soprattutto tra chi abita a Quartello e nelle zone vicine di Quartu Sant'Elena, può aiutare Maky a tornare a casa.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1o1cnomoVCUSclv6_7SbmO8QsxcupAx36=w1600" length="224238" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1o1cnomoVCUSclv6_7SbmO8QsxcupAx36=w1600" type="image/jpeg" medium="image">
+        <media:title>Gattina Maky smarrita a Quartu Sant'Elena</media:title>
+        <media:description>L'appello per ritrovare Maky, gattina smarrita a Quartello.</media:description>
+      </media:content>
+      <sn:alias>gattina-maky-smarrita-quartu-sant-elena</sn:alias>
+      <sn:metadesc>Gattina Maky smarrita a Quartu Sant'Elena, zona via Italia a Quartello: ha 7 mesi, è bianca e nera. Appello e contatti per segnalare avvistamenti.</sn:metadesc>
+      <sn:metakey>gattina smarrita Quartu Sant'Elena, Maky gatta smarrita, Quartello via Italia, animali smarriti Sardegna</sn:metakey>
+      <sn:tags>Quartu Sant'Elena|Quartello|gattina smarrita|animali|appello</sn:tags>
+      <sn:imageAlt>Appello per la gattina Maky smarrita a Quartu Sant'Elena</sn:imageAlt>
+      <sn:imageTitle>Gattina Maky smarrita a Quartu Sant'Elena</sn:imageTitle>
+      <sn:imageCaption>L'appello per ritrovare Maky, gattina smarrita a Quartello.</sn:imageCaption>
     </item>
   </channel>
 </rss>
