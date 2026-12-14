@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:53:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:11:30 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -2124,6 +2124,45 @@
       <sn:imageAlt>Mario Mereu di Capoterra alla Ruota della Fortuna dopo la vincita di 113mila euro</sn:imageAlt>
       <sn:imageTitle>Mario Mereu Capoterra Ruota della Fortuna</sn:imageTitle>
       <sn:imageCaption>Mario Mereu, il concorrente di Capoterra che ha vinto 113mila euro alla Ruota della Fortuna.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sassari, Filippo Caccamo al Teatro Comunale con «Fuori di Tela» per Frequenze</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sassari-filippo-caccamo-fuori-di-tela-teatro-comunale.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sassari-filippo-caccamo-fuori-di-tela-teatro-comunale</guid>
+      <pubDate>Mon, 14 Dec 2026 17:11:27 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sassari</category>
+      <dc:subject>Sassari</dc:subject>
+      <category>Filippo Caccamo</category>
+      <dc:subject>Filippo Caccamo</dc:subject>
+      <category>Teatro Comunale</category>
+      <dc:subject>Teatro Comunale</dc:subject>
+      <category>Frequenze</category>
+      <dc:subject>Frequenze</dc:subject>
+      <category>spettacoli</category>
+      <dc:subject>spettacoli</dc:subject>
+      <description>Sassari, venerdì 18 dicembre Filippo Caccamo porta «Fuori di Tela» al Teatro Comunale per la rassegna Frequenze: biglietti su suonidiversi.it.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1BPEmna9Wq1vy0Ooz3jHr81d-IRgagNsE=w1600" alt="Filippo Caccamo sul palco durante uno spettacolo teatrale" title="Filippo Caccamo a Sassari per Frequenze"&gt;&lt;figcaption&gt;Filippo Caccamo sul palco. Foto fornita dall'ufficio stampa.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;SASSARI&lt;/strong&gt; – &lt;strong&gt;Filippo Caccamo&lt;/strong&gt; arriva in Sardegna con &lt;strong&gt;«Fuori di Tela»&lt;/strong&gt;: l'appuntamento è per &lt;strong&gt;venerdì 18 dicembre&lt;/strong&gt; al &lt;strong&gt;Teatro Comunale di Sassari&lt;/strong&gt;, in viale Trieste 5, nell'ambito della prima edizione di &lt;strong&gt;Frequenze&lt;/strong&gt;, la rassegna che unisce spettacolo e attualità e mette al centro la valorizzazione del territorio. I biglietti sono disponibili sul sito &lt;a href="https://suonidiversi.it"&gt;suonidiversi.it&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;«Fuori di Tela», dalla scuola alle assurdità quotidiane&lt;/h2&gt;
+&lt;p&gt;Lo spettacolo, partito lo scorso autunno, ha registrato il tutto esaurito nella quasi totalità delle date, confermando il forte legame tra Caccamo e il pubblico teatrale. Con «Fuori di Tela» l'attore amplia il proprio percorso artistico: ai racconti del mondo della scuola, che lo hanno reso popolare, si affianca uno sguardo più ampio sulle piccole e grandi assurdità della vita quotidiana, lette e filtrate attraverso la storia dell'arte.&lt;/p&gt;
+&lt;p&gt;Un cambio di prospettiva che mantiene la cifra comica e narrativa di Caccamo, ma sposta il racconto oltre i banchi di scuola, tra opere d'arte, personaggi e situazioni in cui il pubblico può riconoscersi.&lt;/p&gt;
+&lt;h2&gt;Frequenze, la rassegna che valorizza il territorio&lt;/h2&gt;
+&lt;p&gt;Frequenze è promossa dall'&lt;strong&gt;Associazione Suoni Diversi&lt;/strong&gt; e finanziata con il contributo della &lt;strong&gt;Regione Sardegna&lt;/strong&gt;. Attraverso artisti di rilievo nazionale, la rassegna punta a promuovere la ricchezza culturale dell'Isola, stimolare il dialogo e favorire nuove forme di partecipazione, con eventi pensati per pubblici diversi e occasioni di incontro e confronto.&lt;/p&gt;
+&lt;p&gt;La prima edizione ha già portato in Sardegna, tra gli altri, Andrea Pennacchi, Luca Bizzarri, i Jethro Tull, Stefano Nazzi, Panariello, Madame e Daniela Lucangeli in estate, e in autunno Antonio Ornano e Baz al Teatro Verdi di Sassari, Angelo Branduardi al Teatro Comunale e Paolo Buonvino al Teatro Civico di Alghero. Ora tocca a Filippo Caccamo, venerdì 18 dicembre, chiudere il calendario annunciato al Teatro Comunale di Sassari.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1BPEmna9Wq1vy0Ooz3jHr81d-IRgagNsE=w1600" length="342984" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1BPEmna9Wq1vy0Ooz3jHr81d-IRgagNsE=w1600" type="image/jpeg" medium="image">
+        <media:title>Filippo Caccamo a Sassari per Frequenze</media:title>
+        <media:description>Filippo Caccamo sul palco. Foto fornita dall'ufficio stampa.</media:description>
+      </media:content>
+      <sn:alias>sassari-filippo-caccamo-fuori-di-tela-teatro-comunale</sn:alias>
+      <sn:metadesc>Sassari, venerdì 18 dicembre Filippo Caccamo porta «Fuori di Tela» al Teatro Comunale per la rassegna Frequenze: biglietti su suonidiversi.it.</sn:metadesc>
+      <sn:metakey>Filippo Caccamo Sassari, Fuori di Tela, Teatro Comunale Sassari, rassegna Frequenze</sn:metakey>
+      <sn:tags>Sassari|Filippo Caccamo|Teatro Comunale|Frequenze|spettacoli</sn:tags>
+      <sn:imageAlt>Filippo Caccamo sul palco durante uno spettacolo teatrale</sn:imageAlt>
+      <sn:imageTitle>Filippo Caccamo a Sassari per Frequenze</sn:imageTitle>
+      <sn:imageCaption>Filippo Caccamo sul palco. Foto fornita dall'ufficio stampa.</sn:imageCaption>
     </item>
   </channel>
 </rss>
