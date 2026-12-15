@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:42:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:29:47 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -1681,6 +1681,49 @@
       <sn:imageAlt>Auto di servizio dei Carabinieri con lampeggianti sul tetto, ripresa frontalmente e parcheggiata</sn:imageAlt>
       <sn:imageTitle>Bosa, 37enne arrestato per rapina</sn:imageTitle>
       <sn:imageCaption>Un'auto dei Carabinieri: a Bosa un 37enne è stato arrestato dopo la rapina dell'auto a un 40enne (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna, impianti con autorizzazione integrata ambientale: irregolarità nel 57% dei casi controllati dall'Arpas</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-impianti-aia-irregolarita-57-arpas-2025.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-impianti-aia-irregolarita-57-arpas-2025</guid>
+      <pubDate>Tue, 15 Dec 2026 13:30:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>Arpas</category>
+      <dc:subject>Arpas</dc:subject>
+      <category>ambiente</category>
+      <dc:subject>ambiente</dc:subject>
+      <category>impianti industriali</category>
+      <dc:subject>impianti industriali</dc:subject>
+      <category>controlli ambientali</category>
+      <dc:subject>controlli ambientali</dc:subject>
+      <category>AIA</category>
+      <dc:subject>AIA</dc:subject>
+      <description>Sardegna, impianti con autorizzazione integrata ambientale: nel 2025 irregolarità nel 57% dei casi verificati dall'Arpas, non conformità in aumento.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://images.pexels.com/photos/15893879/pexels-photo-15893879.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" alt="Impianto industriale con ciminiere a bande rosse e bianche e fumo denso sotto un cielo coperto (foto generica)" title="Sardegna, irregolarità nel 57% degli impianti AIA controllati"&gt;&lt;figcaption&gt;Un impianto industriale: in Sardegna irregolarità nel 57% dei casi controllati dall&amp;#x27;Arpas (foto generica)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;In Sardegna, più di un impianto su due tra quelli sottoposti a verifica non è risultato pienamente in regola: le irregolarità riguardano il 57% dei casi controllati.&lt;/strong&gt; È il dato che emerge dalle verifiche condotte dall'&lt;strong&gt;Arpas&lt;/strong&gt;, l'Agenzia regionale per la protezione dell'ambiente, sugli impianti dotati di &lt;strong&gt;autorizzazione integrata ambientale&lt;/strong&gt;, come riportato dall'ANSA. Nel &lt;strong&gt;2025&lt;/strong&gt;, inoltre, le non conformità rilevate durante i controlli sono risultate &lt;strong&gt;in aumento&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;SARDEGNA&lt;/strong&gt; – Il bilancio delle ispezioni restituisce dunque un quadro critico per una parte significativa delle installazioni produttive dell'isola soggette al regime autorizzativo più stringente in materia ambientale. Una quota del 57% significa che, nella maggioranza delle verifiche, i tecnici dell'Agenzia hanno riscontrato scostamenti rispetto alle prescrizioni contenute nelle autorizzazioni o alle norme che regolano l'esercizio degli impianti.&lt;/p&gt;
+&lt;h2&gt;Cosa prevede l'autorizzazione integrata ambientale&lt;/h2&gt;
+&lt;p&gt;L'autorizzazione integrata ambientale, conosciuta con la sigla &lt;strong&gt;AIA&lt;/strong&gt;, è il provvedimento che disciplina in un unico atto gli impatti di un impianto su &lt;strong&gt;aria, acqua, suolo e produzione di rifiuti&lt;/strong&gt;, superando la logica dei controlli separati per singola matrice. L'obiettivo è evitare che la riduzione dell'inquinamento in un comparto si traduca nel suo trasferimento in un altro, imponendo ai gestori l'adozione delle &lt;strong&gt;migliori tecniche disponibili&lt;/strong&gt; e il rispetto di limiti e prescrizioni precise, accompagnati da piani di monitoraggio.&lt;/p&gt;
+&lt;p&gt;Proprio il rispetto di quelle prescrizioni è l'oggetto delle verifiche dell'Arpas, che svolge un ruolo tecnico-scientifico di controllo e supporto alle autorità competenti, con attività di sopralluogo, misure e campionamenti sulle matrici ambientali.&lt;/p&gt;
+&lt;h2&gt;Non conformità in aumento nel 2025&lt;/h2&gt;
+&lt;p&gt;Il dato più significativo, oltre alla percentuale complessiva, è l'andamento: nel 2025 le non conformità accertate durante le verifiche sono cresciute. Un segnale che chiama in causa direttamente i gestori degli impianti, tenuti a garantire la piena corrispondenza tra quanto autorizzato e quanto effettivamente realizzato e gestito, dalla conduzione dei processi produttivi alla manutenzione, fino alla documentazione e ai monitoraggi previsti.&lt;/p&gt;
+&lt;p&gt;Per i territori che ospitano le installazioni, il rispetto delle prescrizioni AIA è una garanzia essenziale di tutela della salute e dell'ambiente. L'aumento delle irregolarità rilevate dall'Arpas riapre quindi il tema dell'efficacia dei controlli e della rapidità con cui le criticità accertate vengono corrette dai gestori, così da riportare gli impianti entro i limiti fissati dalle autorizzazioni.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://images.pexels.com/photos/15893879/pexels-photo-15893879.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" length="0" type="image/jpeg" />
+      <media:content url="https://images.pexels.com/photos/15893879/pexels-photo-15893879.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" type="image/jpeg" medium="image">
+        <media:title>Sardegna, irregolarità nel 57% degli impianti AIA controllati</media:title>
+        <media:description>Un impianto industriale: in Sardegna irregolarità nel 57% dei casi controllati dall'Arpas (foto generica)</media:description>
+      </media:content>
+      <sn:alias>sardegna-impianti-aia-irregolarita-57-arpas-2025</sn:alias>
+      <sn:metadesc>Sardegna, impianti con autorizzazione integrata ambientale: nel 2025 irregolarità nel 57% dei casi verificati dall'Arpas, non conformità in aumento.</sn:metadesc>
+      <sn:metakey>impianti AIA Sardegna, controlli Arpas 2025, autorizzazione integrata ambientale, irregolarità impianti Sardegna, ambiente Sardegna</sn:metakey>
+      <sn:tags>Sardegna|Arpas|ambiente|impianti industriali|controlli ambientali|AIA</sn:tags>
+      <sn:imageAlt>Impianto industriale con ciminiere a bande rosse e bianche e fumo denso sotto un cielo coperto (foto generica)</sn:imageAlt>
+      <sn:imageTitle>Sardegna, irregolarità nel 57% degli impianti AIA controllati</sn:imageTitle>
+      <sn:imageCaption>Un impianto industriale: in Sardegna irregolarità nel 57% dei casi controllati dall'Arpas (foto generica)</sn:imageCaption>
     </item>
   </channel>
 </rss>
