@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:14:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:15:14 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -2382,6 +2382,135 @@
       <sn:imageAlt>Erbe essiccate pestate in un mortaio, foto generica di benessere naturale</sn:imageAlt>
       <sn:imageTitle>Ashwagandha, a cosa serve</sn:imageTitle>
       <sn:imageCaption>Ashwagandha, pianta ayurvedica usata come integratore per stress e sonno (foto generica Pexels).</sn:imageCaption>
+    </item>
+    <item>
+      <title>Alghero, «Un dono per Alghero»: il 21 dicembre giornata di donazione del sangue con Alghero Calcio e Alguer Rugby</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/alghero-un-dono-per-alghero-donazione-sangue-21-dicembre.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:alghero-un-dono-per-alghero-donazione-sangue-21-dicembre</guid>
+      <pubDate>Tue, 15 Dec 2026 09:12:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Alghero</category>
+      <dc:subject>Alghero</dc:subject>
+      <category>donazione sangue</category>
+      <dc:subject>donazione sangue</dc:subject>
+      <category>solidarietà</category>
+      <dc:subject>solidarietà</dc:subject>
+      <category>Alghero Calcio</category>
+      <dc:subject>Alghero Calcio</dc:subject>
+      <category>Alguer Rugby</category>
+      <dc:subject>Alguer Rugby</dc:subject>
+      <category>Fratres Alghero</category>
+      <dc:subject>Fratres Alghero</dc:subject>
+      <description>Alghero, lunedì 21 dicembre dalle 8 alle 12 davanti al Centro Trasfusionale dell'Ospedale Civile torna «Un dono per Alghero», giornata di donazione del sangue promossa da Alghero Calcio e Alguer Rugby.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1q67c9hmNtdOq7Ii2MRztYt5R67LRUnBt=w1600" alt="Locandina di «Un dono per Alghero», giornata di donazione del sangue del 21 dicembre 2026 ad Alghero" title="Un dono per Alghero, locandina della donazione del sangue"&gt;&lt;figcaption&gt;La locandina di «Un dono per Alghero», in programma lunedì 21 dicembre 2026 dalle 8 alle 12 davanti al Centro Trasfusionale di Alghero.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ALGHERO&lt;/strong&gt; – Lo sport algherese si mobilita fuori dal campo per la &lt;strong&gt;donazione del sangue&lt;/strong&gt;. &lt;strong&gt;Lunedì 21 dicembre 2026&lt;/strong&gt; torna &lt;strong&gt;«Un dono per Alghero»&lt;/strong&gt;, la mattinata di solidarietà promossa dall'&lt;strong&gt;Alghero Calcio&lt;/strong&gt; e dall'&lt;strong&gt;Alguer Rugby&lt;/strong&gt;, in collaborazione con &lt;strong&gt;Oktoberfest Sardegna&lt;/strong&gt; e &lt;strong&gt;Fratres Alghero&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Appuntamento dalle 8 alle 12 in via Don Minzoni&lt;/h2&gt;
+&lt;p&gt;L'iniziativa si svolgerà &lt;strong&gt;dalle 8 alle 12&lt;/strong&gt; davanti al &lt;strong&gt;Centro Trasfusionale dell'Ospedale Civile di Alghero&lt;/strong&gt;, in &lt;strong&gt;via Don Minzoni&lt;/strong&gt;. Lo slogan scelto dagli organizzatori è &lt;strong&gt;«Fai un gesto da campione: dona anche tu»&lt;/strong&gt;: un invito rivolto a tifosi, sportivi e a tutta la cittadinanza a compiere un gesto semplice ma fondamentale, che assume un valore ancora più importante a ridosso delle festività natalizie.&lt;/p&gt;
+&lt;h2&gt;Calcio e rugby insieme per sensibilizzare i donatori&lt;/h2&gt;
+&lt;p&gt;La giornata nasce per sensibilizzare la comunità sull'importanza della donazione di sangue e per dare un contributo concreto a chi ne ha bisogno. La società giallorossa invita i propri sostenitori e tutti gli algheresi a partecipare numerosi, in una mattinata in cui calcio e rugby fanno squadra nel segno dell'impegno sociale.&lt;/p&gt;
+&lt;p&gt;Per chi vuole aderire, l'appuntamento è quindi per la mattina di &lt;strong&gt;lunedì 21 dicembre ad Alghero&lt;/strong&gt;, davanti al Centro Trasfusionale: un'occasione per trasformare la passione sportiva in solidarietà verso i pazienti che ogni giorno hanno bisogno di sangue.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1q67c9hmNtdOq7Ii2MRztYt5R67LRUnBt=w1600" length="258998" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1q67c9hmNtdOq7Ii2MRztYt5R67LRUnBt=w1600" type="image/jpeg" medium="image">
+        <media:title>Un dono per Alghero, locandina della donazione del sangue</media:title>
+        <media:description>La locandina di «Un dono per Alghero», in programma lunedì 21 dicembre 2026 dalle 8 alle 12 davanti al Centro Trasfusionale di Alghero.</media:description>
+      </media:content>
+      <sn:alias>alghero-un-dono-per-alghero-donazione-sangue-21-dicembre</sn:alias>
+      <sn:metadesc>Alghero, il 21 dicembre dalle 8 alle 12 «Un dono per Alghero»: donazione del sangue davanti al Centro Trasfusionale con Alghero Calcio e Alguer Rugby.</sn:metadesc>
+      <sn:metakey>Un dono per Alghero, donazione sangue Alghero, Alghero Calcio, Alguer Rugby, Fratres Alghero, Centro Trasfusionale Alghero, 21 dicembre</sn:metakey>
+      <sn:tags>Alghero|donazione sangue|solidarietà|Alghero Calcio|Alguer Rugby|Fratres Alghero</sn:tags>
+      <sn:imageAlt>Locandina di «Un dono per Alghero», giornata di donazione del sangue del 21 dicembre 2026 ad Alghero</sn:imageAlt>
+      <sn:imageTitle>Un dono per Alghero, locandina della donazione del sangue</sn:imageTitle>
+      <sn:imageCaption>La locandina di «Un dono per Alghero», in programma lunedì 21 dicembre 2026 dalle 8 alle 12 davanti al Centro Trasfusionale di Alghero.</sn:imageCaption>
+    </item>
+    <item>
+      <title>La Maddalena, Antonino ospite in piazza Garibaldi il 18 dicembre con i classici del suo Christmas Tour</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/la-maddalena-antonino-christmas-tour-18-dicembre.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:la-maddalena-antonino-christmas-tour-18-dicembre</guid>
+      <pubDate>Tue, 15 Dec 2026 09:13:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>La Maddalena</category>
+      <dc:subject>La Maddalena</dc:subject>
+      <category>Antonino</category>
+      <dc:subject>Antonino</dc:subject>
+      <category>musica</category>
+      <dc:subject>musica</dc:subject>
+      <category>Natale</category>
+      <dc:subject>Natale</dc:subject>
+      <category>concerti Sardegna</category>
+      <dc:subject>concerti Sardegna</dc:subject>
+      <category>Christmas Tour</category>
+      <dc:subject>Christmas Tour</dc:subject>
+      <description>La Maddalena, venerdì 18 dicembre alle 19.30 in piazza Garibaldi Antonino sarà ospite con i classici natalizi del suo Christmas Tour, da «Silent Night» a «O Holy Night».</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1JocjTr7smYb6wazYEabWxd6haVsqytnS=w1600" alt="Antonino sorridente in giacca di jeans, foto autorizzata del Christmas Tour" title="Antonino, Christmas Tour a La Maddalena il 18 dicembre"&gt;&lt;figcaption&gt;Antonino, vincitore della quarta edizione di Amici, sarà ospite a La Maddalena il 18 dicembre con il suo Christmas Tour. Foto autorizzata.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;LA MADDALENA&lt;/strong&gt; – I grandi classici del Natale arrivano in &lt;strong&gt;piazza Garibaldi&lt;/strong&gt; con la voce di &lt;strong&gt;Antonino&lt;/strong&gt;. Il cantante, vincitore della quarta edizione di &lt;strong&gt;«Amici di Maria De Filippi»&lt;/strong&gt;, sarà ospite a La Maddalena &lt;strong&gt;venerdì 18 dicembre 2026 alle 19.30&lt;/strong&gt;, nell'unica tappa sarda del suo &lt;strong&gt;Christmas Tour&lt;/strong&gt; invernale.&lt;/p&gt;
+&lt;h2&gt;Da «Silent Night» a «All I Want for Christmas Is You»&lt;/h2&gt;
+&lt;p&gt;Il tour, in programma per tutto dicembre e gennaio in piazze e teatri italiani, ripropone dal vivo le canzoni natalizie tratte dall'album &lt;strong&gt;«Christmas»&lt;/strong&gt;, disponibile in digitale. In scaletta i brani più amati della tradizione internazionale: da &lt;strong&gt;«Silent Night»&lt;/strong&gt;, &lt;strong&gt;«White Christmas»&lt;/strong&gt; e &lt;strong&gt;«O Holy Night»&lt;/strong&gt; fino a &lt;strong&gt;«Hallelujah»&lt;/strong&gt;, &lt;strong&gt;«Oh Happy Day»&lt;/strong&gt;, &lt;strong&gt;«Let It Snow!»&lt;/strong&gt; e &lt;strong&gt;«All I Want for Christmas Is You»&lt;/strong&gt;, con &lt;strong&gt;«Christmas Please Baby Come Home»&lt;/strong&gt; come brano portante dello spettacolo.&lt;/p&gt;
+&lt;p&gt;«Torna puntuale il mio tour invernale con le canzoni amate da tutte le generazioni, tra live più intimi e teatri con orchestra», racconta Antonino, che definisce «Christmas» un live «prezioso ed emozionante», prodotto e curato da &lt;strong&gt;Scuderie Musicali&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Uno spettacolo di 60-80 minuti&lt;/h2&gt;
+&lt;p&gt;Il format del Christmas Live Tour prevede &lt;strong&gt;60-80 minuti di musica dal vivo&lt;/strong&gt; con la band, in un'atmosfera elegante e profondamente natalizia che alterna momenti intimi a passaggi più coinvolgenti, valorizzando l'intensità interpretativa che ha reso Antonino una delle voci più riconoscibili della musica italiana.&lt;/p&gt;
+&lt;p&gt;Per il pubblico maddalenino l'appuntamento è quindi &lt;strong&gt;il 18 dicembre alle 19.30 in piazza Garibaldi&lt;/strong&gt;, per rivivere il Natale attraverso le canzoni che hanno accompagnato intere generazioni.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1JocjTr7smYb6wazYEabWxd6haVsqytnS=w1600" length="208898" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1JocjTr7smYb6wazYEabWxd6haVsqytnS=w1600" type="image/jpeg" medium="image">
+        <media:title>Antonino, Christmas Tour a La Maddalena il 18 dicembre</media:title>
+        <media:description>Antonino, vincitore della quarta edizione di Amici, sarà ospite a La Maddalena il 18 dicembre con il suo Christmas Tour. Foto autorizzata.</media:description>
+      </media:content>
+      <sn:alias>la-maddalena-antonino-christmas-tour-18-dicembre</sn:alias>
+      <sn:metadesc>La Maddalena, il 18 dicembre alle 19.30 in piazza Garibaldi Antonino ospite del Christmas Tour con i grandi classici del Natale, da Silent Night a O Holy Night.</sn:metadesc>
+      <sn:metakey>Antonino La Maddalena, Christmas Tour Antonino, concerto Natale La Maddalena, piazza Garibaldi, Antonino Amici, 18 dicembre</sn:metakey>
+      <sn:tags>La Maddalena|Antonino|musica|Natale|concerti Sardegna|Christmas Tour</sn:tags>
+      <sn:imageAlt>Antonino sorridente in giacca di jeans, foto autorizzata del Christmas Tour</sn:imageAlt>
+      <sn:imageTitle>Antonino, Christmas Tour a La Maddalena il 18 dicembre</sn:imageTitle>
+      <sn:imageCaption>Antonino, vincitore della quarta edizione di Amici, sarà ospite a La Maddalena il 18 dicembre con il suo Christmas Tour. Foto autorizzata.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna, passaggio generazionale: l'Isola quarta in Italia, il 9% delle imprese pronto al subentro entro 5 anni</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-passaggio-generazionale-imprese-confartigianato.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-passaggio-generazionale-imprese-confartigianato</guid>
+      <pubDate>Tue, 15 Dec 2026 09:14:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>imprese</category>
+      <dc:subject>imprese</dc:subject>
+      <category>artigianato</category>
+      <dc:subject>artigianato</dc:subject>
+      <category>Confartigianato</category>
+      <dc:subject>Confartigianato</dc:subject>
+      <category>passaggio generazionale</category>
+      <dc:subject>passaggio generazionale</dc:subject>
+      <category>economia</category>
+      <dc:subject>economia</dc:subject>
+      <category>demografia</category>
+      <dc:subject>demografia</dc:subject>
+      <description>Sardegna quarta in Italia per passaggio generazionale: l'8,9% delle imprese familiari è pronto al subentro entro 5 anni, secondo Confartigianato su dati Istat. Ma l'inverno demografico minaccia il ricambio.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1YvCoSWeIQo4uiHP3nS9x638lkCClWpbY=w1600" alt="Un artigiano al lavoro al tornio nel suo laboratorio, foto generica" title="Passaggio generazionale nelle imprese sarde"&gt;&lt;figcaption&gt;Un artigiano al lavoro nel suo laboratorio. Foto generica Pexels.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Quasi &lt;strong&gt;un'impresa sarda su dieci&lt;/strong&gt; è pronta a passare di mano entro i prossimi cinque anni. Con l'&lt;strong&gt;8,9%&lt;/strong&gt; delle aziende a controllo familiare orientate al &lt;strong&gt;passaggio generazionale&lt;/strong&gt;, la Sardegna è &lt;strong&gt;quarta in Italia&lt;/strong&gt; per propensione al subentro, ma a frenare lo slancio è il &lt;strong&gt;calo demografico&lt;/strong&gt; più pesante del Paese, che rischia di lasciare le aziende senza eredi e senza giovani imprenditori.&lt;/p&gt;
+&lt;h2&gt;Il dato: 8,9%, sopra la media nazionale&lt;/h2&gt;
+&lt;p&gt;È quanto emerge dalle elaborazioni dell'&lt;strong&gt;Ufficio Studi di Confartigianato Imprese Sardegna&lt;/strong&gt; su fonte &lt;strong&gt;Istat&lt;/strong&gt;, diffuse il 15 dicembre 2026. Nel breve e medio termine l'8,9% delle imprese regionali attive con &lt;strong&gt;almeno 3 addetti&lt;/strong&gt;, controllate da persone fisiche o famiglie, affronterà un ricambio generazionale: un valore superato solo dalla Provincia Autonoma di Trento (11,9%), dal Friuli-Venezia Giulia (10,5%) e da Bolzano (9,8%), e superiore a Lombardia (8,8%), Veneto (8,5%), Piemonte (8,0%) ed Emilia-Romagna (7,8%). La media nazionale si ferma al &lt;strong&gt;7,9%&lt;/strong&gt;, quella del Mezzogiorno al 7,0%.&lt;/p&gt;
+&lt;p&gt;Il dato si innesta su una tendenza già positiva: tra il &lt;strong&gt;2016 e il 2022&lt;/strong&gt; il 7,7% delle imprese sarde ha effettuato un passaggio generazionale, con una crescita del &lt;strong&gt;4,1%&lt;/strong&gt; rispetto al ciclo precedente (2012-2018), in netta controtendenza rispetto al calo nazionale del 1,9%. L'Isola è la sesta regione italiana per crescita del fenomeno.&lt;/p&gt;
+&lt;h2&gt;Meloni: «Dinamismo imprenditoriale contro l'inverno demografico»&lt;/h2&gt;
+&lt;p&gt;«Se da una parte l'Isola si distingue tra le aree più dinamiche per propensione al passaggio generazionale, dall'altro sconta un invecchiamento della popolazione che rischia di prosciugare il bacino di futuri imprenditori», avverte &lt;strong&gt;Giacomo Meloni&lt;/strong&gt;, presidente di Confartigianato Imprese Sardegna, parlando di un dinamismo che «si scontra frontalmente con il più acuto inverno demografico d'Italia».&lt;/p&gt;
+&lt;p&gt;Le proiezioni Istat al &lt;strong&gt;2050&lt;/strong&gt; (scenario mediano) stimano infatti per la Sardegna un crollo del &lt;strong&gt;36,3%&lt;/strong&gt; della popolazione in età lavorativa (20-64 anni) rispetto al 2025, pari a &lt;strong&gt;331mila persone in meno&lt;/strong&gt;: la flessione percentuale peggiore tra tutte le regioni, quasi doppia rispetto alla media nazionale (-19,6%). Senza un adeguato ricambio anagrafico, reperire eredi o collaboratori preparati a rilevare le attività rischia di compromettere la continuità di molte aziende, soprattutto nelle aree interne.&lt;/p&gt;
+&lt;h2&gt;Gli aiuti regionali e le richieste di Confartigianato&lt;/h2&gt;
+&lt;p&gt;Per difendere il tessuto produttivo isolano, Meloni chiede interventi tempestivi: &lt;strong&gt;pacchetti integrati di affiancamento, supporto fiscale, valutazione aziendale e incentivi al subentro&lt;/strong&gt;. In questa direzione va già la misura dell'&lt;strong&gt;Assessorato regionale all'Artigianato&lt;/strong&gt;, che copre a fondo perduto fino all'&lt;strong&gt;80%&lt;/strong&gt; delle spese per la transizione (notarili, adeguamento di impianti e locali, acquisto di attrezzature e macchinari), quota che sale all'&lt;strong&gt;85%&lt;/strong&gt; per imprese giovanili, femminili e con sede nei piccoli comuni. Secondo Confartigianato, però, servono ulteriori miglioramenti e una campagna informativa più efficace per far conoscere l'opportunità alla platea dei potenziali beneficiari.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1YvCoSWeIQo4uiHP3nS9x638lkCClWpbY=w1600" length="174152" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1YvCoSWeIQo4uiHP3nS9x638lkCClWpbY=w1600" type="image/jpeg" medium="image">
+        <media:title>Passaggio generazionale nelle imprese sarde</media:title>
+        <media:description>Un artigiano al lavoro nel suo laboratorio. Foto generica Pexels.</media:description>
+      </media:content>
+      <sn:alias>sardegna-passaggio-generazionale-imprese-confartigianato</sn:alias>
+      <sn:metadesc>Sardegna quarta in Italia per passaggio generazionale: l'8,9% delle imprese è pronto al subentro entro 5 anni. Ma mancano giovani imprenditori.</sn:metadesc>
+      <sn:metakey>passaggio generazionale Sardegna, imprese sarde, Confartigianato Sardegna, subentro aziendale, artigianato Sardegna, inverno demografico, Giacomo Meloni</sn:metakey>
+      <sn:tags>Sardegna|imprese|artigianato|Confartigianato|passaggio generazionale|economia|demografia</sn:tags>
+      <sn:imageAlt>Un artigiano al lavoro al tornio nel suo laboratorio, foto generica</sn:imageAlt>
+      <sn:imageTitle>Passaggio generazionale nelle imprese sarde</sn:imageTitle>
+      <sn:imageCaption>Un artigiano al lavoro nel suo laboratorio. Foto generica Pexels.</sn:imageCaption>
     </item>
   </channel>
 </rss>
