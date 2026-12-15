@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:09:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:40:45 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -2897,6 +2897,49 @@
       <sn:imageAlt>Un attore del Teatro dei Venti in costume con cilindro durante lo spettacolo in piazza Sulis ad Alghero per FestivAlguer</sn:imageAlt>
       <sn:imageTitle>FestivAlguer ad Alghero, il Teatro dei Venti in piazza Sulis</sn:imageTitle>
       <sn:imageCaption>Un momento dello spettacolo del Teatro dei Venti in piazza Sulis ad Alghero, nel weekend di FestivAlguer dall'11 al 13 dicembre 2026.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Monastir, maxi-rissa al centro di accoglienza: 40 coinvolti, due feriti e mezzi dei carabinieri danneggiati</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/monastir-maxi-rissa-centro-accoglienza.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:monastir-maxi-rissa-centro-accoglienza</guid>
+      <pubDate>Tue, 15 Dec 2026 23:39:51 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Monastir</category>
+      <dc:subject>Monastir</dc:subject>
+      <category>centro di accoglienza</category>
+      <dc:subject>centro di accoglienza</dc:subject>
+      <category>maxi-rissa</category>
+      <dc:subject>maxi-rissa</dc:subject>
+      <category>carabinieri</category>
+      <dc:subject>carabinieri</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <category>migranti</category>
+      <dc:subject>migranti</dc:subject>
+      <description>Maxi-rissa al centro di accoglienza di Monastir: 30-40 coinvolti tra algerini e afghani, due feriti, tre denunciati e mezzi dei carabinieri danneggiati.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1lMIc9jHk4GLuld3DzuESASPgpWTmA6hc=w1600" alt="Auto della Polizia all&amp;#x27;ingresso del centro di accoglienza di Monastir" title="Monastir, ingresso del centro di accoglienza"&gt;&lt;figcaption&gt;L&amp;#x27;ingresso del centro di accoglienza di Monastir, teatro della maxi-rissa tra ospiti.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MONASTIR&lt;/strong&gt; – Serata di forte tensione al &lt;strong&gt;centro di accoglienza per migranti di Monastir&lt;/strong&gt;, dove una maxi-rissa ha coinvolto &lt;strong&gt;tra 30 e 40 persone&lt;/strong&gt;. Il bilancio è di &lt;strong&gt;due feriti&lt;/strong&gt;, &lt;strong&gt;tre cittadini algerini denunciati&lt;/strong&gt; e alcuni &lt;strong&gt;mezzi delle forze dell’ordine danneggiati&lt;/strong&gt; durante gli scontri.&lt;/p&gt;
+&lt;p&gt;Secondo la ricostruzione dei carabinieri intervenuti sul posto, a fronteggiarsi sono stati un gruppo di ospiti algerini e uno di afghani. La tensione sarebbe esplosa per una questione legata al &lt;strong&gt;diritto di accesso alla mensa&lt;/strong&gt;: prima una lite verbale molto accesa, poi il passaggio allo scontro fisico.&lt;/p&gt;
+&lt;h2&gt;Spranghe, bastoni e pietre dentro il centro&lt;/h2&gt;
+&lt;p&gt;Dopo le prime urla, alcuni partecipanti avrebbero indossato passamontagna e impugnato &lt;strong&gt;spranghe e bastoni&lt;/strong&gt;. I due gruppi sono entrati in contatto più volte, colpendosi anche con &lt;strong&gt;pietre e altri oggetti&lt;/strong&gt; trovati all’interno della struttura. La situazione è rimasta critica finché non sono arrivati in rinforzo il &lt;strong&gt;Battaglione carabinieri&lt;/strong&gt; e altre pattuglie dell’Arma.&lt;/p&gt;
+&lt;p&gt;All’arrivo dei militari, molti dei coinvolti si sono dati alla fuga, lasciando sul terreno armi improvvisate e passamontagna. Nel corso dell’intervento sono stati danneggiati anche alcuni veicoli delle forze dell’ordine.&lt;/p&gt;
+&lt;h2&gt;Due feriti, tre denunciati e indagini in corso&lt;/h2&gt;
+&lt;p&gt;I due feriti rientrano tra i tre cittadini algerini denunciati; le loro condizioni non hanno richiesto il trasporto in ospedale. I carabinieri stanno ora lavorando per &lt;strong&gt;identificare tutte le persone che hanno preso parte alla rissa&lt;/strong&gt; e chiarire nel dettaglio la sequenza degli scontri, le responsabilità individuali e l’origine della lite scoppiata per l’accesso alla mensa.&lt;/p&gt;
+&lt;p&gt;L’episodio riaccende l’attenzione sulla gestione della convivenza all’interno del centro di Monastir e sulla necessità di prevenire nuove escalation tra gli ospiti.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1lMIc9jHk4GLuld3DzuESASPgpWTmA6hc=w1600" length="376214" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1lMIc9jHk4GLuld3DzuESASPgpWTmA6hc=w1600" type="image/jpeg" medium="image">
+        <media:title>Monastir, ingresso del centro di accoglienza</media:title>
+        <media:description>L'ingresso del centro di accoglienza di Monastir, teatro della maxi-rissa tra ospiti.</media:description>
+      </media:content>
+      <sn:alias>monastir-maxi-rissa-centro-accoglienza</sn:alias>
+      <sn:metadesc>Monastir, maxi-rissa al centro di accoglienza: 30-40 coinvolti, due feriti, tre denunciati e mezzi dei carabinieri danneggiati. Indagini in corso.</sn:metadesc>
+      <sn:metakey>Monastir maxi-rissa, centro accoglienza Monastir, rissa migranti Monastir, carabinieri Monastir, cronaca Sardegna</sn:metakey>
+      <sn:tags>Monastir|centro di accoglienza|maxi-rissa|carabinieri|cronaca Sardegna|migranti</sn:tags>
+      <sn:imageAlt>Auto della Polizia all'ingresso del centro di accoglienza di Monastir</sn:imageAlt>
+      <sn:imageTitle>Monastir, ingresso del centro di accoglienza</sn:imageTitle>
+      <sn:imageCaption>L'ingresso del centro di accoglienza di Monastir, teatro della maxi-rissa tra ospiti.</sn:imageCaption>
     </item>
   </channel>
 </rss>
