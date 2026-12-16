@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:19:05 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -3164,6 +3164,49 @@
       <sn:imageAlt>Finanzieri del Gruppo di Olbia con il pacco e i panetti di hashish sequestrati</sn:imageAlt>
       <sn:imageTitle>Hashish sequestrato a Olbia dalla Guardia di Finanza</sn:imageTitle>
       <sn:imageCaption>I finanzieri del Gruppo di Olbia con il pacco proveniente dalla Spagna e i 900 grammi di hashish sequestrati.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Valledoria, incendiata sotto casa la Fiat 500 di un carabiniere in congedo: atto doloso</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/valledoria-fiat-500-carabiniere-congedo-incendiata.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:valledoria-fiat-500-carabiniere-congedo-incendiata</guid>
+      <pubDate>Wed, 16 Dec 2026 11:10:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Valledoria</category>
+      <dc:subject>Valledoria</dc:subject>
+      <category>Sassari</category>
+      <dc:subject>Sassari</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <category>incendio doloso</category>
+      <dc:subject>incendio doloso</dc:subject>
+      <category>auto incendiata</category>
+      <dc:subject>auto incendiata</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <description>Valledoria, la Fiat 500 di un carabiniere in congedo è stata incendiata sotto casa. Danni gravi alla parte posteriore: l'incendio è ritenuto doloso e sono in corso accertamenti.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1CPO--ja9qe0Nzyv8I-AEsVB8Erl5Kecu=w1600" alt="Pattuglia dei Carabinieri della Compagnia di Sassari" title="Carabinieri Compagnia di Sassari"&gt;&lt;figcaption&gt;Una pattuglia dei Carabinieri della Compagnia di Sassari.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;VALLEDORIA&lt;/strong&gt; – Una &lt;strong&gt;Fiat 500&lt;/strong&gt; parcheggiata sotto casa è stata data alle fiamme a Valledoria. L'auto appartiene a un &lt;strong&gt;carabiniere in congedo&lt;/strong&gt; e l'incendio viene ritenuto di &lt;strong&gt;origine dolosa&lt;/strong&gt;: qualcuno avrebbe appiccato il fuoco al veicolo, provocando gravi danni soprattutto nella parte posteriore.&lt;/p&gt;
+&lt;p&gt;La vettura, di colore bianco, è rimasta ferma nel punto in cui era stata lasciata, davanti all'abitazione del proprietario. Le fiamme hanno annerito il passaruota e il parafango posteriore sinistro, lasciando segni evidenti sulla carrozzeria. Il resto dell'auto non risulta completamente distrutto, ma i danni sono consistenti e richiederanno una verifica tecnica prima di un eventuale ripristino.&lt;/p&gt;
+&lt;h2&gt;Fiamme concentrate nella parte posteriore&lt;/h2&gt;
+&lt;p&gt;Il rogo si è sviluppato in una zona ben precisa della Fiat 500, elemento che rafforza l'ipotesi di un gesto volontario. Non si tratterebbe quindi di un guasto improvviso o di un cortocircuito, ma di un incendio provocato intenzionalmente contro un'auto appartenente a un ex militare dell'Arma.&lt;/p&gt;
+&lt;p&gt;Proprio la professione passata del proprietario rende l'episodio particolarmente delicato. Al momento non sono stati resi noti elementi che consentano di collegare l'attacco a eventuali minacce precedenti o a vicende personali, e ogni ricostruzione sul movente dovrà attendere gli accertamenti investigativi.&lt;/p&gt;
+&lt;h2&gt;Indagini per individuare i responsabili&lt;/h2&gt;
+&lt;p&gt;Sull'accaduto sono in corso le verifiche per chiarire come sia stato appiccato il fuoco e se nella zona vi siano immagini di videosorveglianza utili a identificare chi si è avvicinato all'auto. Fondamentali potranno essere anche eventuali testimonianze di residenti che abbiano notato movimenti sospetti, rumori o la presenza di persone estranee nei pressi dell'abitazione.&lt;/p&gt;
+&lt;p&gt;L'episodio ha destato preoccupazione a Valledoria, anche perché l'incendio è avvenuto sotto casa, in un contesto residenziale. Chi ha informazioni utili può rivolgersi alle forze dell'ordine: ogni dettaglio potrebbe aiutare a risalire ai responsabili di un gesto che, oltre al danno materiale, rappresenta un segnale inquietante per il proprietario e per la comunità.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1CPO--ja9qe0Nzyv8I-AEsVB8Erl5Kecu=w1600" length="79836" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1CPO--ja9qe0Nzyv8I-AEsVB8Erl5Kecu=w1600" type="image/jpeg" medium="image">
+        <media:title>Carabinieri Compagnia di Sassari</media:title>
+        <media:description>Una pattuglia dei Carabinieri della Compagnia di Sassari.</media:description>
+      </media:content>
+      <sn:alias>valledoria-fiat-500-carabiniere-congedo-incendiata</sn:alias>
+      <sn:metadesc>Valledoria, incendiata sotto casa la Fiat 500 di un carabiniere in congedo: danni alla parte posteriore e ipotesi di atto doloso. Accertamenti in corso.</sn:metadesc>
+      <sn:metakey>Valledoria auto incendiata, Fiat 500 carabiniere in congedo, incendio doloso Valledoria, cronaca Valledoria, Sassari</sn:metakey>
+      <sn:tags>Valledoria|Sassari|cronaca|incendio doloso|auto incendiata|Carabinieri</sn:tags>
+      <sn:imageAlt>Pattuglia dei Carabinieri della Compagnia di Sassari</sn:imageAlt>
+      <sn:imageTitle>Carabinieri Compagnia di Sassari</sn:imageTitle>
+      <sn:imageCaption>Una pattuglia dei Carabinieri della Compagnia di Sassari.</sn:imageCaption>
     </item>
   </channel>
 </rss>
