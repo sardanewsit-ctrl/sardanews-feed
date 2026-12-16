@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:34:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:43:02 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -3471,6 +3471,44 @@
       <sn:imageAlt>Deiezioni di cavalli sul fondo sterrato della passeggiata del Molentargius a Quartu</sn:imageAlt>
       <sn:imageTitle>Quartu, Molentargius: deiezioni di cavalli sulla passeggiata</sn:imageTitle>
       <sn:imageCaption>Le deiezioni di cavalli fotografate sulla passeggiata del Molentargius, tra Quartu e Cagliari.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Olbia, Edith smarrita in via Lamberti: appello urgente per la cagnolina di 14 anni</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/olbia-edith-cane-smarrita-via-lamberti-appello.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:olbia-edith-cane-smarrita-via-lamberti-appello</guid>
+      <pubDate>Wed, 16 Dec 2026 19:40:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Olbia</category>
+      <dc:subject>Olbia</dc:subject>
+      <category>animali smarriti</category>
+      <dc:subject>animali smarriti</dc:subject>
+      <category>cane smarrito</category>
+      <dc:subject>cane smarrito</dc:subject>
+      <category>appello</category>
+      <dc:subject>appello</dc:subject>
+      <description>Olbia, Edith smarrita in via Lamberti e via Veronese: cagnolina di 14 anni, segugio maremmano e spinone. Appello urgente, telefono 3930290888.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1_jcDUrrnU81uCsVrUl6sqg7zkruEZpmp=w1600" alt="Edith, cagnolina di 14 anni smarrita a Olbia tra via Lamberti e via Veronese" title="Olbia, Edith smarrita in via Lamberti"&gt;&lt;figcaption&gt;Edith, 14 anni, smarrita a Olbia tra via Lamberti e via Veronese. Segnalazioni al 3930290888.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;OLBIA&lt;/strong&gt; – Appello urgente a &lt;strong&gt;Olbia&lt;/strong&gt; per &lt;strong&gt;Edith&lt;/strong&gt;, cagnolina di &lt;strong&gt;14 anni&lt;/strong&gt; smarrita di nuovo oggi, &lt;strong&gt;mercoledì 16 dicembre 2026&lt;/strong&gt;, nella zona tra &lt;strong&gt;via Lamberti e via Veronese&lt;/strong&gt;. La proprietaria chiede aiuto a chiunque l'abbia vista o la veda in queste ore: per segnalazioni e ritrovamento il numero da chiamare subito è il &lt;strong&gt;3930290888&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Edith è un incrocio tra &lt;strong&gt;segugio maremmano e spinone&lt;/strong&gt;, di &lt;strong&gt;taglia media&lt;/strong&gt;, con il pelo lungo &lt;strong&gt;grigio-marrone&lt;/strong&gt; e il muso ormai imbiancato dall'età, come si vede nella foto diffusa con l'appello. È descritta come &lt;strong&gt;buonissima e docile&lt;/strong&gt;: chi dovesse incontrarla può avvicinarsi con calma e contattare immediatamente la famiglia, senza inseguirla per non spaventarla.&lt;/p&gt;
+&lt;h2&gt;Zona dello smarrimento e come aiutare&lt;/h2&gt;
+&lt;p&gt;La cagnolina si è persa nella zona di &lt;strong&gt;via Lamberti / via Veronese&lt;/strong&gt;, a Olbia, e potrebbe essersi spostata nelle vie vicine o essersi rifugiata in un cortile, in un giardino o in un'area tranquilla. A 14 anni Edith è un cane anziano: ogni ora conta, anche per il freddo della sera e per i rischi del traffico.&lt;/p&gt;
+&lt;p&gt;Chi abita in zona è invitato a controllare cortili, garage e spazi verdi e a prestare attenzione a eventuali guaiti o a un cane spaesato. In caso di avvistamento, l'indicazione è chiamare subito il &lt;strong&gt;3930290888&lt;/strong&gt;, indicando con precisione luogo e orario, e se possibile restare a distanza tenendola d'occhio fino all'arrivo della proprietaria.&lt;/p&gt;
+&lt;h2&gt;Condividete l'appello&lt;/h2&gt;
+&lt;p&gt;«Aiutatemi a trovare Edith», scrive la proprietaria, chiedendo di condividere l'appello il più possibile: ogni condivisione può riportarla prima a casa. Chi ha informazioni utili, anche solo un avvistamento, contatti subito il &lt;strong&gt;3930290888&lt;/strong&gt;.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1_jcDUrrnU81uCsVrUl6sqg7zkruEZpmp=w1600" length="189044" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1_jcDUrrnU81uCsVrUl6sqg7zkruEZpmp=w1600" type="image/jpeg" medium="image">
+        <media:title>Olbia, Edith smarrita in via Lamberti</media:title>
+        <media:description>Edith, 14 anni, smarrita a Olbia tra via Lamberti e via Veronese. Segnalazioni al 3930290888.</media:description>
+      </media:content>
+      <sn:alias>olbia-edith-cane-smarrita-via-lamberti-appello</sn:alias>
+      <sn:metadesc>Olbia, Edith smarrita tra via Lamberti e via Veronese: 14 anni, taglia media, pelo grigio-marrone. Segnalazioni al 3930290888.</sn:metadesc>
+      <sn:metakey>Olbia cane smarrito Edith, Edith smarrita Olbia, cane perso via Lamberti Olbia, animali smarriti Olbia, segugio maremmano spinone</sn:metakey>
+      <sn:tags>Olbia|animali smarriti|cane smarrito|appello</sn:tags>
+      <sn:imageAlt>Edith, cagnolina di 14 anni smarrita a Olbia tra via Lamberti e via Veronese</sn:imageAlt>
+      <sn:imageTitle>Olbia, Edith smarrita in via Lamberti</sn:imageTitle>
+      <sn:imageCaption>Edith, 14 anni, smarrita a Olbia tra via Lamberti e via Veronese. Segnalazioni al 3930290888.</sn:imageCaption>
     </item>
   </channel>
 </rss>
