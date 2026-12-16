@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:19:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:26:58 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -3552,6 +3552,47 @@
       <sn:imageAlt>Tre atleti del Team Sardegna Special Olympics con la divisa rossa sorridono a Cagliari</sn:imageAlt>
       <sn:imageTitle>Cagliari, atleti Special Olympics del Team Sardegna</sn:imageTitle>
       <sn:imageCaption>Atleti del Team Sardegna di Special Olympics Italia. A Cagliari il 18 dicembre la Convention Regionale e la presentazione degli atleti per Santiago 2027.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sinnai, mille lacci per uccellagione tra Sette Fratelli e casa: uomo denunciato dalla Forestale</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sinnai-forestale-500-lacci-sette-fratelli-uomo-denunciato.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sinnai-forestale-500-lacci-sette-fratelli-uomo-denunciato</guid>
+      <pubDate>Wed, 16 Dec 2026 23:27:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sinnai</category>
+      <dc:subject>Sinnai</dc:subject>
+      <category>Sette Fratelli</category>
+      <dc:subject>Sette Fratelli</dc:subject>
+      <category>Corpo Forestale</category>
+      <dc:subject>Corpo Forestale</dc:subject>
+      <category>uccellagione</category>
+      <dc:subject>uccellagione</dc:subject>
+      <category>animali</category>
+      <dc:subject>animali</dc:subject>
+      <description>Sinnai, Forestale trova circa 500 lacci ai Sette Fratelli e altri 500 in casa di un residente: denunciato per uccellagione e maltrattamento, sequestrate reti e trappole.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1VnuBN6vRL9mnO048V5Ln5KMxcAk_Dwbe=w1600" alt="Sequestro della Forestale a Sinnai con reti, gabbia, trappole e selvaggina" title="Sinnai, sequestro Forestale per uccellagione"&gt;&lt;figcaption&gt;Il materiale sequestrato dalla Forestale a Sinnai: reti, gabbia, trappole e selvaggina. (Foto Corpo Forestale)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SINNAI&lt;/strong&gt; – Circa &lt;strong&gt;cinquecento lacci&lt;/strong&gt; sistemati lungo un solo sentiero ai piedi dei &lt;strong&gt;Sette Fratelli&lt;/strong&gt; e altri cinquecento già pronti in casa: è il bilancio dell'operazione della &lt;strong&gt;stazione forestale di Sinnai&lt;/strong&gt;, conclusa con la denuncia di un residente del paese per &lt;strong&gt;uccellagione e maltrattamento di animali&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Le trappole nel bosco, in crine di cavallo, erano pensate soprattutto per i tordi. Ma un laccio non seleziona la preda: può stringersi anche su pettirossi e altri piccoli uccelli protetti. È questa cattura indiscriminata con mezzi fissi, tra lacci e reti, a configurare l'uccellagione, vietata in tutta Italia.&lt;/p&gt;
+&lt;h2&gt;Perquisizione disposta dalla Procura&lt;/h2&gt;
+&lt;p&gt;Dagli accertamenti sul sentiero gli agenti sono risaliti a un uomo di Sinnai. Su segnalazione della Forestale, la &lt;strong&gt;Procura della Repubblica di Cagliari&lt;/strong&gt; ha disposto la perquisizione della sua abitazione.&lt;/p&gt;
+&lt;p&gt;In casa sono stati sequestrati, oltre ai lacci e a una scorta di crine, &lt;strong&gt;cinque reti&lt;/strong&gt;, una gabbia per catturare uccelli vivi, diverse trappole a scatto e un laccio d'acciaio per animali di grossa taglia, come cervi e cinghiali. Trovati anche colombacci, tordi, pettirossi, un cinghiale già sezionato e &lt;strong&gt;due sacche piene di piume&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Denuncia e appello sulle «grive»&lt;/h2&gt;
+&lt;p&gt;Secondo la Forestale, gli animali presi in lacci e reti possono subire una lunga agonia: per questo, oltre all'uccellagione, è scattata la denuncia per maltrattamento ai sensi dell'articolo 544-ter del Codice penale. Le indagini preliminari sono in corso e per l'uomo vale la presunzione di innocenza.&lt;/p&gt;
+&lt;p&gt;Gli agenti rivolgono infine un appello ai consumatori, in particolare sulle tradizionali «grive», mazzi di otto uccelli, di solito tordi e merli legati con un rametto di mirto. Acquistare o detenere selvaggina di provenienza illecita può comportare violazioni di legge e rischi per la salute, senza garanzie su origine e conservazione: l'invito è a rifiutare la selvaggina di frodo anche se offerta in regalo.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1VnuBN6vRL9mnO048V5Ln5KMxcAk_Dwbe=w1600" length="245474" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1VnuBN6vRL9mnO048V5Ln5KMxcAk_Dwbe=w1600" type="image/jpeg" medium="image">
+        <media:title>Sinnai, sequestro Forestale per uccellagione</media:title>
+        <media:description>Il materiale sequestrato dalla Forestale a Sinnai: reti, gabbia, trappole e selvaggina. (Foto Corpo Forestale)</media:description>
+      </media:content>
+      <sn:alias>sinnai-forestale-500-lacci-sette-fratelli-uomo-denunciato</sn:alias>
+      <sn:metadesc>Sinnai, mille lacci per uccellagione tra Sette Fratelli e casa: uomo denunciato dalla Forestale, sequestrate cinque reti e trappole.</sn:metadesc>
+      <sn:metakey>Sinnai Forestale lacci, uccellagione Sinnai, Sette Fratelli lacci tordi, uomo denunciato Sinnai, Corpo Forestale Sardegna</sn:metakey>
+      <sn:tags>Sinnai|Sette Fratelli|Corpo Forestale|uccellagione|animali</sn:tags>
+      <sn:imageAlt>Sequestro della Forestale a Sinnai con reti, gabbia, trappole e selvaggina</sn:imageAlt>
+      <sn:imageTitle>Sinnai, sequestro Forestale per uccellagione</sn:imageTitle>
+      <sn:imageCaption>Il materiale sequestrato dalla Forestale a Sinnai: reti, gabbia, trappole e selvaggina. (Foto Corpo Forestale)</sn:imageCaption>
     </item>
   </channel>
 </rss>
