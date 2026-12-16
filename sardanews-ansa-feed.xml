@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:38:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:24:58 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -2926,6 +2926,49 @@
       <sn:imageAlt>L'Università di Sassari, dove oltre 25 anni fa è nata la ricerca sulla polimerizzazione frontale</sn:imageAlt>
       <sn:imageTitle>Sassari, la ricerca dell'Università arriva nello spazio</sn:imageTitle>
       <sn:imageCaption>Sassari, la polimerizzazione frontale dell'Università testata sulla Stazione spaziale internazionale (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari-Roma, contrordine Aeroitalia: voli fino al 16 maggio 2027, biglietti di nuovo in vendita</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-roma-aeroitalia-voli-fino-16-maggio-2027-biglietti.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-roma-aeroitalia-voli-fino-16-maggio-2027-biglietti</guid>
+      <pubDate>Wed, 16 Dec 2026 19:30:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Roma Fiumicino</category>
+      <dc:subject>Roma Fiumicino</dc:subject>
+      <category>Aeroitalia</category>
+      <dc:subject>Aeroitalia</dc:subject>
+      <category>continuità territoriale</category>
+      <dc:subject>continuità territoriale</dc:subject>
+      <category>voli</category>
+      <dc:subject>voli</dc:subject>
+      <category>Regione Sardegna</category>
+      <dc:subject>Regione Sardegna</dc:subject>
+      <description>Cagliari-Roma Fiumicino, chiarimento Regione-Aeroitalia: voli garantiti fino al 16 maggio 2027 e vendita biglietti ripristinata tra oggi e domani.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.ansa.it/webimages/img_1280x720/2026/12/16/71f3f6ed82d7d525187ae5df700dd822.jpg" alt="Un aereo Aeroitalia sulla rotta Cagliari-Roma Fiumicino, voli garantiti fino al 16 maggio 2027" title="Cagliari-Roma Aeroitalia voli fino al 16 maggio 2027"&gt;&lt;figcaption&gt;Cagliari-Roma, Aeroitalia vola fino al 16 maggio 2027: biglietti di nuovo in vendita (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Contrordine sulla Cagliari-Roma Fiumicino: Aeroitalia continuerà a volare fino al 16 maggio 2027&lt;/strong&gt; e rimetterà in vendita i biglietti per i voli programmati fino a quella data. Il chiarimento tra &lt;strong&gt;Regione Sardegna&lt;/strong&gt; e compagnia chiude, almeno per ora, l'incertezza aperta dall'annuncio di cancellazione dei collegamenti dal 28 marzo.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Come riportato dall'ANSA, l'assessora regionale dei Trasporti ha annunciato che &lt;strong&gt;tra oggi e domani&lt;/strong&gt; sarà ripristinata la vendita dei biglietti. Aeroitalia, in un avviso ai passeggeri, spiega che la Regione ha &lt;strong&gt;annullato la precedente comunicazione&lt;/strong&gt; sui servizi aerei in regime di continuità territoriale sulla tratta Cagliari–Roma Fiumicino e viceversa: per questo la compagnia provvederà a rimettere in vendita i biglietti fino al &lt;strong&gt;16 maggio 2027&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Perché il 16 maggio&lt;/h2&gt;
+&lt;p&gt;La data coincide con i &lt;strong&gt;sei mesi di preavviso&lt;/strong&gt; previsti dal decreto ministeriale 213 del 2025 per l'eventuale uscita del vettore, dopo la comunicazione con cui Aeroitalia aveva formalizzato la rinuncia alla rotta. Sulla Cagliari-Fiumicino la compagnia opera finora &lt;strong&gt;senza compensazione&lt;/strong&gt;, avendo accettato gli oneri di servizio pubblico.&lt;/p&gt;
+&lt;p&gt;Nel frattempo la Regione lavora al nuovo affidamento: il disegno di legge da &lt;strong&gt;96 milioni di euro in tre anni&lt;/strong&gt; per rimettere a gara la rotta con compensazione è atteso in Aula il &lt;strong&gt;29 dicembre&lt;/strong&gt;. Solo dopo l'approvazione potrà partire il bando europeo per individuare il vettore che garantirà il collegamento dopo il 16 maggio.&lt;/p&gt;
+&lt;h2&gt;Cosa devono fare i passeggeri&lt;/h2&gt;
+&lt;p&gt;Chi deve viaggiare tra Cagliari e Roma Fiumicino nei prossimi mesi potrà quindi tornare ad acquistare i biglietti Aeroitalia per le date fino al 16 maggio 2027, una volta completato il ripristino della vendita annunciato per oggi o domani. Resta da definire chi opererà la rotta dal &lt;strong&gt;17 maggio&lt;/strong&gt;, con quali frequenze e tariffe agevolate per i residenti.&lt;/p&gt;
+&lt;p&gt;La Cagliari-Roma è il collegamento più trafficato dell'isola, essenziale per lavoro, salute e studio: il chiarimento evita un vuoto dal 28 marzo, ma la partita sul futuro della continuità territoriale resta aperta.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.ansa.it/webimages/img_1280x720/2026/12/16/71f3f6ed82d7d525187ae5df700dd822.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.ansa.it/webimages/img_1280x720/2026/12/16/71f3f6ed82d7d525187ae5df700dd822.jpg" type="image/jpeg" medium="image">
+        <media:title>Cagliari-Roma Aeroitalia voli fino al 16 maggio 2027</media:title>
+        <media:description>Cagliari-Roma, Aeroitalia vola fino al 16 maggio 2027: biglietti di nuovo in vendita (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>cagliari-roma-aeroitalia-voli-fino-16-maggio-2027-biglietti</sn:alias>
+      <sn:metadesc>Cagliari-Roma Fiumicino, chiarimento Regione-Aeroitalia: voli garantiti fino al 16 maggio 2027 e vendita biglietti ripristinata tra oggi e domani.</sn:metadesc>
+      <sn:metakey>Aeroitalia Cagliari Roma, continuità territoriale Sardegna, voli 16 maggio 2027, biglietti Aeroitalia, Regione Sardegna</sn:metakey>
+      <sn:tags>Cagliari|Roma Fiumicino|Aeroitalia|continuità territoriale|voli|Regione Sardegna</sn:tags>
+      <sn:imageAlt>Un aereo Aeroitalia sulla rotta Cagliari-Roma Fiumicino, voli garantiti fino al 16 maggio 2027</sn:imageAlt>
+      <sn:imageTitle>Cagliari-Roma Aeroitalia voli fino al 16 maggio 2027</sn:imageTitle>
+      <sn:imageCaption>Cagliari-Roma, Aeroitalia vola fino al 16 maggio 2027: biglietti di nuovo in vendita (Foto ANSA)</sn:imageCaption>
     </item>
   </channel>
 </rss>
