@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:05:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:22:53 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -3389,6 +3389,47 @@
       <sn:imageAlt>Il vescovo Mario Farci a Iglesias con in mano la statuina del Presepe 2026 insieme alle delegazioni di Confartigianato e Coldiretti</sn:imageAlt>
       <sn:imageTitle>Iglesias, la statuina del Presepe 2026 consegnata al vescovo Farci</sn:imageTitle>
       <sn:imageCaption>La consegna a Iglesias della statuina del Presepe 2026 al vescovo Mario Farci da parte di Confartigianato Sud Sardegna e Coldiretti Iglesias-Carbonia.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sinnai, cibo abbandonato in via Emilia: la denuncia dei residenti</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sinnai-via-emilia-rifiuti-cibo-abbandonato.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sinnai-via-emilia-rifiuti-cibo-abbandonato</guid>
+      <pubDate>Wed, 16 Dec 2026 17:25:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sinnai</category>
+      <dc:subject>Sinnai</dc:subject>
+      <category>via Emilia</category>
+      <dc:subject>via Emilia</dc:subject>
+      <category>rifiuti abbandonati</category>
+      <dc:subject>rifiuti abbandonati</dc:subject>
+      <category>spreco alimentare</category>
+      <dc:subject>spreco alimentare</dc:subject>
+      <category>decoro urbano</category>
+      <dc:subject>decoro urbano</dc:subject>
+      <description>Sinnai, busta con contenitori di cibo abbandonata in via Emilia: foto nel gruppo Sinnai e dintorni, indignazione dei residenti per lo spreco.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1LJFvZksaYSUYE9O2pxBMSmzBxXiSfAfb=w1600" alt="Busta con contenitori di cibo abbandonata sul bordo di via Emilia a Sinnai" title="Sinnai, cibo abbandonato in via Emilia"&gt;&lt;figcaption&gt;La busta con contenitori di cibo abbandonata in via Emilia a Sinnai, fotografata dai residenti.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SINNAI&lt;/strong&gt; – Una busta con &lt;strong&gt;contenitori di cibo ancora pieni&lt;/strong&gt; abbandonata sul bordo di &lt;strong&gt;via Emilia&lt;/strong&gt; ha scatenato l'indignazione dei residenti di Sinnai. La foto, pubblicata nel gruppo Facebook «Sinnai e dintorni» con il commento «Via Emilia, no comment», mostra pasta, riso e altri pasti lasciati tra l'erba, a pochi passi dalla carreggiata.&lt;/p&gt;
+&lt;p&gt;Nel giro di poche ore la segnalazione ha raccolto &lt;strong&gt;oltre venti commenti&lt;/strong&gt;, quasi tutti di rabbia e sconcerto. In molti sottolineano lo spreco: quel cibo, invece di finire in strada, avrebbe potuto aiutare chi ne ha davvero bisogno. Altri residenti segnalano che non sarebbe la prima volta e che in zona comparirebbe ogni tanto una busta nuova.&lt;/p&gt;
+&lt;h2&gt;Indignazione per lo spreco&lt;/h2&gt;
+&lt;p&gt;Il tema che ricorre nei commenti è uno solo: la vergogna di buttare pasti pronti mentre tante famiglie fanno fatica ad arrivare a fine mese. «Se non ne hai bisogno, lasciali a chi ne ha veramente», è il senso di molti interventi, tra chi chiede più controlli e chi invoca sanzioni per chi abbandona rifiuti.&lt;/p&gt;
+&lt;p&gt;La vicenda riaccende anche il tema del &lt;strong&gt;decoro urbano&lt;/strong&gt; nelle strade periferiche di Sinnai, dove l'abbandono di sacchetti e rifiuti ingombranti resta una piaga segnalata spesso dai cittadini. Via Emilia, strada di collegamento nella zona di Sant'Antonio, è già al centro in questi giorni dell'iniziativa di pulizia «Puliamo il Mondo» in programma sabato 19 dicembre.&lt;/p&gt;
+&lt;h2&gt;Appello al rispetto e alle segnalazioni&lt;/h2&gt;
+&lt;p&gt;I residenti chiedono maggiore attenzione e invitano chi vede episodi simili a segnalarli. Abbandonare rifiuti è vietato e può comportare sanzioni; per i pasti in eccesso esistono invece canali di solidarietà e associazioni che possono redistribuirli a chi ne ha bisogno, evitando sprechi e degrado.&lt;/p&gt;
+&lt;p&gt;La foto di via Emilia resta l'immagine di un gesto che la comunità sinnaese non accetta: cibo buttato in strada, mentre in paese c'è chi quel pasto lo avrebbe accolto con gratitudine.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1LJFvZksaYSUYE9O2pxBMSmzBxXiSfAfb=w1600" length="2236380" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1LJFvZksaYSUYE9O2pxBMSmzBxXiSfAfb=w1600" type="image/jpeg" medium="image">
+        <media:title>Sinnai, cibo abbandonato in via Emilia</media:title>
+        <media:description>La busta con contenitori di cibo abbandonata in via Emilia a Sinnai, fotografata dai residenti.</media:description>
+      </media:content>
+      <sn:alias>sinnai-via-emilia-rifiuti-cibo-abbandonato</sn:alias>
+      <sn:metadesc>Sinnai, cibo abbandonato in via Emilia: busta con pasti pieni sul bordo strada, foto e indignazione dei residenti per lo spreco.</sn:metadesc>
+      <sn:metakey>Sinnai via Emilia rifiuti, cibo abbandonato Sinnai, Sinnai e dintorni, decoro urbano Sinnai, spreco alimentare Sardegna</sn:metakey>
+      <sn:tags>Sinnai|via Emilia|rifiuti abbandonati|spreco alimentare|decoro urbano</sn:tags>
+      <sn:imageAlt>Busta con contenitori di cibo abbandonata sul bordo di via Emilia a Sinnai</sn:imageAlt>
+      <sn:imageTitle>Sinnai, cibo abbandonato in via Emilia</sn:imageTitle>
+      <sn:imageCaption>La busta con contenitori di cibo abbandonata in via Emilia a Sinnai, fotografata dai residenti.</sn:imageCaption>
     </item>
   </channel>
 </rss>
