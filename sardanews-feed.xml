@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:22:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:34:37 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -3430,6 +3430,47 @@
       <sn:imageAlt>Busta con contenitori di cibo abbandonata sul bordo di via Emilia a Sinnai</sn:imageAlt>
       <sn:imageTitle>Sinnai, cibo abbandonato in via Emilia</sn:imageTitle>
       <sn:imageCaption>La busta con contenitori di cibo abbandonata in via Emilia a Sinnai, fotografata dai residenti.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Quartu, Molentargius: deiezioni di cavalli sulla passeggiata, la denuncia e il dibattito</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/quartu-molentargius-deiezioni-cavalli-passeggiata.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:quartu-molentargius-deiezioni-cavalli-passeggiata</guid>
+      <pubDate>Wed, 16 Dec 2026 19:35:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Quartu Sant'Elena</category>
+      <dc:subject>Quartu Sant'Elena</dc:subject>
+      <category>Molentargius</category>
+      <dc:subject>Molentargius</dc:subject>
+      <category>decoro urbano</category>
+      <dc:subject>decoro urbano</dc:subject>
+      <category>cavalli</category>
+      <dc:subject>cavalli</dc:subject>
+      <category>parco</category>
+      <dc:subject>parco</dc:subject>
+      <description>Quartu, passeggiata del Molentargius con deiezioni di cavalli: la denuncia di una frequentatrice e il dibattito tra cani, cavalli e regole del parco.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1jHaDkR_7pxLJGuiJ-w3SyOzSW-VUVo_F=w1600" alt="Deiezioni di cavalli sul fondo sterrato della passeggiata del Molentargius a Quartu" title="Quartu, Molentargius: deiezioni di cavalli sulla passeggiata"&gt;&lt;figcaption&gt;Le deiezioni di cavalli fotografate sulla passeggiata del Molentargius, tra Quartu e Cagliari.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;QUARTU SANT'ELENA&lt;/strong&gt; – La passeggiata del &lt;strong&gt;Molentargius&lt;/strong&gt; tempestata di &lt;strong&gt;deiezioni di cavalli&lt;/strong&gt;: è la denuncia arrivata nelle ultime ore da una frequentatrice del parco, che ha fotografato diversi mucchietti lasciati sul fondo sterrato, a pochi metri da un cestino. La domanda sollevata è semplice e ha acceso il dibattito: se per gli escrementi dei cani ci si lamenta – giustamente – perché quelli dei cavalli dovrebbero andare bene?&lt;/p&gt;
+&lt;p&gt;La foto mostra un tratto dell'area verde tra alberi e sentieri, con le deiezioni ben visibili in mezzo al percorso usato da camminatori, famiglie e bambini. In poche ore la segnalazione ha raccolto &lt;strong&gt;oltre venti commenti&lt;/strong&gt;, divisi tra chi dà ragione alla denuncia e chi invita a non esagerare, ricordando che si tratta di un parco naturale.&lt;/p&gt;
+&lt;h2&gt;Cani e cavalli: due pesi e due misure?&lt;/h2&gt;
+&lt;p&gt;Il nodo della discussione è la disparità di trattamento. Da un lato c'è chi sostiene che anche chi va a cavallo dovrebbe raccogliere, come è obbligatorio per i proprietari di cani, e cita il regolamento comunale che imporrebbe la raccolta delle feci di cani e altri animali. Dall'altro c'è chi replica che un cavallo non sporca i marciapiedi di città, che si nutre di erba e che lo stallatico fa parte dell'ecosistema di un'area naturale, utile anche ad altre specie.&lt;/p&gt;
+&lt;p&gt;Non manca l'ironia: qualcuno ricorda quanto costa lo stallatico per orti e giardini, qualcun altro segnala che all'estero esistono sacche speciali da attaccare al posteriore dei cavalli. E c'è chi allarga lo sguardo al Poetto, dove succederebbe la stessa cosa, chiedendosi chi dovrebbe raccogliere in quel caso.&lt;/p&gt;
+&lt;h2&gt;Il tema delle regole nel parco&lt;/h2&gt;
+&lt;p&gt;Al di là delle battute, la segnalazione riapre una questione concreta: quali regole valgono per gli animali all'interno del Parco di Molentargius-Saline, area protetta tra Quartu e Cagliari molto frequentata tutto l'anno? Tra i commenti c'è chi chiede di verificare il regolamento del parco e se l'obbligo di raccolta previsto in città si estenda anche ai cavalli in un'area considerata naturale.&lt;/p&gt;
+&lt;p&gt;Intanto, per chi passeggia, il consiglio pratico resta guardare dove si mettono i piedi, soprattutto con i bambini. Ma la domanda posta dalla denuncia resta sul tavolo di chi gestisce il parco: deiezioni dei cavalli tollerate come parte della natura o da rimuovere come quelle dei cani? Una risposta chiara aiuterebbe a evitare che ogni passeggiata si trasformi in una polemica.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1jHaDkR_7pxLJGuiJ-w3SyOzSW-VUVo_F=w1600" length="994050" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1jHaDkR_7pxLJGuiJ-w3SyOzSW-VUVo_F=w1600" type="image/jpeg" medium="image">
+        <media:title>Quartu, Molentargius: deiezioni di cavalli sulla passeggiata</media:title>
+        <media:description>Le deiezioni di cavalli fotografate sulla passeggiata del Molentargius, tra Quartu e Cagliari.</media:description>
+      </media:content>
+      <sn:alias>quartu-molentargius-deiezioni-cavalli-passeggiata</sn:alias>
+      <sn:metadesc>Quartu, Molentargius: deiezioni di cavalli sulla passeggiata, denuncia e dibattito sulle regole per cani e cavalli nel parco.</sn:metadesc>
+      <sn:metakey>Quartu Molentargius deiezioni cavalli, Molentargius passeggiata, escrementi cavalli parco, Quartu Sant'Elena decoro, Parco Molentargius Saline</sn:metakey>
+      <sn:tags>Quartu Sant'Elena|Molentargius|decoro urbano|cavalli|parco</sn:tags>
+      <sn:imageAlt>Deiezioni di cavalli sul fondo sterrato della passeggiata del Molentargius a Quartu</sn:imageAlt>
+      <sn:imageTitle>Quartu, Molentargius: deiezioni di cavalli sulla passeggiata</sn:imageTitle>
+      <sn:imageCaption>Le deiezioni di cavalli fotografate sulla passeggiata del Molentargius, tra Quartu e Cagliari.</sn:imageCaption>
     </item>
   </channel>
 </rss>
