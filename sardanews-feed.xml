@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:57:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:57:45 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -4673,6 +4673,53 @@
       <sn:imageAlt>Mezzo di servizio con pannello luminoso incidente fermo a bordo strada sulla statale 130 a Iglesias</sn:imageAlt>
       <sn:imageTitle>Iglesias, statale 130 chiusa per incidente in galleria</sn:imageTitle>
       <sn:imageCaption>Un mezzo di servizio con il pannello di segnalazione incidente. La statale 130 a Iglesias è chiusa al km 52 dopo uno scontro in galleria.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Alghero, incendio in un capanno: Vigili del Fuoco mettono in sicurezza due bombole GPL</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/alghero-incendio-capanno-bombole-gpl.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:alghero-incendio-capanno-bombole-gpl</guid>
+      <pubDate>Fri, 18 Dec 2026 11:57:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Alghero</category>
+      <dc:subject>Alghero</dc:subject>
+      <category>incendio</category>
+      <dc:subject>incendio</dc:subject>
+      <category>capanno</category>
+      <dc:subject>capanno</dc:subject>
+      <category>bombole GPL</category>
+      <dc:subject>bombole GPL</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <description>Alghero, paura per l'incendio di un capanno: i Vigili del Fuoco hanno trovato e messo in sicurezza due bombole di GPL, sul posto anche i Carabinieri.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1_6cCGA09DZwhJOJoRIZj_P7ZrAiKCPGh=w1600" alt="Vigili del Fuoco al lavoro tra fumo e recinzioni dopo l&amp;#x27;incendio di un capanno ad Alghero" title="Alghero, incendio in un capanno con bombole GPL"&gt;&lt;figcaption&gt;I Vigili del Fuoco intervenuti ad Alghero per l&amp;#x27;incendio di un capanno nel quale si trovavano due bombole di GPL.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ALGHERO&lt;/strong&gt; – Momenti di paura ad &lt;strong&gt;Alghero&lt;/strong&gt; per un &lt;strong&gt;incendio divampato all'interno di un capanno&lt;/strong&gt;. Durante le operazioni di spegnimento, i &lt;strong&gt;Vigili del Fuoco&lt;/strong&gt; hanno scoperto che nella struttura si trovavano anche &lt;strong&gt;due bombole di GPL&lt;/strong&gt;, una presenza che ha reso l'intervento particolarmente delicato per il rischio che il calore delle fiamme potesse provocarne l'esplosione.&lt;/p&gt;
+&lt;p&gt;Le bombole sono state individuate all'interno del capanno mentre il fumo continuava a sprigionarsi dalla zona interessata dal rogo. I soccorritori le hanno quindi &lt;strong&gt;portate fuori e messe in sicurezza&lt;/strong&gt;, allontanando il pericolo più grave e consentendo di proseguire le operazioni senza che si verificassero ulteriori conseguenze.&lt;/p&gt;
+&lt;h2&gt;Le bombole rimosse dal capanno&lt;/h2&gt;
+&lt;p&gt;L'intervento dei Vigili del Fuoco si è concentrato sia sullo spegnimento delle fiamme sia sulla &lt;strong&gt;messa in sicurezza dell'area&lt;/strong&gt;. La rimozione delle due bombole è stata decisiva: se fossero rimaste esposte a lungo al calore, la situazione avrebbe potuto aggravarsi in pochi istanti, con rischi per le persone presenti nelle vicinanze e per le strutture circostanti.&lt;/p&gt;
+&lt;p&gt;Nelle immagini dell'intervento si vedono il fumo ancora denso, le recinzioni danneggiate e i Vigili del Fuoco impegnati a controllare la zona per escludere la presenza di altri focolai o materiali pericolosi. Una volta allontanate le bombole, le squadre hanno potuto completare le verifiche con maggiore sicurezza.&lt;/p&gt;
+&lt;h2&gt;Sul posto anche i Carabinieri&lt;/h2&gt;
+&lt;p&gt;Ad Alghero sono intervenuti anche i &lt;strong&gt;Carabinieri&lt;/strong&gt;, presenti sul posto per gli accertamenti di competenza e per seguire l'evolversi della situazione. Al momento non sono stati resi noti dettagli sulle cause che hanno dato origine all'incendio, né sulla destinazione d'uso del capanno coinvolto.&lt;/p&gt;
+&lt;p&gt;L'episodio richiama l'attenzione sui rischi legati alla presenza di bombole di gas in locali chiusi o strutture precarie, soprattutto quando nelle vicinanze possono svilupparsi fiamme. In questo caso, la scoperta e la rimozione tempestiva delle due bombole hanno evitato che l'incendio si trasformasse in un'emergenza ancora più grave.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1_6cCGA09DZwhJOJoRIZj_P7ZrAiKCPGh=w1600" length="291833" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1_6cCGA09DZwhJOJoRIZj_P7ZrAiKCPGh=w1600" type="image/jpeg" medium="image">
+        <media:title>Alghero, incendio in un capanno con bombole GPL</media:title>
+        <media:description>I Vigili del Fuoco intervenuti ad Alghero per l'incendio di un capanno nel quale si trovavano due bombole di GPL.</media:description>
+      </media:content>
+      <sn:alias>alghero-incendio-capanno-bombole-gpl</sn:alias>
+      <sn:metadesc>Alghero, paura per l'incendio di un capanno: i Vigili del Fuoco hanno trovato e messo in sicurezza due bombole di GPL, sul posto anche i Carabinieri.</sn:metadesc>
+      <sn:metakey>Alghero incendio capanno, bombole GPL Alghero, Vigili del Fuoco Alghero, incendio Alghero, Carabinieri Alghero, cronaca Alghero, cronaca Sardegna</sn:metakey>
+      <sn:tags>Alghero|incendio|capanno|bombole GPL|Vigili del Fuoco|Carabinieri|cronaca|Sardegna</sn:tags>
+      <sn:imageAlt>Vigili del Fuoco al lavoro tra fumo e recinzioni dopo l'incendio di un capanno ad Alghero</sn:imageAlt>
+      <sn:imageTitle>Alghero, incendio in un capanno con bombole GPL</sn:imageTitle>
+      <sn:imageCaption>I Vigili del Fuoco intervenuti ad Alghero per l'incendio di un capanno nel quale si trovavano due bombole di GPL.</sn:imageCaption>
     </item>
   </channel>
 </rss>
