@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:03:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:53:01 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -4486,6 +4486,60 @@
       <sn:imageAlt>Filamento di una lampadina accesa al buio, immagine generica</sn:imageAlt>
       <sn:imageTitle>Bolletta luce in Sardegna, i sardi scelgono il prezzo fisso</sn:imageTitle>
       <sn:imageCaption>Una lampadina accesa. Foto generica Pexels.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, primo piccolo paziente da Olbia nella nuova terapia intensiva pediatrica del Brotzu</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-brotzu-terapia-intensiva-pediatrica-primo-paziente-olbia.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-brotzu-terapia-intensiva-pediatrica-primo-paziente-olbia</guid>
+      <pubDate>Fri, 18 Dec 2026 11:55:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Brotzu</category>
+      <dc:subject>Brotzu</dc:subject>
+      <category>terapia intensiva pediatrica</category>
+      <dc:subject>terapia intensiva pediatrica</dc:subject>
+      <category>sanità</category>
+      <dc:subject>sanità</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>Olbia</category>
+      <dc:subject>Olbia</dc:subject>
+      <category>ospedale San Michele</category>
+      <dc:subject>ospedale San Michele</dc:subject>
+      <category>bambini</category>
+      <dc:subject>bambini</dc:subject>
+      <description>Cagliari, primo ricovero nella terapia intensiva pediatrica del Brotzu: arrivato da Olbia il primo piccolo paziente del nuovo reparto con sei posti letto.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1Lzllt49OB1bNhxRpPCu8KUMn2tVOybhX=w1600" alt="L'ospedale San Michele Brotzu di Cagliari" title="Cagliari, ospedale Brotzu e nuova terapia intensiva pediatrica"&gt;&lt;figcaption&gt;L'ospedale San Michele Brotzu di Cagliari.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – La nuova &lt;strong&gt;terapia intensiva pediatrica del Brotzu&lt;/strong&gt; ha accolto il suo &lt;strong&gt;primo piccolo paziente, arrivato da Olbia&lt;/strong&gt;. È il primo ricovero nel reparto inaugurato domenica 13 dicembre all'ospedale San Michele e operativo da lunedì 14 dicembre: un passaggio concreto per la sanità sarda, perché i bambini in condizioni critiche possono ora ricevere cure intensive specialistiche in Sardegna, senza dover necessariamente affrontare il trasferimento in un ospedale della Penisola.&lt;/p&gt;
+
+&lt;p&gt;Per le famiglie significa anche poter restare più vicine a casa e ai propri affetti in un momento delicatissimo. Il reparto, il primo di questo tipo nell'Isola, era atteso da circa vent'anni e punta a ridurre i cosiddetti viaggi della speranza, con i disagi e i rischi che i lunghi spostamenti comportano per i piccoli pazienti e per chi li accompagna.&lt;/p&gt;
+
+&lt;h2&gt;Sei stanze singole e un genitore sempre accanto&lt;/h2&gt;
+
+&lt;p&gt;La struttura dispone di &lt;strong&gt;sei posti letto in altrettante stanze singole&lt;/strong&gt;, ciascuna con antisala e servizi igienici dedicati. La pressione dell'aria può essere regolata in base alle esigenze di isolamento, mentre da una postazione centrale l'équipe controlla i parametri vitali dei bambini ricoverati. In reparto sono possibili la ventilazione meccanica e le ecografie direttamente al letto del paziente.&lt;/p&gt;
+
+&lt;p&gt;Un aspetto centrale è la presenza della famiglia: &lt;strong&gt;un genitore può restare accanto al proprio bambino 24 ore su 24&lt;/strong&gt;, un elemento importante non solo sul piano umano, ma anche nel percorso di cura dei più piccoli.&lt;/p&gt;
+
+&lt;h2&gt;Un'équipe dedicata per le emergenze pediatriche&lt;/h2&gt;
+
+&lt;p&gt;A garantire il servizio sono &lt;strong&gt;14 medici, 14 infermieri e 7 operatori sociosanitari&lt;/strong&gt;, già in servizio al Brotzu. Il reparto lavora in collaborazione con la pediatria, la rianimazione generale, le équipe chirurgiche e i servizi specialistici dell'ospedale, per rispondere alle emergenze pediatriche e assistere i bambini che devono affrontare gli interventi chirurgici più complessi.&lt;/p&gt;
+
+&lt;p&gt;La terapia intensiva pediatrica rappresenta inoltre un primo passo verso il progetto dell'Ospedale dei Bambini previsto dal Programma regionale di sviluppo 2024-2029. Con il primo ricovero, il nuovo reparto entra ora nella sua fase più importante: quella dell'assistenza quotidiana ai piccoli pazienti sardi e alle loro famiglie.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1Lzllt49OB1bNhxRpPCu8KUMn2tVOybhX=w1600" length="26936" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1Lzllt49OB1bNhxRpPCu8KUMn2tVOybhX=w1600" type="image/jpeg" medium="image">
+        <media:title>Cagliari, ospedale Brotzu e nuova terapia intensiva pediatrica</media:title>
+        <media:description>L'ospedale San Michele Brotzu di Cagliari.</media:description>
+      </media:content>
+      <sn:alias>cagliari-brotzu-terapia-intensiva-pediatrica-primo-paziente-olbia</sn:alias>
+      <sn:metadesc>Cagliari, primo ricovero nella terapia intensiva pediatrica del Brotzu: arrivato da Olbia il primo piccolo paziente del nuovo reparto con sei posti letto.</sn:metadesc>
+      <sn:metakey>terapia intensiva pediatrica Cagliari, Brotzu Cagliari, primo ricovero Brotzu, sanità Sardegna, ospedale San Michele Cagliari, bambini Olbia Cagliari</sn:metakey>
+      <sn:tags>Cagliari|Brotzu|terapia intensiva pediatrica|sanità|Sardegna|Olbia|ospedale San Michele|bambini</sn:tags>
+      <sn:imageAlt>L'ospedale San Michele Brotzu di Cagliari</sn:imageAlt>
+      <sn:imageTitle>Cagliari, ospedale Brotzu e nuova terapia intensiva pediatrica</sn:imageTitle>
+      <sn:imageCaption>L'ospedale San Michele Brotzu di Cagliari.</sn:imageCaption>
     </item>
   </channel>
 </rss>
