@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:26:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:57:16 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -3700,7 +3700,7 @@
       <category>Fondazione Cammino Francescano</category>
       <dc:subject>Fondazione Cammino Francescano</dc:subject>
       <description>A Laconi dal 17 al 19 dicembre tre giornate della Fondazione Cammino Francescano in Sardegna tra patrimonio, itinerari culturali, sindaci e giovani.</description>
-      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1jBIbbBfb9kRF6Nj-pD1EF09_lPYeyYWW=w1600" alt="Una chiesa bianca tra alberi e montagne lungo un percorso, foto generica" title="Laconi, eredità francescana e Cammino in Sardegna"&gt;&lt;figcaption&gt;Una chiesa immersa nel verde lungo un percorso tra le montagne. Foto generica Pexels.&lt;/figcaption&gt;&lt;/figure&gt;
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1NaPnePL_eiM18OHhrAIv-59asPdDGd3D=w1600" alt="Palazzo Aymerich a Laconi, sede delle giornate sull’eredità francescana in Sardegna" title="Laconi, Palazzo Aymerich e l’eredità francescana"&gt;&lt;figcaption&gt;Palazzo Aymerich a Laconi, tra i luoghi delle giornate dedicate all’eredità francescana in Sardegna.&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;&lt;strong&gt;LACONI&lt;/strong&gt; – Tre giornate per fare il punto sul presente e, soprattutto, sul futuro del &lt;strong&gt;Cammino Francescano in Sardegna&lt;/strong&gt;. Da &lt;strong&gt;giovedì 17 a sabato 19 dicembre&lt;/strong&gt; Laconi ospita &lt;strong&gt;«L'eredità francescana in Sardegna – Valorizzazione, itinerari culturali e rigenerazione delle comunità locali»&lt;/strong&gt;, l'iniziativa promossa dalla &lt;strong&gt;Fondazione Cammino Francescano in Sardegna&lt;/strong&gt; nell'anno in cui ricorrono gli &lt;strong&gt;ottocento anni dalla morte di San Francesco&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;L'obiettivo è mettere attorno allo stesso tavolo chi il Cammino lo costruisce ogni giorno: esperti di cammini e turismo religioso, rappresentanti del mondo francescano, amministratori locali, guide ambientali, operatori dell'accoglienza e istituzioni scolastiche. «Vogliamo valorizzare il patrimonio storico, culturale e spirituale della presenza francescana nell'Isola, promuovere gli itinerari culturali e il turismo religioso, favorendo nuove opportunità di sviluppo, di crescita e di rigenerazione delle comunità locali», ha sottolineato il presidente della Fondazione, &lt;strong&gt;Salvatore Ruggiu&lt;/strong&gt;.&lt;/p&gt;
@@ -3711,18 +3711,18 @@
 &lt;h2&gt;I sindaci del tratto Cagliari-Laconi e la giornata dei giovani&lt;/h2&gt;
 &lt;p&gt;Spazio poi agli amministratori dei territori coinvolti, con gli interventi di &lt;strong&gt;Alfonso Marras, Agostino Pirredda, Alberto Urpi, Fabrizio Demelas ed Emilio Serra&lt;/strong&gt;, sindaci rispettivamente di &lt;strong&gt;Bosa, Luogosanto, Sanluri, Sorso e Gesturi&lt;/strong&gt;. Nel pomeriggio è in programma un tavolo di lavoro tra i &lt;strong&gt;sindaci del tratto Cagliari-Laconi&lt;/strong&gt; e la Fondazione, dedicato allo stato di attuazione del progetto e alle sue prospettive di crescita.&lt;/p&gt;
 &lt;p&gt;La terza e ultima giornata, &lt;strong&gt;sabato 19 dicembre&lt;/strong&gt;, sarà invece rivolta ai &lt;strong&gt;giovani&lt;/strong&gt;: un'occasione, ha spiegato Ruggiu, per avvicinarli alla conoscenza del patrimonio culturale dei propri territori e promuovere la consapevolezza del suo valore. Un passaggio decisivo, perché il futuro del Cammino passa anche dalla capacità delle nuove generazioni di riconoscere e custodire l'eredità francescana della Sardegna.&lt;/p&gt;</content:encoded>
-      <enclosure url="https://lh3.googleusercontent.com/d/1jBIbbBfb9kRF6Nj-pD1EF09_lPYeyYWW=w1600" length="234918" type="image/jpeg" />
-      <media:content url="https://lh3.googleusercontent.com/d/1jBIbbBfb9kRF6Nj-pD1EF09_lPYeyYWW=w1600" type="image/jpeg" medium="image">
-        <media:title>Laconi, eredità francescana e Cammino in Sardegna</media:title>
-        <media:description>Una chiesa immersa nel verde lungo un percorso tra le montagne. Foto generica Pexels.</media:description>
+      <enclosure url="https://lh3.googleusercontent.com/d/1NaPnePL_eiM18OHhrAIv-59asPdDGd3D=w1600" length="223772" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1NaPnePL_eiM18OHhrAIv-59asPdDGd3D=w1600" type="image/jpeg" medium="image">
+        <media:title>Laconi, Palazzo Aymerich e l’eredità francescana</media:title>
+        <media:description>Palazzo Aymerich a Laconi, tra i luoghi delle giornate dedicate all’eredità francescana in Sardegna.</media:description>
       </media:content>
       <sn:alias>laconi-eredita-francescana-cammino-sardegna</sn:alias>
       <sn:metadesc>Laconi ospita dal 17 al 19 dicembre «L'eredità francescana in Sardegna»: patrimonio, Cammino, turismo religioso, sindaci e giovani a confronto.</sn:metadesc>
       <sn:metakey>Laconi eredità francescana, Cammino Francescano Sardegna, Fondazione Cammino Francescano, turismo religioso Sardegna, Palazzo Aymerich Laconi, San Francesco ottavo centenario</sn:metakey>
       <sn:tags>Laconi|Cammino Francescano in Sardegna|turismo religioso|patrimonio culturale|San Francesco|Fondazione Cammino Francescano</sn:tags>
-      <sn:imageAlt>Una chiesa bianca tra alberi e montagne lungo un percorso, foto generica</sn:imageAlt>
-      <sn:imageTitle>Laconi, eredità francescana e Cammino in Sardegna</sn:imageTitle>
-      <sn:imageCaption>Una chiesa immersa nel verde lungo un percorso tra le montagne. Foto generica Pexels.</sn:imageCaption>
+      <sn:imageAlt>Palazzo Aymerich a Laconi, sede delle giornate sull’eredità francescana in Sardegna</sn:imageAlt>
+      <sn:imageTitle>Laconi, Palazzo Aymerich e l’eredità francescana</sn:imageTitle>
+      <sn:imageCaption>Palazzo Aymerich a Laconi, tra i luoghi delle giornate dedicate all’eredità francescana in Sardegna.</sn:imageCaption>
     </item>
     <item>
       <title>Alghero, FestivAlguer chiude tra circo e arte meccanica: dal 18 al 20 dicembre gli ultimi appuntamenti</title>
