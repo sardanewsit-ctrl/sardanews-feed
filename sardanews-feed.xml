@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:39:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:44:32 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -5446,6 +5446,52 @@
       <sn:imageAlt>Famiglia con bambino davanti a un asilo nido, grafica Nidi gratis</sn:imageAlt>
       <sn:imageTitle>Settimo San Pietro, Nidi gratis e ceto medio escluso</sn:imageTitle>
       <sn:imageCaption>La misura regionale Nidi gratis sostiene le rette dei servizi educativi per i bambini fino a tre anni, in integrazione al Bonus nido INPS.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Castiadas, pacchi natalizi agli over 70: prodotti locali da 80 euro e aiuti a famiglie e bambini</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/castiadas-pacchi-natalizi-over-70-prodotti-locali.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:castiadas-pacchi-natalizi-over-70-prodotti-locali</guid>
+      <pubDate>Fri, 18 Dec 2026 21:45:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Castiadas</category>
+      <dc:subject>Castiadas</dc:subject>
+      <category>Natale</category>
+      <dc:subject>Natale</dc:subject>
+      <category>over 70</category>
+      <dc:subject>over 70</dc:subject>
+      <category>Eugenio Murgioni</category>
+      <dc:subject>Eugenio Murgioni</dc:subject>
+      <category>prodotti locali</category>
+      <dc:subject>prodotti locali</dc:subject>
+      <category>solidarietà</category>
+      <dc:subject>solidarietà</dc:subject>
+      <category>famiglie</category>
+      <dc:subject>famiglie</dc:subject>
+      <description>Castiadas consegna pacchi natalizi da 80 euro agli over 70 con prodotti locali: 16mila euro di spesa, buoni per 60 famiglie e regali a bambini e ragazzi.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/11TAm-73DEjaXUpvxbGfs9ZPcvlBGJrIh=w1600" alt="Consegna di un pacco natalizio a un cittadino anziano a Castiadas" title="Castiadas, pacchi natalizi agli over 70"&gt;&lt;figcaption&gt;La consegna di un pacco natalizio a Castiadas: le confezioni per gli over 70 contengono prodotti di aziende del paese.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CASTIADAS&lt;/strong&gt; – A Castiadas il Natale passa anche dalla consegna a domicilio dei &lt;strong&gt;pacchi natalizi ai cittadini che hanno compiuto 70 anni&lt;/strong&gt;. L'Amministrazione comunale ha avviato la distribuzione delle confezioni, rinnovando un'iniziativa portata avanti da dieci anni e pensata come gesto di vicinanza verso gli anziani del paese.&lt;/p&gt;
+&lt;p&gt;Ogni pacco contiene &lt;strong&gt;panettoni, dolci, vino, miele, marmellate e formaggi&lt;/strong&gt; prodotti e venduti esclusivamente da aziende di Castiadas. Il valore della confezione è salito da 75 a &lt;strong&gt;80 euro&lt;/strong&gt;, per compensare i rincari senza ridurre la qualità, mentre la spesa complessiva per questa parte dell'iniziativa è di &lt;strong&gt;16 mila euro&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Un riconoscimento agli anziani della comunità&lt;/h2&gt;
+&lt;p&gt;Il sindaco &lt;strong&gt;Eugenio Murgioni&lt;/strong&gt; ha spiegato che il dono vuole esprimere gratitudine verso persone che, con lavoro, sacrifici ed esperienza, hanno contribuito a costruire Castiadas e ne rappresentano una parte fondamentale della storia e dell'identità. L'obiettivo dichiarato è anche contrastare la solitudine, rafforzare i legami tra generazioni e far sentire gli over 70 parte attiva della comunità.&lt;/p&gt;
+&lt;p&gt;La scelta di acquistare soltanto in paese ha inoltre una ricaduta economica locale: sostiene le attività di Castiadas e fa conoscere le produzioni tipiche del territorio. Secondo quanto riferito dal sindaco, l'iniziativa è apprezzata anche fuori dai confini comunali, al punto che qualcuno avrebbe scherzato sull'idea di cambiare residenza per ricevere il pacco.&lt;/p&gt;
+&lt;h2&gt;Buoni per le famiglie e regali per bambini e ragazzi&lt;/h2&gt;
+&lt;p&gt;Accanto ai pacchi per gli anziani, il Comune ha destinato &lt;strong&gt;altri 16 mila euro&lt;/strong&gt; a circa &lt;strong&gt;60 famiglie in difficoltà economica&lt;/strong&gt;. Il sostegno avverrà con buoni da &lt;strong&gt;100 a 220 euro&lt;/strong&gt;, spendibili nei negozi di Castiadas per alimentari e beni di prima necessità.&lt;/p&gt;
+&lt;p&gt;Un'attenzione specifica è rivolta anche ai più giovani: ai bambini e ai ragazzi, dall'asilo alla scuola media, andranno &lt;strong&gt;giochi e libri&lt;/strong&gt;. L'Amministrazione indica tra gli obiettivi quello di avvicinare gli studenti alla lettura su carta. Per i regali è indicata una spesa di &lt;strong&gt;40 mila euro&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Nel messaggio di auguri agli over 70 e alle loro famiglie, Murgioni ha parlato di un gesto semplice ma ricco di significato, fondato su attenzione, rispetto e senso di appartenenza: il modo scelto da Castiadas per augurare un Natale sereno, con affetto, salute e tranquillità.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/11TAm-73DEjaXUpvxbGfs9ZPcvlBGJrIh=w1600" length="144943" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/11TAm-73DEjaXUpvxbGfs9ZPcvlBGJrIh=w1600" type="image/jpeg" medium="image">
+        <media:title>Castiadas, pacchi natalizi agli over 70</media:title>
+        <media:description>La consegna di un pacco natalizio a Castiadas: le confezioni per gli over 70 contengono prodotti di aziende del paese.</media:description>
+      </media:content>
+      <sn:alias>castiadas-pacchi-natalizi-over-70-prodotti-locali</sn:alias>
+      <sn:metadesc>Castiadas consegna pacchi natalizi da 80 euro agli over 70 con prodotti locali: 16mila euro di spesa, buoni per 60 famiglie e regali a bambini e ragazzi.</sn:metadesc>
+      <sn:metakey>Castiadas pacchi natalizi, over 70 Castiadas, Eugenio Murgioni, prodotti locali Castiadas, buoni famiglie Castiadas, Natale Castiadas</sn:metakey>
+      <sn:tags>Castiadas|Natale|over 70|Eugenio Murgioni|prodotti locali|solidarietà|famiglie</sn:tags>
+      <sn:imageAlt>Consegna di un pacco natalizio a un cittadino anziano a Castiadas</sn:imageAlt>
+      <sn:imageTitle>Castiadas, pacchi natalizi agli over 70</sn:imageTitle>
+      <sn:imageCaption>La consegna di un pacco natalizio a Castiadas: le confezioni per gli over 70 contengono prodotti di aziende del paese.</sn:imageCaption>
     </item>
   </channel>
 </rss>
