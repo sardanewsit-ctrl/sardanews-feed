@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:11:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:26:23 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -5006,6 +5006,47 @@
       <sn:imageAlt>Personale della Guardia Costiera di Bosa e della Croce Rossa con i pacchi e i giocattoli raccolti per il Miracolo di Natale</sn:imageAlt>
       <sn:imageTitle>Miracolo di Natale a Bosa, la consegna dei pacchi solidali</sn:imageTitle>
       <sn:imageCaption>La consegna dei pacchi alimentari e dei giocattoli raccolti a Bosa per il 30° Miracolo di Natale. (Foto Guardia Costiera)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sinnai, strada di Tasonis dissestata: proteste dei residenti tra buche e sterrato</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sinnai-tasonis-strada-dissestata-proteste-residenti.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sinnai-tasonis-strada-dissestata-proteste-residenti</guid>
+      <pubDate>Fri, 18 Dec 2026 15:27:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sinnai</category>
+      <dc:subject>Sinnai</dc:subject>
+      <category>Tasonis</category>
+      <dc:subject>Tasonis</dc:subject>
+      <category>viabilità</category>
+      <dc:subject>viabilità</dc:subject>
+      <category>strade dissestate</category>
+      <dc:subject>strade dissestate</dc:subject>
+      <category>proteste residenti</category>
+      <dc:subject>proteste residenti</dc:subject>
+      <description>Sinnai, proteste a Tasonis per la strada dissestata: buche, sterrato e disagi quotidiani. I residenti chiedono manutenzione e messa in sicurezza.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1g2kh1uHAarU2wWJtmBeG7l98AP3Dxofi=w1600" alt="Strada dissestata a Tasonis, frazione di Sinnai, tra sterrato e buche sull&amp;#x27;asfalto" title="Sinnai, la strada dissestata di Tasonis"&gt;&lt;figcaption&gt;La strada di Tasonis, frazione di Sinnai, tra tratti sterrati e buche sull&amp;#x27;asfalto.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SINNAI&lt;/strong&gt; – A &lt;strong&gt;Tasonis&lt;/strong&gt;, frazione di Sinnai, cresce la protesta dei residenti per le condizioni della strada di collegamento. Le immagini mostrano da una parte un tratto &lt;strong&gt;sterrato e irregolare&lt;/strong&gt;, dall'altra una carreggiata asfaltata segnata da &lt;strong&gt;buche e avvallamenti&lt;/strong&gt;: una situazione definita insostenibile da chi la percorre ogni giorno in auto.&lt;/p&gt;
+&lt;p&gt;Il malcontento riguarda soprattutto la sicurezza e la praticabilità del percorso. Con il fondo sconnesso, spiegano i residenti, transitare diventa difficile e aumenta il rischio di danneggiare i veicoli, oltre a rendere più complicati gli spostamenti quotidiani verso il centro di Sinnai e le altre località della zona.&lt;/p&gt;
+&lt;h2&gt;Buche, sterrato e disagi quotidiani&lt;/h2&gt;
+&lt;p&gt;Nelle fotografie si vedono tratti in terra battuta, solchi e materiale smosso, mentre nella parte asfaltata compaiono diverse buche piene d'acqua e zone in cui il manto stradale appare consumato. Una combinazione che, soprattutto con il maltempo, può trasformare un tragitto ordinario in un percorso a ostacoli.&lt;/p&gt;
+&lt;p&gt;Per una frazione, la strada non è un dettaglio secondario: è il collegamento principale con servizi, lavoro, scuola e attività quotidiane. Proprio per questo i residenti chiedono che il problema non venga più rinviato e che si intervenga per ripristinare condizioni di transito dignitose e sicure.&lt;/p&gt;
+&lt;h2&gt;La richiesta di un intervento&lt;/h2&gt;
+&lt;p&gt;La protesta punta a ottenere attenzione e una risposta concreta: manutenzione, sistemazione delle buche e messa in sicurezza dei tratti più critici. In attesa di eventuali interventi, chi percorre la strada di Tasonis è costretto a procedere con particolare prudenza, rallentando nei punti più dissestati.&lt;/p&gt;
+&lt;p&gt;La vicenda riaccende il tema della viabilità nelle frazioni e nelle zone periferiche di Sinnai, dove anche una sola strada in cattive condizioni può incidere pesantemente sulla vita quotidiana dei residenti. Da Tasonis arriva ora una richiesta chiara: non restare isolati e poter raggiungere casa senza dover affrontare ogni giorno buche, sterrato e disagi.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1g2kh1uHAarU2wWJtmBeG7l98AP3Dxofi=w1600" length="302196" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1g2kh1uHAarU2wWJtmBeG7l98AP3Dxofi=w1600" type="image/jpeg" medium="image">
+        <media:title>Sinnai, la strada dissestata di Tasonis</media:title>
+        <media:description>La strada di Tasonis, frazione di Sinnai, tra tratti sterrati e buche sull'asfalto.</media:description>
+      </media:content>
+      <sn:alias>sinnai-tasonis-strada-dissestata-proteste-residenti</sn:alias>
+      <sn:metadesc>Sinnai, proteste a Tasonis per la strada dissestata: buche, sterrato e disagi quotidiani. I residenti chiedono manutenzione e messa in sicurezza.</sn:metadesc>
+      <sn:metakey>Sinnai Tasonis strada dissestata, proteste residenti Tasonis, buche strada Sinnai, viabilità Tasonis, frazioni Sinnai</sn:metakey>
+      <sn:tags>Sinnai|Tasonis|viabilità|strade dissestate|proteste residenti</sn:tags>
+      <sn:imageAlt>Strada dissestata a Tasonis, frazione di Sinnai, tra sterrato e buche sull'asfalto</sn:imageAlt>
+      <sn:imageTitle>Sinnai, la strada dissestata di Tasonis</sn:imageTitle>
+      <sn:imageCaption>La strada di Tasonis, frazione di Sinnai, tra tratti sterrati e buche sull'asfalto.</sn:imageCaption>
     </item>
   </channel>
 </rss>
