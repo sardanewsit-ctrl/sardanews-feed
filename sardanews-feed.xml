@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:53:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:54:47 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -4540,6 +4540,49 @@
       <sn:imageAlt>L'ospedale San Michele Brotzu di Cagliari</sn:imageAlt>
       <sn:imageTitle>Cagliari, ospedale Brotzu e nuova terapia intensiva pediatrica</sn:imageTitle>
       <sn:imageCaption>L'ospedale San Michele Brotzu di Cagliari.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Oristano, auto in fiamme nella notte a Donigala Fenughedu: vettura distrutta, indagini sulle cause</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/oristano-donigala-fenughedu-auto-fiamme-distrutta.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:oristano-donigala-fenughedu-auto-fiamme-distrutta</guid>
+      <pubDate>Fri, 18 Dec 2026 11:55:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Oristano</category>
+      <dc:subject>Oristano</dc:subject>
+      <category>Donigala Fenughedu</category>
+      <dc:subject>Donigala Fenughedu</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <category>incendio auto</category>
+      <dc:subject>incendio auto</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <description>Oristano, auto distrutta dalle fiamme nella notte a Donigala Fenughedu: intervento dei Vigili del Fuoco in via Oristano, accertamenti sulle cause.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1zbiKahic4KbAGQof3pys6Jqb6pmFpJyv=w1600" alt="Vigili del Fuoco intervenuti nella notte per un&amp;#x27;auto in fiamme a Donigala Fenughedu, Oristano" title="Oristano, Vigili del Fuoco per l&amp;#x27;auto in fiamme a Donigala Fenughedu"&gt;&lt;figcaption&gt;I Vigili del Fuoco intervenuti nella notte a Donigala Fenughedu per l&amp;#x27;auto andata distrutta dalle fiamme.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ORISTANO&lt;/strong&gt; – Paura nella notte a &lt;strong&gt;Donigala Fenughedu&lt;/strong&gt;, frazione alle porte di Oristano, dove un'auto in sosta è stata &lt;strong&gt;completamente distrutta dalle fiamme&lt;/strong&gt;. Il rogo è divampato nella notte di &lt;strong&gt;giovedì 17 dicembre 2026&lt;/strong&gt; in &lt;strong&gt;via Oristano&lt;/strong&gt; e ha richiamato in strada diversi residenti, svegliati dalla vista del fuoco che avvolgeva la vettura, una &lt;strong&gt;Ford&lt;/strong&gt; parcheggiata nella zona.&lt;/p&gt;
+&lt;p&gt;Secondo quanto emerso, sono stati proprio gli abitanti del quartiere a dare l'allarme non appena si sono accorti delle prime fiamme. La segnalazione ha permesso ai soccorsi di raggiungere rapidamente il punto dell'incendio, mentre il rogo continuava a consumare l'automobile.&lt;/p&gt;
+&lt;h2&gt;L'intervento dei Vigili del Fuoco&lt;/h2&gt;
+&lt;p&gt;Sul posto è intervenuta una squadra dei &lt;strong&gt;Vigili del Fuoco del Comando provinciale di Oristano&lt;/strong&gt;, che ha domato le fiamme e messo in sicurezza l'area circostante, evitando che il fuoco potesse propagarsi ad altre vetture in sosta o alle abitazioni vicine. Per l'auto coinvolta, però, non c'è stato nulla da fare: il danno è risultato &lt;strong&gt;totale&lt;/strong&gt; e la vettura è andata distrutta.&lt;/p&gt;
+&lt;p&gt;L'intervento si è svolto in piena notte, con i mezzi del 115 posizionati lungo la strada e la zona presidiata fino al completo spegnimento del rogo e alla verifica che non restassero focolai attivi.&lt;/p&gt;
+&lt;h2&gt;Accertamenti sulle cause del rogo&lt;/h2&gt;
+&lt;p&gt;Sul luogo dell'incendio sono intervenute anche le &lt;strong&gt;forze dell'ordine&lt;/strong&gt;, che hanno avviato le verifiche di competenza per ricostruire la dinamica dell'episodio e risalire all'origine delle fiamme. Al momento le cause restano da accertare e &lt;strong&gt;non viene esclusa l'ipotesi del dolo&lt;/strong&gt;, cioè che il rogo possa essere stato appiccato volontariamente.&lt;/p&gt;
+&lt;p&gt;Gli accertamenti dovranno chiarire se si è trattato di un guasto o di un atto intenzionale. Intanto a Donigala Fenughedu resta la preoccupazione dei residenti per un episodio avvenuto in una zona abitata, a pochi metri dalle case.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1zbiKahic4KbAGQof3pys6Jqb6pmFpJyv=w1600" length="127106" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1zbiKahic4KbAGQof3pys6Jqb6pmFpJyv=w1600" type="image/jpeg" medium="image">
+        <media:title>Oristano, Vigili del Fuoco per l'auto in fiamme a Donigala Fenughedu</media:title>
+        <media:description>I Vigili del Fuoco intervenuti nella notte a Donigala Fenughedu per l'auto andata distrutta dalle fiamme.</media:description>
+      </media:content>
+      <sn:alias>oristano-donigala-fenughedu-auto-fiamme-distrutta</sn:alias>
+      <sn:metadesc>Oristano, auto distrutta dalle fiamme nella notte a Donigala Fenughedu: intervento dei Vigili del Fuoco in via Oristano, accertamenti sulle cause.</sn:metadesc>
+      <sn:metakey>Oristano auto in fiamme, Donigala Fenughedu incendio auto, via Oristano Donigala, Vigili del Fuoco Oristano, cronaca Oristano, auto distrutta Sardegna</sn:metakey>
+      <sn:tags>Oristano|Donigala Fenughedu|cronaca|incendio auto|Vigili del Fuoco|Sardegna</sn:tags>
+      <sn:imageAlt>Vigili del Fuoco intervenuti nella notte per un'auto in fiamme a Donigala Fenughedu, Oristano</sn:imageAlt>
+      <sn:imageTitle>Oristano, Vigili del Fuoco per l'auto in fiamme a Donigala Fenughedu</sn:imageTitle>
+      <sn:imageCaption>I Vigili del Fuoco intervenuti nella notte a Donigala Fenughedu per l'auto andata distrutta dalle fiamme.</sn:imageCaption>
     </item>
   </channel>
 </rss>
