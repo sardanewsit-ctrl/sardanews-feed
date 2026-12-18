@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:21:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:28:47 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -5133,6 +5133,52 @@
       <sn:imageAlt>Pupazzo di neve, Babbo Natale e albero gonfiabili davanti alla chiesa a Lanusei per Natale 2026</sn:imageAlt>
       <sn:imageTitle>Lanusei, Natale 2026</sn:imageTitle>
       <sn:imageCaption>Gli allestimenti natalizi davanti alla chiesa a Lanusei.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Capoterra, SP 91 riaperta al traffico dopo due mesi: finiti i lavori per la nuova Sulcitana</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/capoterra-sp91-riaperta-traffico.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:capoterra-sp91-riaperta-traffico</guid>
+      <pubDate>Fri, 18 Dec 2026 16:28:47 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Capoterra</category>
+      <dc:subject>Capoterra</dc:subject>
+      <category>SP 91</category>
+      <dc:subject>SP 91</dc:subject>
+      <category>viabilità</category>
+      <dc:subject>viabilità</dc:subject>
+      <category>SS 195 Sulcitana</category>
+      <dc:subject>SS 195 Sulcitana</dc:subject>
+      <category>Anas</category>
+      <dc:subject>Anas</dc:subject>
+      <category>Città Metropolitana di Cagliari</category>
+      <dc:subject>Città Metropolitana di Cagliari</dc:subject>
+      <description>Capoterra, riaperta la SP 91 dopo due mesi di chiusura per i lavori della nuova SS 195 Sulcitana: doppio senso a Tanca Sa Turri e limiti per i mezzi pesanti.</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://lh3.googleusercontent.com/d/14LVIOs0iy8RYTdYEw6NcDKGMK2Lnv0PT=w1600" alt="La SP 91 riaperta al traffico a Capoterra dopo i lavori per la nuova statale 195 Sulcitana" title="Capoterra, SP 91 riaperta al traffico" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;La SP 91 riaperta al traffico a Capoterra.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;CAPOTERRA – &lt;strong&gt;La strada provinciale 91 è di nuovo percorribile da venerdì 18 dicembre 2026&lt;/strong&gt;. Dopo circa due mesi di chiusura legata ai lavori della nuova statale 195 «Sulcitana» Cagliari-Pula, il collegamento è stato restituito agli automobilisti, proprio alla vigilia delle festività natalizie.&lt;/p&gt;
+&lt;p&gt;La riapertura è arrivata nel rispetto sostanziale del cronoprogramma, con un piccolo ritardo sulle rifiniture: la pioggia caduta nella mattinata di venerdì ha rallentato le ultime operazioni e il completamento della segnaletica orizzontale avverrà nei prossimi giorni.&lt;/p&gt;
+&lt;h2&gt;Perché la SP 91 era chiusa&lt;/h2&gt;
+&lt;p&gt;Il tratto era stato chiuso a ottobre 2026 per consentire la realizzazione dello scatolare idraulico denominato TM34, previsto nel progetto della nuova SS 195 e interferente con la sede stradale alla progressiva chilometrica 1+910. L'intervento rientra nei lavori dei lotti 1 e 3 e dell'Opera Connessa Sud della Sulcitana.&lt;/p&gt;
+&lt;p&gt;Anas aveva comunicato che dal 18 dicembre sarebbero sussistite le condizioni per la riapertura, chiedendo alla Città Metropolitana di Cagliari e al Comune di Capoterra gli atti di rispettiva competenza. L'ordinanza comunale numero 103 del 18 dicembre 2026 ha quindi disposto il ripristino della viabilità locale.&lt;/p&gt;
+&lt;h2&gt;Come cambia la circolazione a Capoterra&lt;/h2&gt;
+&lt;p&gt;Con la riapertura, il flusso veicolare tornerà a transitare prevalentemente sulla strada provinciale. Nelle strade comunali viene ripristinata la viabilità precedente alle ordinanze di chiusura: torna il &lt;strong&gt;doppio senso di circolazione dalla rotatoria di Tanca Sa Turri fino all'incrocio con Is Piscinas&lt;/strong&gt; e nel tratto tra Su Forru Coccu, il ponte sul Rio Sa Pira e la rotatoria Tanca Sa Turri/Bau Mannu.&lt;/p&gt;
+&lt;p&gt;Restano però alcune prescrizioni. Nel senso di marcia dalla rotatoria di Tanca Sa Turri verso Is Piscinas è vietato il transito ai mezzi a pieno carico con massa pari o superiore a 3,5 tonnellate, con limite di velocità di 30 chilometri orari. Permane inoltre il senso unico dalla strada vicinale Su Loi fino al sottopassaggio Anas, in direzione della località Is Pixinas.&lt;/p&gt;
+&lt;h2&gt;Il ringraziamento del sindaco Garau&lt;/h2&gt;
+&lt;p&gt;«Finalmente ci siamo, da oggi la SP 91 è nuovamente percorribile», ha annunciato il sindaco di Capoterra Beniamino Garau, ringraziando la società Aleandri, le maestranze e i lavoratori che in questi due mesi hanno operato senza interruzione, oltre ad Anas per l'attenzione e il coordinamento dell'intervento.&lt;/p&gt;
+&lt;p&gt;Il primo cittadino ha ricordato i disagi sopportati dai residenti durante la chiusura e la pazienza dimostrata dalla comunità, sottolineando come l'amministrazione comunale abbia seguito costantemente l'evoluzione dei lavori. Ora, con la strada riaperta, Capoterra ritrova un collegamento fondamentale per il territorio in vista del Natale.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/14LVIOs0iy8RYTdYEw6NcDKGMK2Lnv0PT=w1600" length="223897" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/14LVIOs0iy8RYTdYEw6NcDKGMK2Lnv0PT=w1600" type="image/jpeg" medium="image">
+        <media:title>Capoterra, SP 91 riaperta al traffico</media:title>
+        <media:description>La SP 91 riaperta al traffico a Capoterra.</media:description>
+      </media:content>
+      <sn:alias>capoterra-sp91-riaperta-traffico</sn:alias>
+      <sn:metadesc>Capoterra, riaperta la SP 91 dopo due mesi di chiusura per i lavori della nuova SS 195 Sulcitana: doppio senso a Tanca Sa Turri e limiti per i mezzi pesanti.</sn:metadesc>
+      <sn:metakey>Capoterra SP 91 riaperta, strada provinciale 91 Capoterra, nuova SS 195 Sulcitana, viabilità Capoterra, Tanca Sa Turri</sn:metakey>
+      <sn:tags>Capoterra|SP 91|viabilità|SS 195 Sulcitana|Anas|Città Metropolitana di Cagliari</sn:tags>
+      <sn:imageAlt>La SP 91 riaperta al traffico a Capoterra dopo i lavori per la nuova statale 195 Sulcitana</sn:imageAlt>
+      <sn:imageTitle>Capoterra, SP 91 riaperta al traffico</sn:imageTitle>
+      <sn:imageCaption>La SP 91 riaperta al traffico a Capoterra.</sn:imageCaption>
     </item>
   </channel>
 </rss>
