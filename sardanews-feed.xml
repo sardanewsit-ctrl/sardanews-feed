@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:56:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:57:10 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -4628,6 +4628,51 @@
       <sn:imageAlt>Vigili del Fuoco al lavoro su un'auto danneggiata dopo lo scontro tra tre vetture sulla statale 125 ad Arzachena</sn:imageAlt>
       <sn:imageTitle>Arzachena, incidente sulla statale 125</sn:imageTitle>
       <sn:imageCaption>I Vigili del Fuoco intervenuti sulla statale 125 ad Arzachena dopo lo scontro che ha coinvolto tre auto.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Iglesias, incidente in galleria sulla statale 130: tratto chiuso al km 52, traffico deviato</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/iglesias-statale-130-galleria-km52-incidente.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:iglesias-statale-130-galleria-km52-incidente</guid>
+      <pubDate>Fri, 18 Dec 2026 11:57:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Iglesias</category>
+      <dc:subject>Iglesias</dc:subject>
+      <category>statale 130</category>
+      <dc:subject>statale 130</dc:subject>
+      <category>SS130</category>
+      <dc:subject>SS130</dc:subject>
+      <category>incidente stradale</category>
+      <dc:subject>incidente stradale</dc:subject>
+      <category>viabilità</category>
+      <dc:subject>viabilità</dc:subject>
+      <category>Anas</category>
+      <dc:subject>Anas</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <description>Iglesias, statale 130 chiusa in entrambe le direzioni per un incidente in galleria al km 52: due veicoli coinvolti, traffico deviato in città.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1zJNIe7Q2zp0LaHPE_dPkoTfSCuQLILYX=w1600" alt="Mezzo di servizio con pannello luminoso incidente fermo a bordo strada sulla statale 130 a Iglesias" title="Iglesias, statale 130 chiusa per incidente in galleria"&gt;&lt;figcaption&gt;Un mezzo di servizio con il pannello di segnalazione incidente. La statale 130 a Iglesias è chiusa al km 52 dopo uno scontro in galleria.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;IGLESIAS&lt;/strong&gt; – Traffico bloccato sulla &lt;strong&gt;statale 130 “Iglesiente”&lt;/strong&gt; a &lt;strong&gt;Iglesias&lt;/strong&gt;, dove un tratto della strada è stato &lt;strong&gt;temporaneamente chiuso in entrambe le direzioni&lt;/strong&gt; dopo un incidente avvenuto all’interno della &lt;strong&gt;galleria al km 52&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Nello scontro, avvenuto nella giornata di &lt;strong&gt;venerdì 18 dicembre 2026&lt;/strong&gt;, sono rimasti coinvolti &lt;strong&gt;due veicoli&lt;/strong&gt;. Le cause e l’esatta dinamica dell’incidente sono ancora in corso di accertamento e, al momento, non sono stati diffusi ulteriori dettagli sulle conseguenze per le persone coinvolte.&lt;/p&gt;
+&lt;h2&gt;Traffico deviato sulla viabilità comunale&lt;/h2&gt;
+&lt;p&gt;Per consentire le operazioni in sicurezza e ridurre i disagi agli automobilisti, il traffico viene &lt;strong&gt;deviato sulla viabilità comunale di Iglesias&lt;/strong&gt;. La chiusura riguarda entrambe le direzioni di marcia nel tratto interessato dall’incidente, con possibili rallentamenti per chi deve attraversare la zona o raggiungere i centri collegati dalla statale 130.&lt;/p&gt;
+&lt;p&gt;Gli automobilisti in transito sono invitati a prestare la massima attenzione alla segnaletica temporanea e alle indicazioni del personale presente lungo il percorso alternativo.&lt;/p&gt;
+&lt;h2&gt;Anas e forze dell’ordine sul posto&lt;/h2&gt;
+&lt;p&gt;Sul luogo dell’incidente sono intervenute le &lt;strong&gt;squadre Anas&lt;/strong&gt; e le &lt;strong&gt;forze dell’ordine&lt;/strong&gt;, impegnate nella gestione della viabilità e nelle attività necessarie per ripristinare la circolazione nel più breve tempo possibile.&lt;/p&gt;
+&lt;p&gt;La riapertura del tratto dipenderà dal completamento dei rilievi, dalla rimozione dei veicoli coinvolti e dalle verifiche sulle condizioni di sicurezza all’interno della galleria. Fino ad allora, la statale 130 resterà chiusa al km 52 e il traffico continuerà a essere indirizzato sulla rete comunale di Iglesias.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1zJNIe7Q2zp0LaHPE_dPkoTfSCuQLILYX=w1600" length="34831" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1zJNIe7Q2zp0LaHPE_dPkoTfSCuQLILYX=w1600" type="image/jpeg" medium="image">
+        <media:title>Iglesias, statale 130 chiusa per incidente in galleria</media:title>
+        <media:description>Un mezzo di servizio con il pannello di segnalazione incidente. La statale 130 a Iglesias è chiusa al km 52 dopo uno scontro in galleria.</media:description>
+      </media:content>
+      <sn:alias>iglesias-statale-130-galleria-km52-incidente</sn:alias>
+      <sn:metadesc>Iglesias, statale 130 chiusa in entrambe le direzioni per un incidente in galleria al km 52: due veicoli coinvolti, traffico deviato in città.</sn:metadesc>
+      <sn:metakey>Iglesias statale 130 chiusa, incidente galleria Iglesias, SS130 km 52, traffico deviato Iglesias, Anas statale 130 Iglesiente, viabilità Iglesias</sn:metakey>
+      <sn:tags>Iglesias|statale 130|SS130|incidente stradale|viabilità|Anas|cronaca</sn:tags>
+      <sn:imageAlt>Mezzo di servizio con pannello luminoso incidente fermo a bordo strada sulla statale 130 a Iglesias</sn:imageAlt>
+      <sn:imageTitle>Iglesias, statale 130 chiusa per incidente in galleria</sn:imageTitle>
+      <sn:imageCaption>Un mezzo di servizio con il pannello di segnalazione incidente. La statale 130 a Iglesias è chiusa al km 52 dopo uno scontro in galleria.</sn:imageCaption>
     </item>
   </channel>
 </rss>
