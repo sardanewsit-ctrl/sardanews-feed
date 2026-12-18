@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:39:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:39:28 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -4390,6 +4390,51 @@
       <sn:imageAlt>Grafica della mostra Architettura UNICA 20_26 dell'Università di Cagliari</sn:imageAlt>
       <sn:imageTitle>Architettura UNICA 20_26, mostra a Cagliari</sn:imageTitle>
       <sn:imageCaption>Cagliari, la mostra Architettura UNICA 20_26 alla Cittadella dei Musei (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna, Matteo Porru torna in libreria con Il tempo al contrario: il nuovo romanzo esce il 26 gennaio per Garzanti</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-matteo-porru-il-tempo-al-contrario-garzanti-26-gennaio.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-matteo-porru-il-tempo-al-contrario-garzanti-26-gennaio</guid>
+      <pubDate>Fri, 18 Dec 2026 19:38:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>Matteo Porru</category>
+      <dc:subject>Matteo Porru</dc:subject>
+      <category>Il tempo al contrario</category>
+      <dc:subject>Il tempo al contrario</dc:subject>
+      <category>Garzanti</category>
+      <dc:subject>Garzanti</dc:subject>
+      <category>libri</category>
+      <dc:subject>libri</dc:subject>
+      <category>cultura</category>
+      <dc:subject>cultura</dc:subject>
+      <category>scrittori sardi</category>
+      <dc:subject>scrittori sardi</dc:subject>
+      <description>Sardegna, Matteo Porru torna in libreria con Il tempo al contrario: il nuovo romanzo dello scrittore sardo esce il 26 gennaio 2027 per Garzanti.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.tottusinpari.it/nofonun/2026/12/PHOTO-2026-11-27-18-23-07-1080x718.jpg" alt="Lo scrittore Matteo Porru sorride all&amp;#x27;aperto, con l&amp;#x27;acqua sullo sfondo" title="Matteo Porru, Il tempo al contrario in uscita per Garzanti"&gt;&lt;figcaption&gt;Sardegna, lo scrittore Matteo Porru torna in libreria con Il tempo al contrario&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – &lt;strong&gt;Matteo Porru&lt;/strong&gt; torna in libreria con un nuovo romanzo, &lt;strong&gt;&lt;em&gt;Il tempo al contrario&lt;/em&gt;&lt;/strong&gt;, in uscita il &lt;strong&gt;26 gennaio&lt;/strong&gt; per &lt;strong&gt;Garzanti&lt;/strong&gt;, come riportato dall'ANSA. Per lo scrittore classe 2001, nato a Roma da padre sardo e madre veneziana e cresciuto anche nell'Isola, si tratta di un nuovo capitolo di un percorso cominciato giovanissimo e costruito tra Sardegna e resto d'Italia.&lt;/p&gt;
+&lt;p&gt;L'uscita di gennaio 2027 cade nel &lt;strong&gt;decimo anniversario&lt;/strong&gt; dell'inizio della sua carriera: Porru aveva infatti esordito nella narrativa nel 2017, a soli sedici anni, con la casa editrice cagliaritana La Zattera. Da allora il suo nome è diventato uno dei più riconoscibili della nuova narrativa italiana, tra romanzi, saggi, teatro e televisione.&lt;/p&gt;
+&lt;h2&gt;Dai primi romanzi sardi al successo con Garzanti&lt;/h2&gt;
+&lt;p&gt;La svolta nazionale era arrivata nel 2019 con la vittoria del &lt;strong&gt;Premio Campiello Giovani&lt;/strong&gt; grazie al racconto &lt;em&gt;Talismani&lt;/em&gt;. Nel 2023 è iniziato il sodalizio con Garzanti con &lt;strong&gt;&lt;em&gt;Il dolore crea l'inverno&lt;/em&gt;&lt;/strong&gt;, finalista al Premio Fiesole, vincitore del Premio Libri a 180 gradi e poi pubblicato in Francia. Nel 2025 è uscito &lt;strong&gt;&lt;em&gt;Il volo sopra l'oceano&lt;/em&gt;&lt;/strong&gt;, storia di un incontro in aereo tra il giovane Jonathan e l'anziano ventriloquo Michele, segnalato al Premio Comisso Under 35 e vincitore del Premio D'Amico.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Il tempo al contrario&lt;/em&gt; sarà dunque il terzo romanzo di Porru per Garzanti, a conferma di un rapporto editoriale ormai consolidato con una delle principali case editrici italiane.&lt;/p&gt;
+&lt;h2&gt;Il legame con la Sardegna resta centrale&lt;/h2&gt;
+&lt;p&gt;Nonostante viva a Novi Ligure, il legame di Porru con la Sardegna non si è mai spezzato: nel 2026 ha pubblicato per l'editore nuorese Il Maestrale &lt;strong&gt;&lt;em&gt;Andirivieni&lt;/em&gt;&lt;/strong&gt;, appunti di un sardo in viaggio con contributi, tra gli altri, di Bachisio Bandinu, Paolo Fresu, Antonio Marras e Alessandra Todde, e in precedenza, sempre con Bandinu, &lt;em&gt;Domani è un altro mondo&lt;/em&gt;, ritratto intergenerazionale dell'Isola. È inoltre direttore artistico di festival letterari in Sardegna e in Piemonte.&lt;/p&gt;
+&lt;p&gt;Per l'uscita del nuovo libro è prevista anche una &lt;strong&gt;tournée da aprile a giugno&lt;/strong&gt;, pensata pure come occasione per restituire qualcosa alle associazioni che hanno sostenuto lo scrittore nel corso della sua vita. L'appuntamento in libreria è fissato per il 26 gennaio: i lettori sardi potranno così ritrovare una delle voci più originali emerse dall'Isola negli ultimi anni.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.tottusinpari.it/nofonun/2026/12/PHOTO-2026-11-27-18-23-07-1080x718.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.tottusinpari.it/nofonun/2026/12/PHOTO-2026-11-27-18-23-07-1080x718.jpg" type="image/jpeg" medium="image">
+        <media:title>Matteo Porru, Il tempo al contrario in uscita per Garzanti</media:title>
+        <media:description>Sardegna, lo scrittore Matteo Porru torna in libreria con Il tempo al contrario</media:description>
+      </media:content>
+      <sn:alias>sardegna-matteo-porru-il-tempo-al-contrario-garzanti-26-gennaio</sn:alias>
+      <sn:metadesc>Sardegna, Matteo Porru torna in libreria con Il tempo al contrario: il nuovo romanzo dello scrittore sardo esce il 26 gennaio 2027 per Garzanti.</sn:metadesc>
+      <sn:metakey>Matteo Porru Il tempo al contrario, nuovo romanzo Matteo Porru Garzanti, scrittore sardo Matteo Porru, libri Sardegna 2027, Il volo sopra l'oceano</sn:metakey>
+      <sn:tags>Sardegna|Matteo Porru|Il tempo al contrario|Garzanti|libri|cultura|scrittori sardi</sn:tags>
+      <sn:imageAlt>Lo scrittore Matteo Porru sorride all'aperto, con l'acqua sullo sfondo</sn:imageAlt>
+      <sn:imageTitle>Matteo Porru, Il tempo al contrario in uscita per Garzanti</sn:imageTitle>
+      <sn:imageCaption>Sardegna, lo scrittore Matteo Porru torna in libreria con Il tempo al contrario</sn:imageCaption>
     </item>
   </channel>
 </rss>
