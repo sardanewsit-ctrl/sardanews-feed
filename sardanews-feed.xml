@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:54:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:56:04 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -4583,6 +4583,51 @@
       <sn:imageAlt>Vigili del Fuoco intervenuti nella notte per un'auto in fiamme a Donigala Fenughedu, Oristano</sn:imageAlt>
       <sn:imageTitle>Oristano, Vigili del Fuoco per l'auto in fiamme a Donigala Fenughedu</sn:imageTitle>
       <sn:imageCaption>I Vigili del Fuoco intervenuti nella notte a Donigala Fenughedu per l'auto andata distrutta dalle fiamme.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Arzachena, scontro tra tre auto sulla statale 125: cinque persone affidate al 118</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/arzachena-incidente-statale-125-tre-auto.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:arzachena-incidente-statale-125-tre-auto</guid>
+      <pubDate>Fri, 18 Dec 2026 11:56:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Arzachena</category>
+      <dc:subject>Arzachena</dc:subject>
+      <category>statale 125</category>
+      <dc:subject>statale 125</dc:subject>
+      <category>incidente stradale</category>
+      <dc:subject>incidente stradale</dc:subject>
+      <category>Gallura</category>
+      <dc:subject>Gallura</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <category>118</category>
+      <dc:subject>118</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <description>Arzachena, scontro tra tre auto sulla statale 125 in Gallura: cinque persone affidate alle cure del 118, intervento dei Vigili del Fuoco sul posto.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1ggKE-1hx53wQJvHCGqkhwi36jQlY41bK=w1600" alt="Vigili del Fuoco al lavoro su un&amp;#x27;auto danneggiata dopo lo scontro tra tre vetture sulla statale 125 ad Arzachena" title="Arzachena, incidente sulla statale 125"&gt;&lt;figcaption&gt;I Vigili del Fuoco intervenuti sulla statale 125 ad Arzachena dopo lo scontro che ha coinvolto tre auto.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ARZACHENA&lt;/strong&gt; – Paura sulla &lt;strong&gt;statale 125&lt;/strong&gt; ad &lt;strong&gt;Arzachena&lt;/strong&gt;, dove &lt;strong&gt;tre auto&lt;/strong&gt; sono rimaste coinvolte in uno scontro che ha richiesto l'intervento dei soccorsi. &lt;strong&gt;Cinque persone&lt;/strong&gt; sono state affidate alle cure del &lt;strong&gt;118&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;L'incidente è avvenuto nella giornata di &lt;strong&gt;venerdì 18 dicembre 2026&lt;/strong&gt; lungo l'arteria che attraversa la Gallura. Sul posto sono intervenuti i &lt;strong&gt;Vigili del Fuoco&lt;/strong&gt;, impegnati nelle operazioni di soccorso e nella messa in sicurezza dei veicoli coinvolti, alcuni dei quali hanno riportato danni evidenti nella parte anteriore, come mostra la foto scattata sul luogo dello scontro.&lt;/p&gt;
+&lt;h2&gt;Cinque persone affidate al 118&lt;/h2&gt;
+&lt;p&gt;Il bilancio provvisorio parla di &lt;strong&gt;cinque persone coinvolte&lt;/strong&gt;, prese in carico dal personale sanitario del &lt;strong&gt;118&lt;/strong&gt; intervenuto sul posto per prestare le prime cure e valutare le condizioni di ciascuno. Al momento non sono stati resi noti ulteriori dettagli sulle condizioni dei coinvolti.&lt;/p&gt;
+&lt;p&gt;La presenza dei mezzi di soccorso e delle vetture danneggiate sulla carreggiata ha reso necessario presidiare il tratto interessato, in un punto della statale percorso ogni giorno da residenti e pendolari diretti verso Arzachena e i centri vicini della Gallura.&lt;/p&gt;
+&lt;h2&gt;Dinamica dello scontro da chiarire&lt;/h2&gt;
+&lt;p&gt;Restano da chiarire le cause e l'esatta dinamica che hanno portato al coinvolgimento delle &lt;strong&gt;tre vetture&lt;/strong&gt;. Saranno gli accertamenti delle forze dell'ordine intervenute sul posto a ricostruire la sequenza degli urti e a stabilire eventuali responsabilità.&lt;/p&gt;
+&lt;p&gt;La &lt;strong&gt;statale 125&lt;/strong&gt; è una delle principali vie di collegamento della Sardegna orientale e, nel tratto gallurese, registra un traffico intenso in ogni periodo dell'anno. L'episodio di Arzachena riaccende l'attenzione sulla prudenza alla guida lungo un'arteria dove anche un momento di distrazione può trasformarsi in un incidente con più veicoli coinvolti.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1ggKE-1hx53wQJvHCGqkhwi36jQlY41bK=w1600" length="59381" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1ggKE-1hx53wQJvHCGqkhwi36jQlY41bK=w1600" type="image/jpeg" medium="image">
+        <media:title>Arzachena, incidente sulla statale 125</media:title>
+        <media:description>I Vigili del Fuoco intervenuti sulla statale 125 ad Arzachena dopo lo scontro che ha coinvolto tre auto.</media:description>
+      </media:content>
+      <sn:alias>arzachena-incidente-statale-125-tre-auto</sn:alias>
+      <sn:metadesc>Arzachena, scontro tra tre auto sulla statale 125 in Gallura: cinque persone affidate alle cure del 118, intervento dei Vigili del Fuoco sul posto.</sn:metadesc>
+      <sn:metakey>Arzachena incidente statale 125, scontro tre auto Arzachena, SS125 Gallura incidente, cinque persone 118, Vigili del Fuoco Arzachena, cronaca Gallura</sn:metakey>
+      <sn:tags>Arzachena|statale 125|incidente stradale|Gallura|cronaca|118|Vigili del Fuoco</sn:tags>
+      <sn:imageAlt>Vigili del Fuoco al lavoro su un'auto danneggiata dopo lo scontro tra tre vetture sulla statale 125 ad Arzachena</sn:imageAlt>
+      <sn:imageTitle>Arzachena, incidente sulla statale 125</sn:imageTitle>
+      <sn:imageCaption>I Vigili del Fuoco intervenuti sulla statale 125 ad Arzachena dopo lo scontro che ha coinvolto tre auto.</sn:imageCaption>
     </item>
   </channel>
 </rss>
