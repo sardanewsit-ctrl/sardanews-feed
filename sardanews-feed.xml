@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:13:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:17:31 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -5946,6 +5946,54 @@
       <sn:imageAlt>Andrea Congia durante uno spettacolo della Casa di Suoni e Racconti con proiezione natalizia di Santa Claus</sn:imageAlt>
       <sn:imageTitle>Un Natale Immaginifico, Andrea Congia e la Casa di Suoni e Racconti</sn:imageTitle>
       <sn:imageCaption>Andrea Congia, direttore e musicista di Un Natale Immaginifico della Casa di Suoni e Racconti. Foto fornita dall'associazione.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Oristano, auto fuori strada e ribaltata in cunetta sulla SS 131: intervento dei Vigili del Fuoco</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/oristano-incidente-ss131-auto-ribaltata-cunetta.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:oristano-incidente-ss131-auto-ribaltata-cunetta</guid>
+      <pubDate>Sat, 19 Dec 2026 18:18:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Oristano</category>
+      <dc:subject>Oristano</dc:subject>
+      <category>SS 131</category>
+      <dc:subject>SS 131</dc:subject>
+      <category>Incidente stradale</category>
+      <dc:subject>Incidente stradale</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <category>Cronaca Sardegna</category>
+      <dc:subject>Cronaca Sardegna</dc:subject>
+      <description>Oristano, auto fuori strada e ribaltata in cunetta sulla SS 131 sabato 19 dicembre: intervento dei Vigili del Fuoco per la messa in sicurezza.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1y5uKXaAuyt1mHhV5vehZ4QxCtq-qiZXN=w1600" alt="Auto ribaltata nella cunetta lungo la SS 131 nell'Oristanese durante l'intervento dei Vigili del Fuoco" title="Incidente sulla SS 131 nell'Oristanese, auto ribaltata in cunetta"&gt;&lt;figcaption&gt;L'auto ribaltata nella cunetta lungo la SS 131 e i Vigili del Fuoco impegnati nelle operazioni di messa in sicurezza. Foto Vigili del Fuoco.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ORISTANO.&lt;/strong&gt; Paura sulla &lt;strong&gt;statale 131&lt;/strong&gt;, nell'Oristanese, dove un'auto è uscita fuori strada e si è &lt;strong&gt;ribaltata nella cunetta&lt;/strong&gt; a margine della carreggiata. L'incidente è avvenuto nella giornata di &lt;strong&gt;sabato 19 dicembre 2026&lt;/strong&gt; e ha richiesto l'intervento dei &lt;strong&gt;Vigili del Fuoco&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;p&gt;La vettura ha terminato la propria corsa capovolta tra la vegetazione, con pesanti danni alla carrozzeria e alla parte anteriore. I pompieri, giunti sul posto dopo la richiesta di soccorso, hanno provveduto alla &lt;strong&gt;messa in sicurezza del mezzo&lt;/strong&gt; e dell'area interessata dal sinistro, per evitare ulteriori rischi alla circolazione.&lt;/p&gt;
+
+&lt;h2&gt;Auto capovolta a margine della carreggiata&lt;/h2&gt;
+
+&lt;p&gt;Dalle immagini dell'intervento si vede l'auto completamente ribaltata nella cunetta, mentre i Vigili del Fuoco lavorano attorno al veicolo per verificare le condizioni del mezzo e completare le operazioni necessarie. La dinamica dell'uscita di strada resta da chiarire: saranno gli accertamenti a stabilire le cause che hanno portato alla perdita di controllo della vettura.&lt;/p&gt;
+
+&lt;p&gt;Il sinistro si inserisce in una giornata segnata da più incidenti lungo la principale arteria stradale della Sardegna. Proprio per questo, in attesa di ulteriori elementi ufficiali sulle condizioni delle persone coinvolte e sull'esatto punto in cui è avvenuto l'impatto, resta fondamentale mantenere alta l'attenzione alla guida, soprattutto nei tratti più trafficati della 131.&lt;/p&gt;
+
+&lt;h2&gt;Intervento dei Vigili del Fuoco sulla 131&lt;/h2&gt;
+
+&lt;p&gt;Le operazioni dei pompieri sono servite a rendere sicuro il veicolo ribaltato e a consentire le successive attività di rimozione. Come sempre in questi casi, gli automobilisti in transito sono invitati a rallentare in prossimità dei mezzi di soccorso e a rispettare le indicazioni presenti sul posto.&lt;/p&gt;
+
+&lt;p&gt;La &lt;strong&gt;SS 131&lt;/strong&gt; resta una delle strade più delicate dell'Isola per volumi di traffico e frequenza degli incidenti. Anche un'uscita autonoma di strada, senza il coinvolgimento di altri veicoli, può avere conseguenze serie: prudenza, distanza di sicurezza e velocità adeguata alle condizioni del fondo stradale sono le prime precauzioni per chi percorre la statale.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1y5uKXaAuyt1mHhV5vehZ4QxCtq-qiZXN=w1600" length="192963" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1y5uKXaAuyt1mHhV5vehZ4QxCtq-qiZXN=w1600" type="image/jpeg" medium="image">
+        <media:title>Incidente sulla SS 131 nell'Oristanese, auto ribaltata in cunetta</media:title>
+        <media:description>L'auto ribaltata nella cunetta lungo la SS 131 e i Vigili del Fuoco impegnati nelle operazioni di messa in sicurezza. Foto Vigili del Fuoco.</media:description>
+      </media:content>
+      <sn:alias>oristano-incidente-ss131-auto-ribaltata-cunetta</sn:alias>
+      <sn:metadesc>Oristano, auto fuori strada e ribaltata in cunetta sulla SS 131 sabato 19 dicembre: intervento dei Vigili del Fuoco per la messa in sicurezza.</sn:metadesc>
+      <sn:metakey>incidente SS 131 Oristano, auto ribaltata cunetta, Vigili del Fuoco Oristano, cronaca Oristano, statale 131 Sardegna</sn:metakey>
+      <sn:tags>Oristano|SS 131|Incidente stradale|Vigili del Fuoco|Cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Auto ribaltata nella cunetta lungo la SS 131 nell'Oristanese durante l'intervento dei Vigili del Fuoco</sn:imageAlt>
+      <sn:imageTitle>Incidente sulla SS 131 nell'Oristanese, auto ribaltata in cunetta</sn:imageTitle>
+      <sn:imageCaption>L'auto ribaltata nella cunetta lungo la SS 131 e i Vigili del Fuoco impegnati nelle operazioni di messa in sicurezza. Foto Vigili del Fuoco.</sn:imageCaption>
     </item>
   </channel>
 </rss>
