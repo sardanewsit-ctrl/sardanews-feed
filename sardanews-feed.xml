@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:23:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:51:13 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -6316,6 +6316,47 @@
       <sn:imageAlt>Ambulanza del 118 con lampeggianti accesi di notte dopo l'incidente sulla SS554 a Selargius</sn:imageAlt>
       <sn:imageTitle>Selargius, uomo investito sulla SS554 all'incrocio</sn:imageTitle>
       <sn:imageCaption>Un'ambulanza del 118 intervenuta dopo l'investimento sulla Statale 554, all'incrocio per Selargius. Foto fornita da Matteo.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sassari, appello urgente per un gatto con grave anemia: serve un donatore di sangue alla Clinica Tilocca</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sassari-gatto-grave-anemia-appello-donatore-sangue-tilocca.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sassari-gatto-grave-anemia-appello-donatore-sangue-tilocca</guid>
+      <pubDate>Sat, 19 Dec 2026 22:51:10 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sassari</category>
+      <dc:subject>Sassari</dc:subject>
+      <category>appello urgente</category>
+      <dc:subject>appello urgente</dc:subject>
+      <category>gatti</category>
+      <dc:subject>gatti</dc:subject>
+      <category>Clinica Veterinaria Tilocca</category>
+      <dc:subject>Clinica Veterinaria Tilocca</dc:subject>
+      <category>animali</category>
+      <dc:subject>animali</dc:subject>
+      <description>Sassari, appello urgente: gatto con grave anemia alla Clinica Tilocca cerca donatore di sangue FIV/FeLV negativo, almeno 4 kg e sotto gli 8 anni.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1WTR2cPUtfCEKEOs0gEZ6YF9tq6oTDsvT=w1600" alt="Gatto rosso ricoverato alla Clinica Veterinaria Tilocca di Sassari per grave anemia, cerca donatore di sangue" title="Sassari, appello urgente per un gatto con grave anemia"&gt;&lt;figcaption&gt;Il gatto rosso ricoverato alla Clinica Veterinaria Tilocca di Sassari per grave anemia: si cerca un donatore di sangue. Foto fornita con l&amp;#x27;appello.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SASSARI&lt;/strong&gt; – Appello urgente per un &lt;strong&gt;gatto ricoverato alla Clinica Veterinaria Tilocca di Sassari&lt;/strong&gt; per una &lt;strong&gt;grave anemia&lt;/strong&gt;: si cerca al più presto un &lt;strong&gt;gatto donatore di sangue&lt;/strong&gt; che possa aiutarlo e, come scrive la proprietaria, salvargli la vita.&lt;/p&gt;
+&lt;p&gt;Il micio, dal mantello rosso, ha bisogno di una trasfusione il prima possibile. Per questo è stato lanciato un appello rivolto a chi ha un gatto in buona salute e potrebbe metterlo a disposizione per la donazione.&lt;/p&gt;
+&lt;h2&gt;Chi può donare: requisiti del gatto donatore&lt;/h2&gt;
+&lt;p&gt;Il gatto donatore deve essere &lt;strong&gt;testato FIV e FeLV negativo&lt;/strong&gt;, in &lt;strong&gt;buona salute&lt;/strong&gt;, pesare &lt;strong&gt;almeno 4 chili&lt;/strong&gt; ed avere &lt;strong&gt;meno di 8 anni&lt;/strong&gt;. Sono questi i requisiti indicati nell'appello per poter procedere con la donazione di sangue alla Clinica Veterinaria Tilocca.&lt;/p&gt;
+&lt;p&gt;Chi pensa di poter compiere questo gesto speciale può contattare direttamente la proprietaria tramite il post Facebook dell'appello: &lt;a href="https://www.facebook.com/share/p/1ABh9HArdK/" target="_blank" rel="noopener"&gt;contatta per l'appello del gatto ricoverato a Sassari&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;Un gesto che può salvare una vita&lt;/h2&gt;
+&lt;p&gt;Nel messaggio, la proprietaria ringrazia in anticipo chiunque possa aiutare: «Cerchiamo un gatto testato FIV/FeLV negativo, in buona salute, di almeno 4 kg di peso e sotto gli 8 anni che possa donargli il sangue il prima possibile e salvargli la vita».&lt;/p&gt;
+&lt;p&gt;Condividere l'appello può fare la differenza: più persone lo vedono, più aumentano le possibilità di trovare in tempo un donatore compatibile per il gatto ricoverato a Sassari.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1WTR2cPUtfCEKEOs0gEZ6YF9tq6oTDsvT=w1600" length="146271" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1WTR2cPUtfCEKEOs0gEZ6YF9tq6oTDsvT=w1600" type="image/jpeg" medium="image">
+        <media:title>Sassari, appello urgente per un gatto con grave anemia</media:title>
+        <media:description>Il gatto rosso ricoverato alla Clinica Veterinaria Tilocca di Sassari per grave anemia: si cerca un donatore di sangue. Foto fornita con l'appello.</media:description>
+      </media:content>
+      <sn:alias>sassari-gatto-grave-anemia-appello-donatore-sangue-tilocca</sn:alias>
+      <sn:metadesc>Sassari, appello urgente: gatto con grave anemia alla Clinica Tilocca cerca donatore di sangue FIV/FeLV negativo, almeno 4 kg e sotto gli 8 anni.</sn:metadesc>
+      <sn:metakey>gatto donatore sangue Sassari, appello urgente gatto Sassari, Clinica Veterinaria Tilocca, grave anemia gatto, trasfusione gatto Sardegna</sn:metakey>
+      <sn:tags>Sassari|appello urgente|gatti|Clinica Veterinaria Tilocca|animali</sn:tags>
+      <sn:imageAlt>Gatto rosso ricoverato alla Clinica Veterinaria Tilocca di Sassari per grave anemia, cerca donatore di sangue</sn:imageAlt>
+      <sn:imageTitle>Sassari, appello urgente per un gatto con grave anemia</sn:imageTitle>
+      <sn:imageCaption>Il gatto rosso ricoverato alla Clinica Veterinaria Tilocca di Sassari per grave anemia: si cerca un donatore di sangue. Foto fornita con l'appello.</sn:imageCaption>
     </item>
   </channel>
 </rss>
