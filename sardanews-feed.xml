@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:19:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:23:19 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -6275,6 +6275,47 @@
       <sn:imageAlt>Locandina Capoterra Capodanno 2027 Tieni il Tempo in Piazza Liori il 31 dicembre 2026</sn:imageAlt>
       <sn:imageTitle>Capoterra, Capodanno 2027 in Piazza Liori con Tieni il Tempo</sn:imageTitle>
       <sn:imageCaption>La locandina del Capodanno 2027 a Capoterra: Tieni il Tempo in Piazza Liori il 31 dicembre 2026. Locandina fornita da Matteo.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Selargius, uomo investito sulla SS554 all'incrocio: soccorso dal 118, non è in pericolo di vita</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/selargius-incidente-ss554-uomo-investito-incrocio.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:selargius-incidente-ss554-uomo-investito-incrocio</guid>
+      <pubDate>Sat, 19 Dec 2026 22:23:15 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Selargius</category>
+      <dc:subject>Selargius</dc:subject>
+      <category>SS554</category>
+      <dc:subject>SS554</dc:subject>
+      <category>incidente stradale</category>
+      <dc:subject>incidente stradale</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <category>118</category>
+      <dc:subject>118</dc:subject>
+      <description>Selargius, uomo investito sulla SS554 all'incrocio sabato 19 dicembre alle 19: la conducente si è fermata, soccorso dal 118, non è in pericolo di vita.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1c4bgXjoYqqK5dVSNP0hFMm7mLjcxESJd=w1600" alt="Ambulanza del 118 con lampeggianti accesi di notte dopo l&amp;#x27;incidente sulla SS554 a Selargius" title="Selargius, uomo investito sulla SS554 all&amp;#x27;incrocio"&gt;&lt;figcaption&gt;Un&amp;#x27;ambulanza del 118 intervenuta dopo l&amp;#x27;investimento sulla Statale 554, all&amp;#x27;incrocio per Selargius. Foto fornita da Matteo.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SELARGIUS&lt;/strong&gt; – Un uomo è stato &lt;strong&gt;investito da un'automobile&lt;/strong&gt; nella serata di &lt;strong&gt;sabato 19 dicembre 2026&lt;/strong&gt; lungo la &lt;strong&gt;Statale 554&lt;/strong&gt;, in prossimità dell'&lt;strong&gt;incrocio per Selargius&lt;/strong&gt;. L'incidente è avvenuto intorno alle &lt;strong&gt;19&lt;/strong&gt;, in uno dei tratti più trafficati dell'hinterland cagliaritano.&lt;/p&gt;
+&lt;p&gt;Alla guida dell'auto c'era una donna, che si è &lt;strong&gt;fermata immediatamente&lt;/strong&gt; per prestare assistenza all'uomo e chiedere l'intervento dei soccorsi.&lt;/p&gt;
+&lt;h2&gt;Soccorsi sul posto, uomo non in pericolo di vita&lt;/h2&gt;
+&lt;p&gt;Sul luogo dell'investimento sono intervenuti gli operatori sanitari del &lt;strong&gt;118&lt;/strong&gt; e le &lt;strong&gt;forze dell'ordine&lt;/strong&gt;, che hanno prestato le prime cure all'uomo e avviato i rilievi per ricostruire la dinamica.&lt;/p&gt;
+&lt;p&gt;Secondo le prime informazioni, l'uomo investito &lt;strong&gt;non sarebbe in pericolo di vita&lt;/strong&gt;. Restano invece da chiarire le circostanze dell'investimento e le eventuali responsabilità, sulle quali stanno lavorando le forze dell'ordine intervenute.&lt;/p&gt;
+&lt;h2&gt;Quattro giorni fa un altro grave incidente sulla 554&lt;/h2&gt;
+&lt;p&gt;L'episodio riporta l'attenzione sulla &lt;strong&gt;sicurezza stradale lungo la Statale 554&lt;/strong&gt;, una delle arterie più trafficate dell'hinterland di Cagliari. Appena quattro giorni fa, sulla stessa statale, un altro grave incidente aveva coinvolto un &lt;strong&gt;ragazzo di 20 anni&lt;/strong&gt;, trasportato in ospedale in &lt;strong&gt;codice rosso&lt;/strong&gt; dopo uno scontro tra uno scooter e un furgone.&lt;/p&gt;
+&lt;p&gt;Due episodi ravvicinati che riaccendono il dibattito sulla sicurezza di un tratto di strada attraversato ogni giorno da migliaia di automobilisti, tra incroci, svincoli e attraversamenti.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1c4bgXjoYqqK5dVSNP0hFMm7mLjcxESJd=w1600" length="78859" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1c4bgXjoYqqK5dVSNP0hFMm7mLjcxESJd=w1600" type="image/jpeg" medium="image">
+        <media:title>Selargius, uomo investito sulla SS554 all'incrocio</media:title>
+        <media:description>Un'ambulanza del 118 intervenuta dopo l'investimento sulla Statale 554, all'incrocio per Selargius. Foto fornita da Matteo.</media:description>
+      </media:content>
+      <sn:alias>selargius-incidente-ss554-uomo-investito-incrocio</sn:alias>
+      <sn:metadesc>Selargius, uomo investito sulla SS554 all'incrocio sabato 19 dicembre alle 19: la conducente si è fermata, soccorso dal 118, non è in pericolo di vita.</sn:metadesc>
+      <sn:metakey>incidente SS554 Selargius, uomo investito Selargius, Statale 554 incidente, incrocio Selargius, sicurezza stradale 554, cronaca Selargius</sn:metakey>
+      <sn:tags>Selargius|SS554|incidente stradale|cronaca Sardegna|118</sn:tags>
+      <sn:imageAlt>Ambulanza del 118 con lampeggianti accesi di notte dopo l'incidente sulla SS554 a Selargius</sn:imageAlt>
+      <sn:imageTitle>Selargius, uomo investito sulla SS554 all'incrocio</sn:imageTitle>
+      <sn:imageCaption>Un'ambulanza del 118 intervenuta dopo l'investimento sulla Statale 554, all'incrocio per Selargius. Foto fornita da Matteo.</sn:imageCaption>
     </item>
   </channel>
 </rss>
