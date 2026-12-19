@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:40:15 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -5814,6 +5814,48 @@
       <sn:imageAlt>Una scena dello spettacolo Blu – a cento passi dal mare di Simonetta Pusceddu al Festival Cortoindanza/Logos di Cagliari</sn:imageAlt>
       <sn:imageTitle>Cagliari, Blu – a cento passi dal mare chiude il Cortoindanza/Logos</sn:imageTitle>
       <sn:imageCaption>«Blu – a cento passi dal mare» di Simonetta Pusceddu, spettacolo di chiusura del Cortoindanza/Logos. Foto Federica Zedda.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Oristano, capra incastrata in un pilone del ponte sulla complanare della 388: salvata dai Vigili del Fuoco</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/oristano-capra-incastrata-pilone-ponte-complanare-388-salvata-vigili-fuoco.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:oristano-capra-incastrata-pilone-ponte-complanare-388-salvata-vigili-fuoco</guid>
+      <pubDate>Sat, 19 Dec 2026 17:40:15 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Oristano</category>
+      <dc:subject>Oristano</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <category>capra</category>
+      <dc:subject>capra</dc:subject>
+      <category>statale 388</category>
+      <dc:subject>statale 388</dc:subject>
+      <category>soccorso animale</category>
+      <dc:subject>soccorso animale</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Oristano, capra incastrata in un pilone del ponte sulla complanare della statale 388: liberata dai Vigili del Fuoco e affidata a un veterinario.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1RtnqZnwhBfPAPhWZezfyo9Y6y288jT8h=w1600" alt="Un Vigile del Fuoco di Oristano tiene con una corda la capra liberata dal pilone del ponte sulla complanare della statale 388" title="Oristano, capra incastrata in un pilone del ponte sulla complanare della 388: salvata dai Vigili del Fuoco"&gt;&lt;figcaption&gt;La capra liberata dai Vigili del Fuoco di Oristano dal pilone del ponte sulla complanare della statale 388.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ORISTANO&lt;/strong&gt; – Una &lt;strong&gt;capra rimasta incastrata in un pilone del ponte sulla complanare della strada statale 388&lt;/strong&gt; è stata liberata dai &lt;strong&gt;Vigili del Fuoco di Oristano&lt;/strong&gt;. L’animale, in difficoltà nella struttura del ponte, è stato raggiunto e messo in sicurezza dalla squadra intervenuta sul posto.&lt;/p&gt;
+&lt;p&gt;L’operazione ha richiesto attenzione e manovre mirate per estrarre la capra senza provocarle ulteriori danni. Una volta liberata, è stata tenuta legata con una corda accanto al mezzo di soccorso, come mostra la foto scattata al termine dell’intervento.&lt;/p&gt;
+&lt;h2&gt;Affidata alle cure del veterinario&lt;/h2&gt;
+&lt;p&gt;Dopo il salvataggio, la capra è stata &lt;strong&gt;affidata alle cure di un veterinario&lt;/strong&gt; per la verifica delle sue condizioni di salute. Sul posto ha operato una squadra della centrale del Comando provinciale dei Vigili del Fuoco di Oristano.&lt;/p&gt;
+&lt;p&gt;Alle operazioni ha preso parte anche la &lt;strong&gt;Polizia locale di Oristano&lt;/strong&gt;, impegnata nella gestione della viabilità e della sicurezza dell’area durante il soccorso sulla complanare della 388.&lt;/p&gt;
+&lt;h2&gt;Soccorso concluso in sicurezza&lt;/h2&gt;
+&lt;p&gt;L’intervento si è concluso con il recupero dell’animale e il ripristino delle condizioni di sicurezza nella zona del ponte. La capra, visibilmente provata ma viva, è stata presa in consegna per gli accertamenti sanitari del caso.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1RtnqZnwhBfPAPhWZezfyo9Y6y288jT8h=w1600" length="330366" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1RtnqZnwhBfPAPhWZezfyo9Y6y288jT8h=w1600" type="image/jpeg" medium="image">
+        <media:title>Oristano, capra incastrata in un pilone del ponte sulla complanare della 388: salvata dai Vigili del Fuoco</media:title>
+        <media:description>La capra liberata dai Vigili del Fuoco di Oristano dal pilone del ponte sulla complanare della statale 388.</media:description>
+      </media:content>
+      <sn:alias>oristano-capra-incastrata-pilone-ponte-complanare-388-salvata-vigili-fuoco</sn:alias>
+      <sn:metadesc>Oristano, capra incastrata in un pilone del ponte sulla complanare della statale 388: liberata dai Vigili del Fuoco e affidata a un veterinario.</sn:metadesc>
+      <sn:metakey>Oristano capra salvata, Vigili del Fuoco Oristano, complanare statale 388, capra pilone ponte, soccorso animale Sardegna</sn:metakey>
+      <sn:tags>Oristano|Vigili del Fuoco|capra|statale 388|soccorso animale|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Un Vigile del Fuoco di Oristano tiene con una corda la capra liberata dal pilone del ponte sulla complanare della statale 388</sn:imageAlt>
+      <sn:imageTitle>Oristano, capra incastrata in un pilone del ponte sulla complanare della 388: salvata dai Vigili del Fuoco</sn:imageTitle>
+      <sn:imageCaption>La capra liberata dai Vigili del Fuoco di Oristano dal pilone del ponte sulla complanare della statale 388.</sn:imageCaption>
     </item>
   </channel>
 </rss>
