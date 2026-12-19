@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:08:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:49:50 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -5633,6 +5633,50 @@
       <sn:imageAlt>La dottoressa Maria Iris Grassi, nuova direttrice del Distretto della ASL Ogliastra</sn:imageAlt>
       <sn:imageTitle>Lanusei, Maria Iris Grassi direttrice del Distretto ASL Ogliastra</sn:imageTitle>
       <sn:imageCaption>La dottoressa Maria Iris Grassi, nuova direttrice del Distretto della ASL Ogliastra. Foto ASL Ogliastra.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Maracalagonis, grande successo per la raccolta StudiosaMente: la popolazione risponde con quaderni e colori</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/maracalagonis-successo-raccolta-studiosamente-materiale-scolastico.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:maracalagonis-successo-raccolta-studiosamente-materiale-scolastico</guid>
+      <pubDate>Sat, 19 Dec 2026 12:39:16 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Maracalagonis</category>
+      <dc:subject>Maracalagonis</dc:subject>
+      <category>StudiosaMente</category>
+      <dc:subject>StudiosaMente</dc:subject>
+      <category>raccolta solidale</category>
+      <dc:subject>raccolta solidale</dc:subject>
+      <category>materiale scolastico</category>
+      <dc:subject>materiale scolastico</dc:subject>
+      <category>Natale</category>
+      <dc:subject>Natale</dc:subject>
+      <category>Cittadinanzattiva</category>
+      <dc:subject>Cittadinanzattiva</dc:subject>
+      <category>solidarietà</category>
+      <dc:subject>solidarietà</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <description>Maracalagonis, grande successo per la raccolta StudiosaMente: donati quaderni, colori e materiale scolastico per bambini e ragazzi. Il grazie alla popolazione.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1D1F0p2gjLHTFrzwSUploPdbaBo55swjY=w1600" alt="Quaderni, pennarelli, righelli e materiale scolastico donati a Maracalagonis per la raccolta StudiosaMente" title="Maracalagonis, successo raccolta StudiosaMente"&gt;&lt;figcaption&gt;Il materiale scolastico donato dalla popolazione di Maracalagonis per la raccolta solidale StudiosaMente.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MARACALAGONIS&lt;/strong&gt; – Grande successo per la raccolta solidale &lt;strong&gt;«Regala un Natale felice – Dona materiale scolastico»&lt;/strong&gt; promossa da &lt;strong&gt;StudiosaMente&lt;/strong&gt; in collaborazione con &lt;strong&gt;Cittadinanzattiva Cagliari&lt;/strong&gt; e Cittadinanzattiva Sardegna ODV ETS. Sabato 19 dicembre, in &lt;strong&gt;Piazza Chiesa a Maracalagonis&lt;/strong&gt;, la popolazione ha risposto con generosità, portando una grande quantità di materiale destinato a &lt;strong&gt;bambini e ragazzi della comunità&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;La cesta solidale si è riempita di &lt;strong&gt;quaderni e quadernoni, pennarelli, matite colorate, righelli, squadre, astucci, risme di carta e altro materiale utile per la scuola&lt;/strong&gt;. Un risultato che conferma la sensibilità dei maresi verso le famiglie e i più giovani, soprattutto nel periodo natalizio.&lt;/p&gt;
+&lt;h2&gt;Il ringraziamento alla popolazione&lt;/h2&gt;
+&lt;p&gt;Gli organizzatori ringraziano di cuore tutte le persone che hanno partecipato e donato. Ogni quaderno, ogni confezione di colori e ogni piccolo contributo aiuterà bambini e ragazzi ad affrontare il percorso scolastico con gli strumenti necessari.&lt;/p&gt;
+&lt;p&gt;Un grazie va anche a chi ha sostenuto l'iniziativa e reso possibile la mattinata solidale in Piazza Chiesa. A Maracalagonis, anche quest'anno, il Natale ha parlato il linguaggio concreto della solidarietà: &lt;strong&gt;un dono semplice, pensato per il futuro dei più giovani&lt;/strong&gt;.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1D1F0p2gjLHTFrzwSUploPdbaBo55swjY=w1600" length="602799" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1D1F0p2gjLHTFrzwSUploPdbaBo55swjY=w1600" type="image/jpeg" medium="image">
+        <media:title>Maracalagonis, successo raccolta StudiosaMente</media:title>
+        <media:description>Il materiale scolastico donato dalla popolazione di Maracalagonis per la raccolta solidale StudiosaMente.</media:description>
+      </media:content>
+      <sn:alias>maracalagonis-successo-raccolta-studiosamente-materiale-scolastico</sn:alias>
+      <sn:metadesc>Maracalagonis, grande successo per la raccolta StudiosaMente: donati quaderni, colori e materiale scolastico per bambini e ragazzi. Il grazie alla popolazione.</sn:metadesc>
+      <sn:metakey>Maracalagonis, StudiosaMente, raccolta materiale scolastico, Regala un Natale felice, Cittadinanzattiva, donazioni Natale, Piazza Chiesa Maracalagonis, solidarietà Sardegna</sn:metakey>
+      <sn:tags>Maracalagonis|StudiosaMente|raccolta solidale|materiale scolastico|Natale|Cittadinanzattiva|solidarietà|Sardegna</sn:tags>
+      <sn:imageAlt>Quaderni, pennarelli, righelli e materiale scolastico donati a Maracalagonis per la raccolta StudiosaMente</sn:imageAlt>
+      <sn:imageTitle>Maracalagonis, successo raccolta StudiosaMente</sn:imageTitle>
+      <sn:imageCaption>Il materiale scolastico donato dalla popolazione di Maracalagonis per la raccolta solidale StudiosaMente.</sn:imageCaption>
     </item>
   </channel>
 </rss>
