@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:54:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:59:46 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -6403,6 +6403,46 @@
       <sn:imageAlt>Locandina Sulla via della cometa, presepe vivente di Assolo il 27 dicembre 2026</sn:imageAlt>
       <sn:imageTitle>Assolo, Sulla via della cometa: il presepe vivente più grande della Sardegna</sn:imageTitle>
       <sn:imageCaption>La locandina di «Sulla via della cometa», il presepe vivente di Assolo in programma il 27 e 28 dicembre 2026. Locandina fornita da Matteo.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Monastir, gatta smarrita in via Ancona: appello per ritrovarla, è docile ma spaventata</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/monastir-gatta-smarrita-via-ancona-appello.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:monastir-gatta-smarrita-via-ancona-appello</guid>
+      <pubDate>Sat, 19 Dec 2026 22:59:45 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Monastir</category>
+      <dc:subject>Monastir</dc:subject>
+      <category>gatta smarrita</category>
+      <dc:subject>gatta smarrita</dc:subject>
+      <category>appello</category>
+      <dc:subject>appello</dc:subject>
+      <category>animali smarriti</category>
+      <dc:subject>animali smarriti</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <description>Monastir, gatta smarrita in via Ancona dal 13 dicembre: pelo lungo tigrato-bianco, occhi verdi, senza collare. Appello e telefono per segnalazioni.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1AwxD7C1oAp-3MgU5t_Yi1S6AwD3YK6Fj=w1600" alt="Locandina della gatta smarrita a Monastir in via Ancona, pelo lungo tigrato e bianco e occhi verdi" title="Monastir, gatta smarrita in via Ancona: appello"&gt;&lt;figcaption&gt;La locandina con le foto della gatta smarrita a Monastir, in zona via Ancona, nella notte del 13 dicembre 2026. Locandina fornita con l&amp;#x27;appello.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MONASTIR&lt;/strong&gt; – Appello per una &lt;strong&gt;gatta smarrita a Monastir, in zona via Ancona&lt;/strong&gt;, nella notte del &lt;strong&gt;13 dicembre 2026&lt;/strong&gt;. La famiglia la sta cercando e chiede aiuto a chiunque l'abbia vista o abbia notizie utili per riportarla a casa.&lt;/p&gt;
+&lt;p&gt;Si tratta di una &lt;strong&gt;femmina di piccola taglia&lt;/strong&gt;, con &lt;strong&gt;pelo lungo tigrato e bianco&lt;/strong&gt;, &lt;strong&gt;occhi verdi&lt;/strong&gt;, &lt;strong&gt;orecchie con ciuffi&lt;/strong&gt; e &lt;strong&gt;coda folta&lt;/strong&gt;. Al momento dello smarrimento &lt;strong&gt;non indossava il collare&lt;/strong&gt;. È una gatta &lt;strong&gt;docile, ma spaventata&lt;/strong&gt;: chi dovesse avvistarla è invitato ad avvicinarsi con cautela e a contattare subito la famiglia.&lt;/p&gt;
+&lt;h2&gt;Come segnalare un avvistamento a Monastir&lt;/h2&gt;
+&lt;p&gt;Chi la vede o ha informazioni può chiamare o scrivere su WhatsApp al numero &lt;strong&gt;348 030 5960&lt;/strong&gt;, oppure contattare la famiglia tramite Facebook. Ogni segnalazione, anche di un possibile avvistamento nelle vie vicine a via Ancona, può essere decisiva per restringere le ricerche.&lt;/p&gt;
+&lt;p&gt;L'appello è rivolto in particolare ai residenti della zona: controllare cortili, garage, cantine, giardini e altri ripari dove una gatta spaventata potrebbe essersi nascosta può aiutare a ritrovarla.&lt;/p&gt;
+&lt;h2&gt;Condividere l'appello per riportarla a casa&lt;/h2&gt;
+&lt;p&gt;«Grazie di cuore a chiunque possa aiutarci», scrive la famiglia nella locandina diffusa per le ricerche. Condividere l'appello tra i residenti di Monastir e dei paesi vicini aumenta le possibilità che qualcuno la riconosca dal pelo lungo tigrato-bianco, dagli occhi verdi e dalla coda folta.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1AwxD7C1oAp-3MgU5t_Yi1S6AwD3YK6Fj=w1600" length="152581" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1AwxD7C1oAp-3MgU5t_Yi1S6AwD3YK6Fj=w1600" type="image/jpeg" medium="image">
+        <media:title>Monastir, gatta smarrita in via Ancona: appello</media:title>
+        <media:description>La locandina con le foto della gatta smarrita a Monastir, in zona via Ancona, nella notte del 13 dicembre 2026. Locandina fornita con l'appello.</media:description>
+      </media:content>
+      <sn:alias>monastir-gatta-smarrita-via-ancona-appello</sn:alias>
+      <sn:metadesc>Monastir, gatta smarrita in via Ancona dal 13 dicembre: pelo lungo tigrato-bianco, occhi verdi, senza collare. Appello e telefono per segnalazioni.</sn:metadesc>
+      <sn:metakey>gatta smarrita Monastir, gatto smarrito via Ancona Monastir, appello gatta Monastir, animali smarriti Sardegna</sn:metakey>
+      <sn:tags>Monastir|gatta smarrita|appello|animali smarriti|Sardegna</sn:tags>
+      <sn:imageAlt>Locandina della gatta smarrita a Monastir in via Ancona, pelo lungo tigrato e bianco e occhi verdi</sn:imageAlt>
+      <sn:imageTitle>Monastir, gatta smarrita in via Ancona: appello</sn:imageTitle>
+      <sn:imageCaption>La locandina con le foto della gatta smarrita a Monastir, in zona via Ancona, nella notte del 13 dicembre 2026. Locandina fornita con l'appello.</sn:imageCaption>
     </item>
   </channel>
 </rss>
