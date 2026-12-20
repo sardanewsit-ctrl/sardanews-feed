@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:01:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:04:52 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -6814,6 +6814,46 @@
       <sn:imageAlt>Locandina Cap d'Any de l'Alguer con il cast del Capodanno in Musica di Canale 5 ad Alghero</sn:imageAlt>
       <sn:imageTitle>Capodanno 2027 in Sardegna, Alghero in diretta Canale 5</sn:imageTitle>
       <sn:imageCaption>La locandina ufficiale Cap d'Any de l'Alguer per il Capodanno in Musica in diretta dal porto di Alghero.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Solanas, tre dissuasori con attraversamento rialzato sulla Provinciale 20: più sicurezza per pedoni e auto</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/solanas-sinnai-provinciale-20-tre-dissuasori-attraversamento-rialzato.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:solanas-sinnai-provinciale-20-tre-dissuasori-attraversamento-rialzato</guid>
+      <pubDate>Sun, 20 Dec 2026 21:04:51 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Solanas</category>
+      <dc:subject>Solanas</dc:subject>
+      <category>Sinnai</category>
+      <dc:subject>Sinnai</dc:subject>
+      <category>sicurezza stradale</category>
+      <dc:subject>sicurezza stradale</dc:subject>
+      <category>Provinciale 20</category>
+      <dc:subject>Provinciale 20</dc:subject>
+      <category>viabilità</category>
+      <dc:subject>viabilità</dc:subject>
+      <description>Solanas (Sinnai), installati tre dissuasori con attraversamento rialzato sulla Provinciale 20 tra SS125 e SP17. In arrivo marciapiedi sulla SP17.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1spLUn939y1GpEjSokvqx_PKqXI4ABGVB=w1600" alt="Attraversamento pedonale rialzato con dissuasore di velocità sulla Provinciale 20 a Solanas, frazione di Sinnai, al tramonto" title="Solanas, dissuasori sulla Provinciale 20"&gt;&lt;figcaption&gt;Uno dei tre nuovi dissuasori con attraversamento pedonale rialzato installati sulla Provinciale 20 a Solanas.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SOLANAS&lt;/strong&gt; – Più sicurezza sulla &lt;strong&gt;Provinciale 20 a Solanas&lt;/strong&gt;, frazione di &lt;strong&gt;Sinnai&lt;/strong&gt;: sono stati installati &lt;strong&gt;tre dissuasori di velocità con attraversamento pedonale rialzato&lt;/strong&gt; lungo l'arteria che collega la &lt;strong&gt;nuova SS 125&lt;/strong&gt; con la &lt;strong&gt;SP17&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;L'intervento è stato realizzato dalla &lt;strong&gt;Città Metropolitana di Cagliari&lt;/strong&gt; ed è stato fortemente voluto dall'&lt;strong&gt;Amministrazione comunale di Sinnai&lt;/strong&gt;, come annunciato dalla sindaca &lt;strong&gt;Barbara Pusceddu&lt;/strong&gt;, per rendere più sicuro il passaggio di &lt;strong&gt;pedoni e automobilisti&lt;/strong&gt; in un tratto dove la velocità dei veicoli rappresenta un rischio concreto per chi attraversa e per chi vive lungo la strada.&lt;/p&gt;
+&lt;h2&gt;Attraversamenti rialzati per rallentare le auto&lt;/h2&gt;
+&lt;p&gt;I nuovi dissuasori obbligano i veicoli a rallentare in prossimità degli attraversamenti pedonali, che risultano rialzati rispetto al piano stradale e ben segnalati. Una soluzione pensata per proteggere soprattutto i pedoni, in una località che d'estate si popola di residenti e turisti diretti verso le spiagge della costa di Sinnai, ma dove la sicurezza stradale resta un tema tutto l'anno.&lt;/p&gt;
+&lt;h2&gt;Prossimi lavori sulla Provinciale 17: marciapiedi a Solanas&lt;/h2&gt;
+&lt;p&gt;I lavori sulla sicurezza stradale non si fermano qui. A breve sono attese altre novità sulla &lt;strong&gt;Provinciale 17&lt;/strong&gt;, nel tratto che attraversa il &lt;strong&gt;centro urbano di Solanas&lt;/strong&gt;: è prevista la realizzazione di &lt;strong&gt;nuovi marciapiedi&lt;/strong&gt; che collegheranno la &lt;strong&gt;chiesa di San Giuseppe&lt;/strong&gt; con l'ingresso di &lt;strong&gt;Via del Mare&lt;/strong&gt;, migliorando i percorsi pedonali nel cuore della frazione.&lt;/p&gt;
+&lt;p&gt;Un doppio intervento, tra Provinciale 20 e Provinciale 17, che punta a rendere &lt;strong&gt;Solanas più sicura e vivibile&lt;/strong&gt; per residenti, pedoni e automobilisti.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1spLUn939y1GpEjSokvqx_PKqXI4ABGVB=w1600" length="193085" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1spLUn939y1GpEjSokvqx_PKqXI4ABGVB=w1600" type="image/jpeg" medium="image">
+        <media:title>Solanas, dissuasori sulla Provinciale 20</media:title>
+        <media:description>Uno dei tre nuovi dissuasori con attraversamento pedonale rialzato installati sulla Provinciale 20 a Solanas.</media:description>
+      </media:content>
+      <sn:alias>solanas-sinnai-provinciale-20-tre-dissuasori-attraversamento-rialzato</sn:alias>
+      <sn:metadesc>Solanas (Sinnai), installati tre dissuasori con attraversamento rialzato sulla Provinciale 20 tra SS125 e SP17. In arrivo marciapiedi sulla SP17.</sn:metadesc>
+      <sn:metakey>Solanas Sinnai, Provinciale 20 Solanas, dissuasori velocità, attraversamento pedonale rialzato, sicurezza stradale Sinnai, Provinciale 17 Solanas, marciapiedi Via del Mare</sn:metakey>
+      <sn:tags>Solanas|Sinnai|sicurezza stradale|Provinciale 20|viabilità</sn:tags>
+      <sn:imageAlt>Attraversamento pedonale rialzato con dissuasore di velocità sulla Provinciale 20 a Solanas, frazione di Sinnai, al tramonto</sn:imageAlt>
+      <sn:imageTitle>Solanas, dissuasori sulla Provinciale 20</sn:imageTitle>
+      <sn:imageCaption>Uno dei tre nuovi dissuasori con attraversamento pedonale rialzato installati sulla Provinciale 20 a Solanas.</sn:imageCaption>
     </item>
   </channel>
 </rss>
