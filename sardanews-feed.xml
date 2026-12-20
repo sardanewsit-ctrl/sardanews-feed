@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:04:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:06:05 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -6854,6 +6854,47 @@
       <sn:imageAlt>Attraversamento pedonale rialzato con dissuasore di velocità sulla Provinciale 20 a Solanas, frazione di Sinnai, al tramonto</sn:imageAlt>
       <sn:imageTitle>Solanas, dissuasori sulla Provinciale 20</sn:imageTitle>
       <sn:imageCaption>Uno dei tre nuovi dissuasori con attraversamento pedonale rialzato installati sulla Provinciale 20 a Solanas.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sinnai, Zirichiltaggia sold out al Teatro Civico: esauriti i biglietti per il tributo a De André</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sinnai-zirichiltaggia-sold-out-teatro-civico-de-andre.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sinnai-zirichiltaggia-sold-out-teatro-civico-de-andre</guid>
+      <pubDate>Sun, 20 Dec 2026 21:06:04 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sinnai</category>
+      <dc:subject>Sinnai</dc:subject>
+      <category>Zirichiltaggia</category>
+      <dc:subject>Zirichiltaggia</dc:subject>
+      <category>Fabrizio De André</category>
+      <dc:subject>Fabrizio De André</dc:subject>
+      <category>Teatro Civico</category>
+      <dc:subject>Teatro Civico</dc:subject>
+      <category>Sinnai in Scena 2026</category>
+      <dc:subject>Sinnai in Scena 2026</dc:subject>
+      <category>sold out</category>
+      <dc:subject>sold out</dc:subject>
+      <description>Sinnai, sold out per Zirichiltaggia al Teatro Civico: esauriti i biglietti gratuiti per il tributo a Fabrizio De André del 20 dicembre alle 19:30.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/17L4y7xm_Wu9M2gEmAgYevFkHN-tV9PWU=w1600" alt="Locandina sold out Zirichiltaggia tributo a Fabrizio De André Teatro Civico Sinnai 20 dicembre 2026" title="Sinnai, Zirichiltaggia sold out al Teatro Civico"&gt;&lt;figcaption&gt;La locandina con il timbro sold out: biglietti esauriti per Zirichiltaggia, tributo a Fabrizio De André, al Teatro Civico di Sinnai.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SINNAI&lt;/strong&gt; – Tutto esaurito al &lt;strong&gt;Teatro Civico di Sinnai&lt;/strong&gt; per &lt;strong&gt;Zirichiltaggia&lt;/strong&gt;, il tributo a &lt;strong&gt;Fabrizio De André&lt;/strong&gt; in programma &lt;strong&gt;domenica 20 dicembre 2026 alle 19:30&lt;/strong&gt; per &lt;strong&gt;Sinnai in Scena 2026&lt;/strong&gt;. Con l'aggiornamento delle &lt;strong&gt;13:00&lt;/strong&gt; è stato comunicato che i &lt;strong&gt;biglietti per il concerto sono esauriti&lt;/strong&gt;: sulla locandina è comparso il timbro &lt;strong&gt;sold out&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;L'appuntamento, promosso dall'&lt;strong&gt;Assessorato alla Cultura del Comune di Sinnai&lt;/strong&gt; nel cartellone «Patrimonio, comunità e cultura», era a &lt;strong&gt;ingresso gratuito con posti limitati&lt;/strong&gt;. La risposta del pubblico ha riempito la sala già prima dell'inizio dello spettacolo serale.&lt;/p&gt;
+&lt;h2&gt;Zirichiltaggia e le canzoni di Fabrizio De André&lt;/h2&gt;
+&lt;p&gt;Zirichiltaggia porta sul palco il repertorio di &lt;strong&gt;Fabrizio De André&lt;/strong&gt;, uno degli autori più amati della musica italiana, con una formazione dal vivo che unisce voci e strumenti acustici ed elettrici. Il concerto di Sinnai rientra nel programma natalizio di &lt;strong&gt;Sinnai in Scena 2026&lt;/strong&gt;, la rassegna comunale che fino al 30 dicembre propone eventi gratuiti tra musica, cultura e tradizione.&lt;/p&gt;
+&lt;h2&gt;Biglietti esauriti, sala piena al Teatro Civico&lt;/h2&gt;
+&lt;p&gt;Chi non è riuscito a prenotare il biglietto gratuito non potrà quindi accedere alla serata del 20 dicembre: i posti al &lt;strong&gt;Teatro Civico&lt;/strong&gt; risultano tutti assegnati. Per gli altri appuntamenti di Sinnai in Scena 2026 restano valide le indicazioni del Comune di Sinnai, con ingresso gratuito e posti limitati fino a esaurimento.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/17L4y7xm_Wu9M2gEmAgYevFkHN-tV9PWU=w1600" length="271228" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/17L4y7xm_Wu9M2gEmAgYevFkHN-tV9PWU=w1600" type="image/jpeg" medium="image">
+        <media:title>Sinnai, Zirichiltaggia sold out al Teatro Civico</media:title>
+        <media:description>La locandina con il timbro sold out: biglietti esauriti per Zirichiltaggia, tributo a Fabrizio De André, al Teatro Civico di Sinnai.</media:description>
+      </media:content>
+      <sn:alias>sinnai-zirichiltaggia-sold-out-teatro-civico-de-andre</sn:alias>
+      <sn:metadesc>Sinnai, sold out per Zirichiltaggia al Teatro Civico: esauriti i biglietti gratuiti per il tributo a Fabrizio De André del 20 dicembre alle 19:30.</sn:metadesc>
+      <sn:metakey>Zirichiltaggia Sinnai sold out, Teatro Civico Sinnai, tributo Fabrizio De André, Sinnai in Scena 2026, concerti Sinnai</sn:metakey>
+      <sn:tags>Sinnai|Zirichiltaggia|Fabrizio De André|Teatro Civico|Sinnai in Scena 2026|sold out</sn:tags>
+      <sn:imageAlt>Locandina sold out Zirichiltaggia tributo a Fabrizio De André Teatro Civico Sinnai 20 dicembre 2026</sn:imageAlt>
+      <sn:imageTitle>Sinnai, Zirichiltaggia sold out al Teatro Civico</sn:imageTitle>
+      <sn:imageCaption>La locandina con il timbro sold out: biglietti esauriti per Zirichiltaggia, tributo a Fabrizio De André, al Teatro Civico di Sinnai.</sn:imageCaption>
     </item>
   </channel>
 </rss>
