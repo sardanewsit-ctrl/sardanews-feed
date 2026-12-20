@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:06:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:12:01 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -6895,6 +6895,46 @@
       <sn:imageAlt>Locandina sold out Zirichiltaggia tributo a Fabrizio De André Teatro Civico Sinnai 20 dicembre 2026</sn:imageAlt>
       <sn:imageTitle>Sinnai, Zirichiltaggia sold out al Teatro Civico</sn:imageTitle>
       <sn:imageCaption>La locandina con il timbro sold out: biglietti esauriti per Zirichiltaggia, tributo a Fabrizio De André, al Teatro Civico di Sinnai.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Maracalagonis, si chiude Mara Natale: pranzo all’Oratorio e Zero Tribute Band a Casa Cocco</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/maracalagonis-chiusura-mara-natale-casa-cocco-zero-tribute-band.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:maracalagonis-chiusura-mara-natale-casa-cocco-zero-tribute-band</guid>
+      <pubDate>Sun, 20 Dec 2026 23:11:59 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Maracalagonis</category>
+      <dc:subject>Maracalagonis</dc:subject>
+      <category>Mara Natale</category>
+      <dc:subject>Mara Natale</dc:subject>
+      <category>Casa Cocco</category>
+      <dc:subject>Casa Cocco</dc:subject>
+      <category>Zero Tribute Band</category>
+      <dc:subject>Zero Tribute Band</dc:subject>
+      <category>Natale 2026</category>
+      <dc:subject>Natale 2026</dc:subject>
+      <description>Maracalagonis chiude Mara Natale 2026 tra pranzo all’Oratorio con San Basilio e Coro Pentagramma e serata a Casa Cocco con la Zero Tribute Band.</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://lh3.googleusercontent.com/d/1SgJqeBC0-6uaP832XwsaZqAVjVTRx_Fn=w1600" alt="Pubblico a Casa Cocco a Maracalagonis durante la serata di chiusura di Mara Natale con neve artificiale" title="Maracalagonis, chiusura Mara Natale a Casa Cocco" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Il pubblico a Casa Cocco per la serata conclusiva di Mara Natale, tra luci, musica e neve artificiale.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;MARACALAGONIS&lt;/strong&gt; – Si è chiusa con una giornata piena di partecipazione la tre giorni di &lt;strong&gt;Mara Natale&lt;/strong&gt;: mercatini, musica e momenti di condivisione hanno accompagnato cittadini e ospiti fino alla serata finale a &lt;strong&gt;Casa Cocco&lt;/strong&gt;, dove il pubblico ha assistito al concerto della &lt;strong&gt;Zero Tribute Band&lt;/strong&gt; tra luci colorate e neve artificiale.&lt;/p&gt;
+&lt;h2&gt;Dall’Oratorio a Casa Cocco&lt;/h2&gt;
+&lt;p&gt;La domenica conclusiva era iniziata all’&lt;strong&gt;Oratorio&lt;/strong&gt; con il &lt;strong&gt;Pranzo di Natale dell’Associazione Culturale San Basilio&lt;/strong&gt;, arricchito dalla partecipazione del &lt;strong&gt;Coro Pentagramma di Sinnai&lt;/strong&gt;. Nel pomeriggio e in serata la festa si è spostata a Casa Cocco, cuore degli appuntamenti natalizi, con hobbisti, associazioni e tanti visitatori.&lt;/p&gt;
+&lt;h2&gt;Il messaggio della sindaca&lt;/h2&gt;
+&lt;p&gt;La sindaca &lt;strong&gt;Francesca Fadda&lt;/strong&gt; non ha potuto partecipare alla serata per l’influenza dei bambini, ma ha voluto ringraziare organizzatori, amministrazione comunale, volontari, associazioni, Pro Loco, artisti e cittadini, sottolineando l’orgoglio per una comunità «unita, accogliente e piena di entusiasmo».&lt;/p&gt;
+&lt;h2&gt;Il Natale continua il 22 dicembre&lt;/h2&gt;
+&lt;p&gt;Le manifestazioni natalizie a Maracalagonis non finiscono qui: il prossimo appuntamento indicato è il &lt;strong&gt;concerto del 22 dicembre in parrocchia&lt;/strong&gt;, organizzato da &lt;strong&gt;Ballu Tundu&lt;/strong&gt;, seguito dagli altri eventi in programma.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1SgJqeBC0-6uaP832XwsaZqAVjVTRx_Fn=w1600" length="200045" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1SgJqeBC0-6uaP832XwsaZqAVjVTRx_Fn=w1600" type="image/jpeg" medium="image">
+        <media:title>Maracalagonis, chiusura Mara Natale a Casa Cocco</media:title>
+        <media:description>Il pubblico a Casa Cocco per la serata conclusiva di Mara Natale, tra luci, musica e neve artificiale.</media:description>
+      </media:content>
+      <sn:alias>maracalagonis-chiusura-mara-natale-casa-cocco-zero-tribute-band</sn:alias>
+      <sn:metadesc>Maracalagonis chiude Mara Natale 2026 tra pranzo all’Oratorio con San Basilio e Coro Pentagramma e serata a Casa Cocco con la Zero Tribute Band.</sn:metadesc>
+      <sn:metakey>Maracalagonis Mara Natale, Casa Cocco Maracalagonis, Zero Tribute Band, Coro Pentagramma Sinnai, Natale Maracalagonis 2026</sn:metakey>
+      <sn:tags>Maracalagonis|Mara Natale|Casa Cocco|Zero Tribute Band|Natale 2026</sn:tags>
+      <sn:imageAlt>Pubblico a Casa Cocco a Maracalagonis durante la serata di chiusura di Mara Natale con neve artificiale</sn:imageAlt>
+      <sn:imageTitle>Maracalagonis, chiusura Mara Natale a Casa Cocco</sn:imageTitle>
+      <sn:imageCaption>Il pubblico a Casa Cocco per la serata conclusiva di Mara Natale, tra luci, musica e neve artificiale.</sn:imageCaption>
     </item>
   </channel>
 </rss>
