@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:22:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:33:53 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -7290,6 +7290,254 @@
       <sn:imageAlt>La squadra cadetta dell'Amatori Rugby Alghero in posa sul campo di Maria Pia</sn:imageAlt>
       <sn:imageTitle>Alghero, la cadetta dell'Amatori Rugby</sn:imageTitle>
       <sn:imageCaption>La squadra cadetta dell'Amatori Rugby Alghero, che ha vinto il derby di Serie C con l'Alguer Rugby per 36-3. Foto Amatori Rugby Alghero.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna, una auto su due è Euro 0-4: oltre 500mila vetture altamente inquinanti</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-auto-euro-0-4-500mila-facile-it.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-auto-euro-0-4-500mila-facile-it</guid>
+      <pubDate>Mon, 21 Dec 2026 13:33:10 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>auto</category>
+      <dc:subject>auto</dc:subject>
+      <category>inquinamento</category>
+      <dc:subject>inquinamento</dc:subject>
+      <category>Facile.it</category>
+      <dc:subject>Facile.it</dc:subject>
+      <category>ACI</category>
+      <dc:subject>ACI</dc:subject>
+      <category>Euro 7</category>
+      <dc:subject>Euro 7</dc:subject>
+      <category>ambiente</category>
+      <dc:subject>ambiente</dc:subject>
+      <category>mobilità</category>
+      <dc:subject>mobilità</dc:subject>
+      <description>Sardegna, il 50% delle auto è Euro 0-4: oltre 500mila vetture altamente inquinanti, sopra la media italiana del 40%. L'analisi Facile.it su dati ACI.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/13PaDjCmRm-GkoYIDs4o-B2neOiF7KJf3=w1600" alt="Il tubo di scarico di una vecchia automobile che emette fumo bianco" title="Sardegna, una auto su due è Euro 0-4"&gt;&lt;figcaption&gt;Una vecchia auto con il tubo di scarico che emette fumo: in Sardegna il 50% delle vetture è tra Euro 0 ed Euro 4. Foto Oleksandr, fornita da Facile.it.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SARDEGNA&lt;/strong&gt; – Mentre in Europa, con il nuovo regolamento Ue, possono essere omologate solo automobili &lt;strong&gt;Euro 7&lt;/strong&gt;, nell'Isola &lt;strong&gt;una vettura su due&lt;/strong&gt; appartiene ancora alle classi più vecchie e inquinanti: in Sardegna sono &lt;strong&gt;oltre 500mila le auto tra Euro 0 ed Euro 4&lt;/strong&gt;, pari al &lt;strong&gt;50% del totale regionale&lt;/strong&gt;. È quanto emerge dall'analisi di &lt;strong&gt;Facile.it&lt;/strong&gt; sui dati &lt;strong&gt;ACI&lt;/strong&gt;, che colloca l'Isola nettamente sopra la media nazionale, ferma al 40%.&lt;/p&gt;
+&lt;p&gt;Il confronto con il resto d'Italia conferma un Paese a due velocità: a ottobre 2026 risultavano iscritte ai registri della Motorizzazione civile circa &lt;strong&gt;17 milioni di auto Euro 0-4&lt;/strong&gt;, il 40% del parco circolante nazionale. In Sardegna la quota sale di dieci punti, in linea con le altre regioni del Sud e delle Isole, dove il ricambio del parco auto procede più lentamente.&lt;/p&gt;
+&lt;h2&gt;Veicoli con almeno sedici anni&lt;/h2&gt;
+&lt;p&gt;Parlare di Euro 0-4 significa parlare di vetture datate: nella migliore delle ipotesi si tratta di auto immatricolate per la prima volta &lt;strong&gt;almeno 16 anni fa&lt;/strong&gt;, nella peggiore di mezzi con più di 34 anni alle spalle. A livello nazionale la fetta più consistente è quella delle &lt;strong&gt;Euro 4&lt;/strong&gt;, circa 7 milioni e mezzo di vetture (18% del totale), classe uscita di scena nel 2011 con l'arrivo dell'Euro 5. Seguono le Euro 3, circa 2,8 milioni (7%), le Euro 2, circa 2 milioni, e le Euro 1, circa 700mila (2%).&lt;/p&gt;
+&lt;p&gt;Ci sono poi circa &lt;strong&gt;3,4 milioni di Euro 0&lt;/strong&gt; (8% del totale): vetture con oltre 35 anni, ancora iscritte al PRA e quindi formalmente abilitate alla circolazione, ma in gran parte probabilmente non più in strada oppure veicoli storici usati in modo limitato.&lt;/p&gt;
+&lt;h2&gt;Il divario tra Sud e Nord&lt;/h2&gt;
+&lt;p&gt;La mappa regionale disegnata da Facile.it mostra le percentuali più elevate nel Mezzogiorno: in testa la &lt;strong&gt;Calabria con il 58%&lt;/strong&gt; di auto Euro 0-4, seguita da &lt;strong&gt;Sicilia (57%)&lt;/strong&gt; e &lt;strong&gt;Campania (56%)&lt;/strong&gt;. La Sardegna, con il suo 50%, si colloca nella parte alta della classifica, allo stesso livello della Puglia (52%) e sopra regioni come Abruzzo (46%) e Umbria (42%).&lt;/p&gt;
+&lt;p&gt;All'estremo opposto si trovano le regioni del Nord, tutte sotto la media nazionale: il &lt;strong&gt;Trentino-Alto Adige&lt;/strong&gt; registra appena il 16% di vetture Euro 0-4, la Valle d'Aosta il 18% e la Toscana il 29%. La Lombardia è al 31%. Secondo l'analisi, a spiegare i valori più bassi concorrono la presenza di grandi società di noleggio, il reddito pro capite più elevato e condizioni fiscali e amministrative favorevoli in passato.&lt;/p&gt;
+&lt;h2&gt;Come è stata condotta l'analisi&lt;/h2&gt;
+&lt;p&gt;Per le elaborazioni Facile.it ha preso in esame il parco auto fotografato dall'ACI a fine 2025, aggiornandolo con immatricolazioni e radiazioni rilevate da gennaio a ottobre 2026, con un margine di scostamento fino al 5%. Il quadro che ne esce, per la Sardegna, è quello di un parco circolante ancora ancorato al passato proprio mentre l'Europa volta pagina verso l'Euro 7.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/13PaDjCmRm-GkoYIDs4o-B2neOiF7KJf3=w1600" length="101502" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/13PaDjCmRm-GkoYIDs4o-B2neOiF7KJf3=w1600" type="image/jpeg" medium="image">
+        <media:title>Sardegna, una auto su due è Euro 0-4</media:title>
+        <media:description>Una vecchia auto con il tubo di scarico che emette fumo: in Sardegna il 50% delle vetture è tra Euro 0 ed Euro 4. Foto Oleksandr, fornita da Facile.it.</media:description>
+      </media:content>
+      <sn:alias>sardegna-auto-euro-0-4-500mila-facile-it</sn:alias>
+      <sn:metadesc>Sardegna, il 50% delle auto è Euro 0-4: oltre 500mila vetture altamente inquinanti, sopra la media italiana del 40%. L'analisi Facile.it su dati ACI.</sn:metadesc>
+      <sn:metakey>auto Euro 0-4 Sardegna, parco auto Sardegna inquinante, Facile.it dati ACI, Euro 7 regolamento UE, auto vecchie Sardegna 50%</sn:metakey>
+      <sn:tags>Sardegna|auto|inquinamento|Facile.it|ACI|Euro 7|ambiente|mobilità</sn:tags>
+      <sn:imageAlt>Il tubo di scarico di una vecchia automobile che emette fumo bianco</sn:imageAlt>
+      <sn:imageTitle>Sardegna, una auto su due è Euro 0-4</sn:imageTitle>
+      <sn:imageCaption>Una vecchia auto con il tubo di scarico che emette fumo: in Sardegna il 50% delle vetture è tra Euro 0 ed Euro 4. Foto Oleksandr, fornita da Facile.it.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Nord Sardegna, Confcommercio: la sostenibilità conviene alle imprese, dalle vetrine ai menù antispreco</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/nord-sardegna-confcommercio-sostenibilita-imprese-aperi-green.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:nord-sardegna-confcommercio-sostenibilita-imprese-aperi-green</guid>
+      <pubDate>Mon, 21 Dec 2026 13:33:10 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Nord Sardegna</category>
+      <dc:subject>Nord Sardegna</dc:subject>
+      <category>Confcommercio</category>
+      <dc:subject>Confcommercio</dc:subject>
+      <category>sostenibilità</category>
+      <dc:subject>sostenibilità</dc:subject>
+      <category>imprese</category>
+      <dc:subject>imprese</dc:subject>
+      <category>commercio</category>
+      <dc:subject>commercio</dc:subject>
+      <category>risparmio energetico</category>
+      <dc:subject>risparmio energetico</dc:subject>
+      <category>spreco alimentare</category>
+      <dc:subject>spreco alimentare</dc:subject>
+      <description>Nord Sardegna, Confcommercio porta alle imprese le buone pratiche di sostenibilità: LED, vetrine a tempo, menù antispreco per tagliare costi e consumi.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1L0x4dGdSe13K1PJbu0xhMZ4kl8TlxfWJ=w1600" alt="Una vetrina illuminata con luci natalizie la sera lungo una strada" title="Nord Sardegna, sostenibilità per le imprese"&gt;&lt;figcaption&gt;Una vetrina illuminata la sera: tra le buone pratiche di Confcommercio, timer e LED per tagliare i consumi di insegne e vetrine. Foto generica Pexels.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;NORD SARDEGNA&lt;/strong&gt; – Tutelare l'ambiente conviene, e può farlo anche chi non ha budget da investire: è il messaggio di &lt;strong&gt;«Confcommercio per la Sostenibilità»&lt;/strong&gt;, l'iniziativa nazionale con cui Confcommercio accompagna le imprese del commercio, del turismo e dei servizi nella transizione ecologica, sociale ed energetica, in linea con gli obiettivi dell'&lt;strong&gt;Agenda 2030 dell'ONU&lt;/strong&gt;. Nell'ambito degli &lt;strong&gt;aperi green di Natale&lt;/strong&gt; in Sardegna, le indicazioni arrivano alle imprese del Nord Sardegna e a tutti i cittadini, perché molte buone abitudini valgono anche a casa.&lt;/p&gt;
+&lt;p&gt;L'idea di fondo è semplice: ridurre gli sprechi significa abbassare i costi di gestione e rendere l'attività più competitiva. Eventi sul territorio e una piattaforma digitale, &lt;strong&gt;sostenibilita.confcommercio.it&lt;/strong&gt;, diffondono informazioni pratiche, agevolazioni e strumenti concreti.&lt;/p&gt;
+&lt;h2&gt;Energia: gli sprechi invisibili delle vetrine&lt;/h2&gt;
+&lt;p&gt;Si parte dall'energia. Un &lt;strong&gt;timer o un crepuscolare&lt;/strong&gt; permette di affievolire o spegnere insegne e vetrine tra l'una e le sei del mattino, quando in strada non passa quasi nessuno. Passare al &lt;strong&gt;LED riduce i consumi fino all'80%&lt;/strong&gt;, mentre i sensori di presenza in magazzini, bagni, corridoi e scale evitano luci accese inutilmente.&lt;/p&gt;
+&lt;p&gt;Anche il clima fa la differenza: con il termostato a &lt;strong&gt;19-20 gradi d'inverno e 25-26 d'estate&lt;/strong&gt; si risparmia, perché ogni grado in più o in meno pesa per circa il 7-8% sulla bolletta. Conviene inoltre evitare porte e finestre aperte con gli impianti accesi e fare manutenzione ai filtri dei climatizzatori.&lt;/p&gt;
+&lt;h2&gt;Consumi dimenticati e spreco alimentare&lt;/h2&gt;
+&lt;p&gt;Poi ci sono i consumi dimenticati: una ciabatta con interruttore spegne del tutto &lt;strong&gt;POS, computer, stampanti, bilance e schermi&lt;/strong&gt; a fine giornata, e a casa TV, decoder e console. Lavastoviglie e lavatrici vanno avviate a pieno carico e con programmi Eco, mentre frigoriferi e banchi frigo lavorano meglio con guarnizioni controllate e temperatura corretta. I riduttori di flusso sui rubinetti dimezzano il consumo di acqua calda ed energia.&lt;/p&gt;
+&lt;p&gt;Capitolo spreco alimentare: solo il &lt;strong&gt;15,5% dei consumatori&lt;/strong&gt; porta abitualmente a casa il cibo non consumato al ristorante. Normalizzare questo gesto aiuta a sprecare meno: per questo si incoraggia il take away, con contenitori come il &lt;strong&gt;Rimpiattino&lt;/strong&gt; e buste a sorpresa con l'invenduto a fine giornata. In cucina bucce, gambi e ritagli diventano fondi e salse, il compostaggio riduce i rifiuti umidi e le eccedenze ancora integre possono essere donate a banchi alimentari, mense e associazioni del Terzo Settore.&lt;/p&gt;
+&lt;h2&gt;Rifiuti, imballaggi e mobilità&lt;/h2&gt;
+&lt;p&gt;Ultimo capitolo: rifiuti, imballaggi e mobilità. Bicchieri, posate e imballaggi usa e getta lasciano il posto ad alternative riutilizzabili, lavabili o compostabili certificate, e i consumatori sono invitati a portare con sé borse riutilizzabili e borraccia. Raggruppare consegne e approvvigionamenti riduce i viaggi a vuoto e, quando possibile, si va a piedi, in bicicletta o con mezzi a basse emissioni.&lt;/p&gt;
+&lt;p&gt;Confcommercio invita infine le imprese a raccontare le proprie esperienze — risparmio energetico, meno imballaggi, lotta allo spreco, valorizzazione del territorio — per trasformarle in un esempio concreto che ispiri altre aziende. Approfondimenti e pillole formative sono disponibili sulla piattaforma dedicata.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1L0x4dGdSe13K1PJbu0xhMZ4kl8TlxfWJ=w1600" length="272402" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1L0x4dGdSe13K1PJbu0xhMZ4kl8TlxfWJ=w1600" type="image/jpeg" medium="image">
+        <media:title>Nord Sardegna, sostenibilità per le imprese</media:title>
+        <media:description>Una vetrina illuminata la sera: tra le buone pratiche di Confcommercio, timer e LED per tagliare i consumi di insegne e vetrine. Foto generica Pexels.</media:description>
+      </media:content>
+      <sn:alias>nord-sardegna-confcommercio-sostenibilita-imprese-aperi-green</sn:alias>
+      <sn:metadesc>Nord Sardegna, Confcommercio porta alle imprese le buone pratiche di sostenibilità: LED, vetrine a tempo, menù antispreco per tagliare costi e consumi.</sn:metadesc>
+      <sn:metakey>Confcommercio Nord Sardegna sostenibilità, aperi green Natale Sardegna, imprese risparmio energetico vetrine LED, menù antispreco Rimpiattino, Agenda 2030 commercio</sn:metakey>
+      <sn:tags>Nord Sardegna|Confcommercio|sostenibilità|imprese|commercio|risparmio energetico|spreco alimentare</sn:tags>
+      <sn:imageAlt>Una vetrina illuminata con luci natalizie la sera lungo una strada</sn:imageAlt>
+      <sn:imageTitle>Nord Sardegna, sostenibilità per le imprese</sn:imageTitle>
+      <sn:imageCaption>Una vetrina illuminata la sera: tra le buone pratiche di Confcommercio, timer e LED per tagliare i consumi di insegne e vetrine. Foto generica Pexels.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, M.AI Festival in maratona su MATEX TV: oltre 500 corti non stop dal 22 al 24 dicembre</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-mai-festival-matex-tv-maratona-500-cortometraggi.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-mai-festival-matex-tv-maratona-500-cortometraggi</guid>
+      <pubDate>Mon, 21 Dec 2026 13:33:10 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>M.AI Festival</category>
+      <dc:subject>M.AI Festival</dc:subject>
+      <category>MATEX TV</category>
+      <dc:subject>MATEX TV</dc:subject>
+      <category>cinema</category>
+      <dc:subject>cinema</dc:subject>
+      <category>intelligenza artificiale</category>
+      <dc:subject>intelligenza artificiale</dc:subject>
+      <category>Sa Manifattura</category>
+      <dc:subject>Sa Manifattura</dc:subject>
+      <category>Ogliastra Eventi</category>
+      <dc:subject>Ogliastra Eventi</dc:subject>
+      <category>televisione</category>
+      <dc:subject>televisione</dc:subject>
+      <description>Cagliari, il M.AI Festival torna su MATEX TV dal 22 al 24 dicembre: maratona non stop con oltre 500 cortometraggi e i talk on demand, gratis su app e web.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/12iGLHYBJcUfYlZWJudjCxZDqIbX-VI6b=w1600" alt="La grafica di MATEX TV con le emittenti locali della rete nazionale, tra cui quella sarda" title="Cagliari, M.AI Festival su MATEX TV"&gt;&lt;figcaption&gt;MATEX TV, la piattaforma della rete nazionale di emittenti locali che dal 22 al 24 dicembre trasmette la maratona del M.AI Festival di Cagliari. Immagine fornita da Ogliastra Eventi.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Il cinema realizzato con l'intelligenza artificiale torna protagonista in televisione: &lt;strong&gt;da martedì 22 a giovedì 24 dicembre 2026&lt;/strong&gt; &lt;strong&gt;MATEX TV&lt;/strong&gt; dedica una programmazione straordinaria a &lt;strong&gt;I AM M.A.I.&lt;/strong&gt;, il primo International AI Short Film Festival svoltosi a Cagliari dal 18 al 20 dicembre negli spazi di &lt;strong&gt;Sa Manifattura Tabacchi&lt;/strong&gt;. Una maratona non stop, 24 ore su 24, con &lt;strong&gt;oltre 500 cortometraggi provenienti da tutto il mondo&lt;/strong&gt;, accessibile gratuitamente da Smart TV, smartphone e web.&lt;/p&gt;
+&lt;p&gt;L'appuntamento prende il via &lt;strong&gt;martedì 22 dicembre alle 10&lt;/strong&gt; e prosegue senza interruzioni fino a giovedì 24. Per chi non ha potuto seguire il festival in presenza, o vuole rivedere le opere presentate, è una nuova occasione per scoprire le sperimentazioni artistiche e le possibilità narrative legate all'intelligenza artificiale nella produzione audiovisiva.&lt;/p&gt;
+&lt;h2&gt;Non solo film: anche talk e incontri on demand&lt;/h2&gt;
+&lt;p&gt;Accanto ai cortometraggi saranno disponibili &lt;strong&gt;tutti i talk e gli incontri con gli ospiti&lt;/strong&gt; della manifestazione, rivisitabili on demand: un patrimonio di conversazioni che ha coinvolto artisti, registi, studiosi e protagonisti della ricerca sui nuovi linguaggi digitali.&lt;/p&gt;
+&lt;p&gt;La scelta di MATEX TV si inserisce nella filosofia della piattaforma: rendere i contenuti audiovisivi accessibili attraverso una distribuzione che supera i tradizionali confini della televisione lineare, integrando &lt;strong&gt;diretta, streaming e visione on demand&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Una rete nazionale di emittenti locali&lt;/h2&gt;
+&lt;p&gt;La trasmissione del festival valorizza anche il modello di MATEX TV, piattaforma digitale che sta sviluppando una rete nazionale di emittenti regionali per mettere in relazione produzioni, redazioni e contenuti territoriali in un unico sistema televisivo. La rete rappresenta oggi &lt;strong&gt;16 emittenti distribuite in 13 regioni italiane&lt;/strong&gt;, dalla Sardegna alla Puglia, dalla Liguria alla Sicilia, senza sostituire le identità editoriali locali ma connettendole in una rete più ampia.&lt;/p&gt;
+&lt;p&gt;Secondo i dati della scheda progettuale aggiornata al 17 dicembre 2026, la piattaforma registra circa &lt;strong&gt;2 milioni di visitatori unici mensili dichiarati&lt;/strong&gt; e una capacità tecnica fino a 12 canali live simultanei. Tra gli obiettivi di sviluppo, l'ampliamento a 28 televisioni regionali e il potenziamento dell'offerta tematica.&lt;/p&gt;
+&lt;h2&gt;Come seguire la maratona&lt;/h2&gt;
+&lt;p&gt;Per seguire la programmazione basta accedere a MATEX TV da uno dei dispositivi disponibili: &lt;strong&gt;Smart TV&lt;/strong&gt; scaricando l'app dallo store del televisore, &lt;strong&gt;smartphone e tablet&lt;/strong&gt; con l'applicazione dedicata, oppure &lt;strong&gt;web&lt;/strong&gt; collegandosi al sito della piattaforma. Una volta dentro, è sufficiente cliccare sul &lt;strong&gt;tasto rosso&lt;/strong&gt; per accedere alla diretta, mentre talk e incontri restano disponibili on demand.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/12iGLHYBJcUfYlZWJudjCxZDqIbX-VI6b=w1600" length="126986" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/12iGLHYBJcUfYlZWJudjCxZDqIbX-VI6b=w1600" type="image/jpeg" medium="image">
+        <media:title>Cagliari, M.AI Festival su MATEX TV</media:title>
+        <media:description>MATEX TV, la piattaforma della rete nazionale di emittenti locali che dal 22 al 24 dicembre trasmette la maratona del M.AI Festival di Cagliari. Immagine fornita da Ogliastra Eventi.</media:description>
+      </media:content>
+      <sn:alias>cagliari-mai-festival-matex-tv-maratona-500-cortometraggi</sn:alias>
+      <sn:metadesc>Cagliari, il M.AI Festival torna su MATEX TV dal 22 al 24 dicembre: maratona non stop con oltre 500 cortometraggi e i talk on demand, gratis su app e web.</sn:metadesc>
+      <sn:metakey>M.AI Festival MATEX TV maratona, cortometraggi intelligenza artificiale Cagliari, I AM M.AI Sa Manifattura, MATEX TV app Smart TV, cinema AI dicembre 2026</sn:metakey>
+      <sn:tags>Cagliari|M.AI Festival|MATEX TV|cinema|intelligenza artificiale|Sa Manifattura|Ogliastra Eventi|televisione</sn:tags>
+      <sn:imageAlt>La grafica di MATEX TV con le emittenti locali della rete nazionale, tra cui quella sarda</sn:imageAlt>
+      <sn:imageTitle>Cagliari, M.AI Festival su MATEX TV</sn:imageTitle>
+      <sn:imageCaption>MATEX TV, la piattaforma della rete nazionale di emittenti locali che dal 22 al 24 dicembre trasmette la maratona del M.AI Festival di Cagliari. Immagine fornita da Ogliastra Eventi.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, Premio Andrea Parodi 2027: bando aperto fino al 9 maggio, finali al Teatro Massimo</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-premio-andrea-parodi-2027-bando-teatro-massimo.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-premio-andrea-parodi-2027-bando-teatro-massimo</guid>
+      <pubDate>Mon, 21 Dec 2026 13:33:10 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Andrea Parodi</category>
+      <dc:subject>Andrea Parodi</dc:subject>
+      <category>Premio Andrea Parodi</category>
+      <dc:subject>Premio Andrea Parodi</dc:subject>
+      <category>Fondazione Andrea Parodi</category>
+      <dc:subject>Fondazione Andrea Parodi</dc:subject>
+      <category>world music</category>
+      <dc:subject>world music</dc:subject>
+      <category>Teatro Massimo</category>
+      <dc:subject>Teatro Massimo</dc:subject>
+      <category>musica</category>
+      <dc:subject>musica</dc:subject>
+      <category>Gigi Camedda</category>
+      <dc:subject>Gigi Camedda</dc:subject>
+      <description>Cagliari, online il bando del Premio Andrea Parodi 2027 per la world music: iscrizioni gratuite fino al 9 maggio, finali dal 7 al 9 ottobre al Massimo.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1TTNmyZmJA1XLxVBR_nFn-Y5HMMYaTIzY=w1600" alt="Andrea Parodi mentre canta con il microfono in mano durante un concerto" title="Cagliari, Premio Andrea Parodi 2027"&gt;&lt;figcaption&gt;Andrea Parodi in concerto: è online il bando del Premio a lui dedicato per la world music, con finali a Cagliari dal 7 al 9 ottobre 2027. Foto Fondazione Andrea Parodi.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – È online il nuovo bando del &lt;strong&gt;Premio Andrea Parodi&lt;/strong&gt;, l'appuntamento internazionale dedicato alla &lt;strong&gt;world music&lt;/strong&gt;: la partecipazione è gratuita, le iscrizioni sono aperte &lt;strong&gt;fino al 9 maggio 2027&lt;/strong&gt; e le finali si terranno &lt;strong&gt;dal 7 al 9 ottobre 2027 a Cagliari&lt;/strong&gt;, in un luogo di grande prestigio come il &lt;strong&gt;Teatro Massimo&lt;/strong&gt;. Il bando, aperto ad artisti di tutto il mondo, è disponibile sui siti della Fondazione e del Premio.&lt;/p&gt;
+&lt;p&gt;La pubblicazione anticipa una nuova stagione di attività, dopo un 2026 particolarmente intenso: l'anno del &lt;strong&gt;ventennale della scomparsa&lt;/strong&gt; di Andrea Parodi, cantante, ricercatore e musicista tra i più importanti della Sardegna, è stato ricco di omaggi ma anche segnato da un grave lutto, la morte improvvisa a novembre di &lt;strong&gt;Gigi Camedda&lt;/strong&gt;, suo fondamentale compagno di viaggio dai tempi dei Sole Nero e del Coro degli Angeli fino al successo dei &lt;strong&gt;Tazenda&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Il ricordo di Gigi Camedda&lt;/h2&gt;
+&lt;p&gt;«Con grande dolore e accompagnato da tanto amore ci ha lasciato anche Gigi, a vent'anni esatti da Andrea, che Gigi stesso ha omaggiato durante le manifestazioni di quest'anno», ha detto la presidente della Fondazione Andrea Parodi, &lt;strong&gt;Valentina Casalena&lt;/strong&gt;. «È un pezzo di storia della musica sarda che ci lascia, ma c'è ancora tanta ricchezza che rimane tra noi, sia umanamente che artisticamente».&lt;/p&gt;
+&lt;h2&gt;Un anno di omaggi, da Cagliari a Parigi&lt;/h2&gt;
+&lt;p&gt;Ad aprire gli omaggi è stata la sua Sardegna: il &lt;strong&gt;30 aprile a Cagliari&lt;/strong&gt;, per la 370ª Festa di Sant'Efisio, è andato in scena un «Concerto per Andrea» con, tra gli altri, Andrea Andrillo, Francesca Corrias, Gigi Marras, Lia Careddu, la napoletana Flo e la catalana Sandra Bautista. Il 21 maggio l'omaggio si è spostato a &lt;strong&gt;Parigi&lt;/strong&gt;, all'Istituto Italiano di Cultura, con Elena Ledda, Mauro Palmas, Gigi Marras, Alberto Bertoli e i Tazenda, mentre il giorno successivo ad Avigliana, vicino a Torino, si è tenuta la serata «La voce dell'anima sarda».&lt;/p&gt;
+&lt;p&gt;Momento centrale dell'anno è stato, come sempre, il Premio: dopo l'anteprima del 25 settembre a Quartu Sant'Elena, &lt;strong&gt;dal 15 al 17 ottobre Cagliari&lt;/strong&gt; ha ospitato la 19ª edizione, con ospiti come Paolo Fresu e finalisti da Europa, Asia e Americhe. A vincere è stata la calabrese &lt;strong&gt;Angelica Perri&lt;/strong&gt;, che si è aggiudicata anche il Premio della Critica, mentre la vincitrice 2025 Luisa Briguglio ha portato la sua musica in diversi festival partner, in Sardegna e fuori.&lt;/p&gt;
+&lt;h2&gt;Dal videoclip «Ruzaju» al museo di Osidda&lt;/h2&gt;
+&lt;p&gt;Tra le iniziative dell'anno anche la serata «Abacada, il canto libero di Andrea Parodi» il 15 novembre a Quartu Sant'Elena, la pubblicazione a fine novembre del videoclip di &lt;strong&gt;«Ruzaju»&lt;/strong&gt;, brano di Parodi ed Elena Ledda reinterpretato da Naomi Berrill, e il concerto di Natale del Coro Pop Le Wings sabato 19 dicembre al Teatro Maria Carta di Elmas. A &lt;strong&gt;Osidda&lt;/strong&gt;, in provincia di Nuoro, è inoltre di nuovo attivo il Museo multimediale Andrea Parodi, ospitato a Casa Angioy.&lt;/p&gt;
+&lt;p&gt;Il Premio Andrea Parodi è realizzato dall'omonima Fondazione con il sostegno della Regione Autonoma della Sardegna, della Fondazione di Sardegna e dei Comuni di Cagliari e Quartu Sant'Elena. Ora lo sguardo è già all'edizione 2027: artisti di tutto il mondo hanno tempo fino al 9 maggio per candidarsi.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1TTNmyZmJA1XLxVBR_nFn-Y5HMMYaTIzY=w1600" length="35552" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1TTNmyZmJA1XLxVBR_nFn-Y5HMMYaTIzY=w1600" type="image/jpeg" medium="image">
+        <media:title>Cagliari, Premio Andrea Parodi 2027</media:title>
+        <media:description>Andrea Parodi in concerto: è online il bando del Premio a lui dedicato per la world music, con finali a Cagliari dal 7 al 9 ottobre 2027. Foto Fondazione Andrea Parodi.</media:description>
+      </media:content>
+      <sn:alias>cagliari-premio-andrea-parodi-2027-bando-teatro-massimo</sn:alias>
+      <sn:metadesc>Cagliari, online il bando del Premio Andrea Parodi 2027 per la world music: iscrizioni gratuite fino al 9 maggio, finali dal 7 al 9 ottobre al Massimo.</sn:metadesc>
+      <sn:metakey>Premio Andrea Parodi 2027 bando, Fondazione Andrea Parodi Cagliari, world music concorso iscrizioni, Teatro Massimo Cagliari finali ottobre 2027, Gigi Camedda Tazenda</sn:metakey>
+      <sn:tags>Cagliari|Andrea Parodi|Premio Andrea Parodi|Fondazione Andrea Parodi|world music|Teatro Massimo|musica|Gigi Camedda</sn:tags>
+      <sn:imageAlt>Andrea Parodi mentre canta con il microfono in mano durante un concerto</sn:imageAlt>
+      <sn:imageTitle>Cagliari, Premio Andrea Parodi 2027</sn:imageTitle>
+      <sn:imageCaption>Andrea Parodi in concerto: è online il bando del Premio a lui dedicato per la world music, con finali a Cagliari dal 7 al 9 ottobre 2027. Foto Fondazione Andrea Parodi.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna, autovelox della Polizia Stradale dal 21 al 27 dicembre: il calendario completo giorno per giorno</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-autovelox-polizia-stradale-21-27-dicembre-2026.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-autovelox-polizia-stradale-21-27-dicembre-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 13:33:53 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>autovelox</category>
+      <dc:subject>autovelox</dc:subject>
+      <category>Polizia Stradale</category>
+      <dc:subject>Polizia Stradale</dc:subject>
+      <category>SS 131</category>
+      <dc:subject>SS 131</dc:subject>
+      <category>viabilità</category>
+      <dc:subject>viabilità</dc:subject>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Sassari</category>
+      <dc:subject>Sassari</dc:subject>
+      <category>Nuoro</category>
+      <dc:subject>Nuoro</dc:subject>
+      <category>Oristano</category>
+      <dc:subject>Oristano</dc:subject>
+      <description>Sardegna, calendario autovelox Polizia Stradale 21-27 dicembre 2026: SS 131, SS 729, SS 389, SS 554 e SP 2, tutti i controlli giorno per giorno.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1tjonDLr9pNamx0dTxB24Tstb07g1-EtP=w1600" alt="Calendario dei servizi di rilevamento della velocità della Polizia Stradale in Sardegna dal 21 al 27 dicembre 2026" title="Sardegna, autovelox Polizia Stradale 21-27 dicembre 2026"&gt;&lt;figcaption&gt;Il calendario ufficiale della Polizia Stradale con i servizi di rilevamento della velocità in Sardegna dal 21 al 27 dicembre 2026. Fonte: Polizia di Stato – Servizio Polizia Stradale.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SARDEGNA&lt;/strong&gt; – Settimana di Natale sotto controllo sulle principali strade dell'Isola. La &lt;strong&gt;Polizia Stradale&lt;/strong&gt; ha reso noto il &lt;strong&gt;calendario dei servizi di rilevamento della velocità&lt;/strong&gt; in Sardegna valido da &lt;strong&gt;lunedì 21 a domenica 27 dicembre 2026&lt;/strong&gt;: ecco, giorno per giorno, le arterie interessate e le province dei controlli.&lt;/p&gt;
+&lt;h2&gt;Lunedì 21 e martedì 22 dicembre&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Lunedì 21 dicembre&lt;/strong&gt; i controlli sono previsti sulla &lt;strong&gt;SS 131 Carlo Felice&lt;/strong&gt; in provincia di &lt;strong&gt;Oristano&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Martedì 22 dicembre&lt;/strong&gt; tre le strade interessate: la &lt;strong&gt;SS 389 di Buddusò e del Correboi&lt;/strong&gt; in provincia di &lt;strong&gt;Nuoro&lt;/strong&gt;, la &lt;strong&gt;SS 729 Sassari–Olbia&lt;/strong&gt; in provincia di &lt;strong&gt;Sassari&lt;/strong&gt; e la &lt;strong&gt;SP 2 Pedemontana&lt;/strong&gt; in provincia di &lt;strong&gt;Cagliari&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Mercoledì 23 e giovedì 24 dicembre&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Mercoledì 23 dicembre&lt;/strong&gt; rilevamenti sulla &lt;strong&gt;SS 131 Carlo Felice&lt;/strong&gt; in due province: &lt;strong&gt;Cagliari&lt;/strong&gt; e &lt;strong&gt;Oristano&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Più fitta la giornata di &lt;strong&gt;giovedì 24 dicembre&lt;/strong&gt;, vigilia di Natale, con quattro servizi: &lt;strong&gt;SS 131 Carlo Felice&lt;/strong&gt; in provincia di &lt;strong&gt;Oristano&lt;/strong&gt;, &lt;strong&gt;SS 131 Diramazione Centrale Nuorese&lt;/strong&gt; in provincia di &lt;strong&gt;Sassari&lt;/strong&gt; e in provincia di &lt;strong&gt;Nuoro&lt;/strong&gt;, e &lt;strong&gt;SS 554 Cagliaritana&lt;/strong&gt; in provincia di &lt;strong&gt;Cagliari&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Natale senza servizi, controlli il 26 e 27 dicembre&lt;/h2&gt;
+&lt;p&gt;Per &lt;strong&gt;venerdì 25 dicembre&lt;/strong&gt;, giorno di Natale, il calendario non prevede servizi di rilevamento della velocità.&lt;/p&gt;
+&lt;p&gt;Si riprende &lt;strong&gt;sabato 26 dicembre&lt;/strong&gt; con la &lt;strong&gt;SS 131 Carlo Felice&lt;/strong&gt; in provincia di &lt;strong&gt;Sassari&lt;/strong&gt; e in provincia di &lt;strong&gt;Cagliari&lt;/strong&gt;, oltre alla &lt;strong&gt;SS 131 Diramazione Centrale Nuorese&lt;/strong&gt; in provincia di &lt;strong&gt;Nuoro&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Chiusura &lt;strong&gt;domenica 27 dicembre&lt;/strong&gt; con cinque controlli: &lt;strong&gt;SS 131 Carlo Felice&lt;/strong&gt; in provincia di &lt;strong&gt;Nuoro&lt;/strong&gt; e in provincia di &lt;strong&gt;Sassari&lt;/strong&gt;, &lt;strong&gt;SS 131 Diramazione Centrale Nuorese&lt;/strong&gt; in provincia di &lt;strong&gt;Nuoro&lt;/strong&gt; e in provincia di &lt;strong&gt;Sassari&lt;/strong&gt;, e &lt;strong&gt;SS 729 Sassari–Olbia&lt;/strong&gt; in provincia di &lt;strong&gt;Sassari&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Il calendario è quello ufficiale del &lt;strong&gt;Servizio Polizia Stradale&lt;/strong&gt; della Polizia di Stato: i controlli possono comunque essere affiancati da altri servizi di vigilanza stradale, soprattutto nei giorni di maggiore traffico per le festività.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1tjonDLr9pNamx0dTxB24Tstb07g1-EtP=w1600" length="149905" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1tjonDLr9pNamx0dTxB24Tstb07g1-EtP=w1600" type="image/jpeg" medium="image">
+        <media:title>Sardegna, autovelox Polizia Stradale 21-27 dicembre 2026</media:title>
+        <media:description>Il calendario ufficiale della Polizia Stradale con i servizi di rilevamento della velocità in Sardegna dal 21 al 27 dicembre 2026. Fonte: Polizia di Stato – Servizio Polizia Stradale.</media:description>
+      </media:content>
+      <sn:alias>sardegna-autovelox-polizia-stradale-21-27-dicembre-2026</sn:alias>
+      <sn:metadesc>Sardegna, calendario autovelox Polizia Stradale 21-27 dicembre 2026: SS 131, SS 729, SS 389, SS 554 e SP 2, tutti i controlli giorno per giorno.</sn:metadesc>
+      <sn:metakey>autovelox Sardegna dicembre 2026, Polizia Stradale calendario controlli velocità, SS 131 autovelox, SS 729 Sassari Olbia controlli, SS 554 Cagliaritana autovelox</sn:metakey>
+      <sn:tags>Sardegna|autovelox|Polizia Stradale|SS 131|viabilità|Cagliari|Sassari|Nuoro|Oristano</sn:tags>
+      <sn:imageAlt>Calendario dei servizi di rilevamento della velocità della Polizia Stradale in Sardegna dal 21 al 27 dicembre 2026</sn:imageAlt>
+      <sn:imageTitle>Sardegna, autovelox Polizia Stradale 21-27 dicembre 2026</sn:imageTitle>
+      <sn:imageCaption>Il calendario ufficiale della Polizia Stradale con i servizi di rilevamento della velocità in Sardegna dal 21 al 27 dicembre 2026. Fonte: Polizia di Stato – Servizio Polizia Stradale.</sn:imageCaption>
     </item>
   </channel>
 </rss>
