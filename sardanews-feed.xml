@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:10:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:02:30 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -7683,6 +7683,48 @@
       <sn:imageAlt>Bambole artigianali in abiti tradizionali sardi esposte alla DoMusArt di Quartucciu per Su Pannu 'e Santu Pedru</sn:imageAlt>
       <sn:imageTitle>Quartucciu, le mostre di Su Pannu 'e Santu Pedru alla DoMusArt</sn:imageTitle>
       <sn:imageCaption>Le bambole artigianali di Rita Sarritzu in mostra alla DoMusArt di Quartucciu: le esposizioni di Su Pannu 'e Santu Pedru restano aperte gratuitamente fino al 6 gennaio. Foto fornita dagli organizzatori.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, incendio in via Sant'Alenixedda: diverse auto coinvolte, intervento dei Vigili del Fuoco</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-incendio-auto-via-sant-alenixedda-vigili-fuoco.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-incendio-auto-via-sant-alenixedda-vigili-fuoco</guid>
+      <pubDate>Tue, 22 Dec 2026 01:02:30 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>incendio</category>
+      <dc:subject>incendio</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <category>auto in fiamme</category>
+      <dc:subject>auto in fiamme</dc:subject>
+      <description>Cagliari, incendio in via Sant'Alenixedda la sera del 21 dicembre: diverse auto coinvolte, Vigili del Fuoco con autopompa e autobotte, Carabinieri sul posto.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1u9DGfmwp_j2D1EwpAnnMRjvpnRzjaFt9=w1600" alt="Vigili del Fuoco spengono le auto in fiamme in via Sant&amp;#x27;Alenixedda a Cagliari" title="Cagliari, incendio auto in via Sant&amp;#x27;Alenixedda"&gt;&lt;figcaption&gt;I Vigili del Fuoco al lavoro sulle auto coinvolte nell&amp;#x27;incendio in via Sant&amp;#x27;Alenixedda a Cagliari.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Allarme nella serata di &lt;strong&gt;lunedì 21 dicembre 2026&lt;/strong&gt; in &lt;strong&gt;via Sant'Alenixedda&lt;/strong&gt;, dove attorno alle &lt;strong&gt;22:30&lt;/strong&gt; è divampato un &lt;strong&gt;incendio che ha coinvolto diverse auto&lt;/strong&gt; parcheggiate lungo la strada. Le fiamme hanno richiamato l'attenzione dei residenti e reso necessario l'intervento urgente dei soccorsi.&lt;/p&gt;
+&lt;h2&gt;Sul posto autopompa, autobotte e Carabinieri&lt;/h2&gt;
+&lt;p&gt;Per spegnere il rogo sono intervenuti i &lt;strong&gt;Vigili del Fuoco&lt;/strong&gt; con un'&lt;strong&gt;autopompa&lt;/strong&gt; e un'&lt;strong&gt;autobotte&lt;/strong&gt;. Le squadre hanno lavorato per domare le fiamme e mettere in sicurezza l'area interessata, evitando che l'incendio potesse estendersi ulteriormente ai veicoli vicini e agli edifici affacciati sulla via.&lt;/p&gt;
+&lt;p&gt;Sul posto sono arrivati anche i &lt;strong&gt;Carabinieri&lt;/strong&gt;, impegnati nei rilievi e negli accertamenti sull'accaduto. La presenza dei mezzi di soccorso e delle forze dell'ordine ha attirato numerose persone nella zona, mentre le operazioni proseguivano alla luce dei lampeggianti.&lt;/p&gt;
+&lt;h2&gt;Cause dell'incendio ancora da chiarire&lt;/h2&gt;
+&lt;p&gt;Al momento restano &lt;strong&gt;da chiarire le cause&lt;/strong&gt; che hanno dato origine al rogo in via Sant'Alenixedda. Saranno gli accertamenti dei Vigili del Fuoco e dei Carabinieri a stabilire come si sia sviluppato l'incendio e in che modo le fiamme abbiano coinvolto le diverse auto presenti.&lt;/p&gt;
+&lt;p&gt;La vicenda ha creato forte preoccupazione nel quartiere, anche per la vicinanza delle vetture interessate agli edifici e alle attività della strada. Ulteriori dettagli potranno emergere al termine delle verifiche in corso.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1u9DGfmwp_j2D1EwpAnnMRjvpnRzjaFt9=w1600" length="86003" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1u9DGfmwp_j2D1EwpAnnMRjvpnRzjaFt9=w1600" type="image/jpeg" medium="image">
+        <media:title>Cagliari, incendio auto in via Sant'Alenixedda</media:title>
+        <media:description>I Vigili del Fuoco al lavoro sulle auto coinvolte nell'incendio in via Sant'Alenixedda a Cagliari.</media:description>
+      </media:content>
+      <sn:alias>cagliari-incendio-auto-via-sant-alenixedda-vigili-fuoco</sn:alias>
+      <sn:metadesc>Cagliari, incendio in via Sant'Alenixedda la sera del 21 dicembre: diverse auto coinvolte, Vigili del Fuoco con autopompa e autobotte, Carabinieri sul posto.</sn:metadesc>
+      <sn:metakey>Cagliari incendio via Sant'Alenixedda, auto in fiamme Cagliari, Vigili del Fuoco Cagliari, incendio auto Cagliari, Carabinieri Cagliari</sn:metakey>
+      <sn:tags>Cagliari|incendio|Vigili del Fuoco|Carabinieri|cronaca|auto in fiamme</sn:tags>
+      <sn:imageAlt>Vigili del Fuoco spengono le auto in fiamme in via Sant'Alenixedda a Cagliari</sn:imageAlt>
+      <sn:imageTitle>Cagliari, incendio auto in via Sant'Alenixedda</sn:imageTitle>
+      <sn:imageCaption>I Vigili del Fuoco al lavoro sulle auto coinvolte nell'incendio in via Sant'Alenixedda a Cagliari.</sn:imageCaption>
     </item>
   </channel>
 </rss>
