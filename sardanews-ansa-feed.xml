@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:39:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:38:18 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -6061,7 +6061,7 @@
       <title>Argentiera (Sassari), ricerche con elicottero e sommozzatori per Fabio Marinelli, scomparso da cinque giorni</title>
       <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/argentiera-sassari-ricerche-fabio-marinelli-elicottero-sommozzatori.html</link>
       <guid isPermaLink="false">urn:sardanews:article:argentiera-sassari-ricerche-fabio-marinelli-elicottero-sommozzatori</guid>
-      <pubDate>Tue, 22 Dec 2026 17:44:00 +0100</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:45:00 +0100</pubDate>
       <dc:creator>Sardanews</dc:creator>
       <category>Notizie</category>
       <category>Argentiera</category>
@@ -6079,7 +6079,7 @@
       <category>cronaca</category>
       <dc:subject>cronaca</dc:subject>
       <description>Argentiera, Sassari: ricerche con elicottero e sommozzatori per Fabio Marinelli, 64 anni, scomparso da cinque giorni. Coordina la Guardia Costiera.</description>
-      <content:encoded>&lt;figure&gt;&lt;img src="https://www.alguer.it/img/1797938706.jpg" alt="Mezzi di soccorso impegnati nelle ricerche lungo la costa dell&amp;#x27;Argentiera, nel territorio di Sassari" title="Argentiera, ricerche per Fabio Marinelli"&gt;&lt;figcaption&gt;Le ricerche di Fabio Marinelli lungo la costa dell&amp;#x27;Argentiera, nel Sassarese (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+      <content:encoded>&lt;figure&gt;&lt;img src="https://images.weserv.nl/?url=www.alguer.it/img/1797938706.jpg&amp;w=1200" alt="Mezzi di soccorso impegnati nelle ricerche lungo la costa dell&amp;#x27;Argentiera, nel territorio di Sassari" title="Argentiera, ricerche per Fabio Marinelli"&gt;&lt;figcaption&gt;Le ricerche di Fabio Marinelli lungo la costa dell&amp;#x27;Argentiera, nel Sassarese (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;&lt;strong&gt;ARGENTIERA (SASSARI)&lt;/strong&gt; – Proseguono le ricerche di &lt;strong&gt;Fabio Marinelli&lt;/strong&gt;, il &lt;strong&gt;64enne&lt;/strong&gt; scomparso da &lt;strong&gt;cinque giorni&lt;/strong&gt; nel borgo minerario dell'Argentiera, sulla costa nord-occidentale della Sardegna, come riportato dall'ANSA. Dalle prime ore di &lt;strong&gt;martedì 22 dicembre&lt;/strong&gt; sul posto operano i &lt;strong&gt;Vigili del Fuoco&lt;/strong&gt; del Comando provinciale di Sassari, supportati dall'&lt;strong&gt;elicottero del Nucleo di Alghero-Fertilia&lt;/strong&gt; e dai &lt;strong&gt;sommozzatori del Nucleo di Cagliari&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2&gt;Operazioni coordinate dalla Guardia Costiera&lt;/h2&gt;
@@ -6088,8 +6088,8 @@
 &lt;h2&gt;Appello a segnalare eventuali avvistamenti&lt;/h2&gt;
 &lt;p&gt;Con il passare dei giorni cresce l'apprensione per le condizioni del 64enne, di cui non si hanno notizie da quasi una settimana. Le squadre impegnate sul campo stanno battendo vicoli, sentieri costieri e specchi d'acqua dell'Argentiera, in un'area caratterizzata da scogliere e vecchie strutture minerarie, dove le operazioni risultano particolarmente complesse.&lt;/p&gt;
 &lt;p&gt;Chiunque abbia visto Fabio Marinelli o disponga di informazioni utili può rivolgersi ai Carabinieri o alle forze dell'ordine impegnate nelle ricerche. Al momento le operazioni sono tuttora in corso e non sono stati resi noti ritrovamenti: l'attenzione resta concentrata sulla costa del Sassarese, nella speranza di individuare al più presto il 64enne scomparso.&lt;/p&gt;</content:encoded>
-      <enclosure url="https://www.alguer.it/img/1797938706.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://www.alguer.it/img/1797938706.jpg" type="image/jpeg" medium="image">
+      <enclosure url="https://images.weserv.nl/?url=www.alguer.it/img/1797938706.jpg&amp;w=1200" length="0" type="image/jpeg" />
+      <media:content url="https://images.weserv.nl/?url=www.alguer.it/img/1797938706.jpg&amp;w=1200" type="image/jpeg" medium="image">
         <media:title>Argentiera, ricerche per Fabio Marinelli</media:title>
         <media:description>Le ricerche di Fabio Marinelli lungo la costa dell'Argentiera, nel Sassarese (Foto ANSA)</media:description>
       </media:content>
@@ -6149,7 +6149,7 @@
       <title>Elini (Ogliastra), Gianni Manca è stato ucciso: l'autopsia sul corpo trovato carbonizzato in auto</title>
       <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/elini-ogliastra-gianni-manca-ucciso-autopsia-auto-carbonizzata.html</link>
       <guid isPermaLink="false">urn:sardanews:article:elini-ogliastra-gianni-manca-ucciso-autopsia-auto-carbonizzata</guid>
-      <pubDate>Tue, 22 Dec 2026 18:40:00 +0100</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:45:00 +0100</pubDate>
       <dc:creator>Sardanews</dc:creator>
       <category>Notizie</category>
       <category>Elini</category>
@@ -6167,7 +6167,7 @@
       <category>cronaca</category>
       <dc:subject>cronaca</dc:subject>
       <description>Elini, Ogliastra: Gianni Manca, 59 anni, è stato ucciso prima che l'auto fosse incendiata. L'autopsia conferma l'omicidio, indagini della Procura di Lanusei.</description>
-      <content:encoded>&lt;figure&gt;&lt;img src="https://images.pexels.com/photos/8860492/pexels-photo-8860492.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Una strada statale in Sardegna, teatro delle indagini sull&amp;#x27;omicidio di Gianni Manca" title="Elini, omicidio Gianni Manca"&gt;&lt;figcaption&gt;La statale 198 in Ogliastra, dove il 29 novembre fu trovata l&amp;#x27;auto incendiata con il corpo di Gianni Manca (foto generica)&lt;/figcaption&gt;&lt;/figure&gt;
+      <content:encoded>&lt;figure&gt;&lt;img src="https://api-sites-prd.saegroup.abinsula.com/api/social/image/contentid/policy:1.100949610:1796159703/manca2.jpg" alt="L&amp;#x27;auto bruciata di Gianni Manca esaminata dalla Polizia Scientifica nelle campagne di Elini" title="Elini, omicidio Gianni Manca"&gt;&lt;figcaption&gt;L&amp;#x27;auto incenerita di Gianni Manca nelle campagne di Elini, esaminata dalla Polizia Scientifica (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;&lt;strong&gt;ELINI (OGLIASTRA)&lt;/strong&gt; – &lt;strong&gt;Gianni Manca&lt;/strong&gt; è stato ucciso. L'&lt;strong&gt;autopsia&lt;/strong&gt; eseguita lunedì 21 dicembre sul corpo del &lt;strong&gt;59enne di Ortueri&lt;/strong&gt;, ritrovato carbonizzato all'interno della sua auto nelle campagne di Elini, ha confermato che si è trattato di un &lt;strong&gt;omicidio&lt;/strong&gt;, come riportato dall'ANSA. L'identità della vittima era già stata accertata nei giorni scorsi attraverso l'&lt;strong&gt;analisi del Dna&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2&gt;Il ritrovamento lungo la statale 198&lt;/h2&gt;
@@ -6176,18 +6176,18 @@
 &lt;h2&gt;L'autopsia e le indagini in corso&lt;/h2&gt;
 &lt;p&gt;L'esame autoptico, particolarmente complesso e durato circa &lt;strong&gt;sette ore&lt;/strong&gt;, ha ora trasformato i sospetti degli investigatori in certezza: Manca è stato ucciso con &lt;strong&gt;più colpi di arma da fuoco&lt;/strong&gt; e, secondo quanto emerso, era già morto prima che il veicolo venisse avvolto dalle fiamme. L'incendio sarebbe quindi stato appiccato successivamente, forse nel tentativo di cancellare le tracce del delitto. Gli inquirenti mantengono il massimo riserbo sulle modalità dell'omicidio e non è stato ancora possibile stabilire con esattezza né il tipo di arma utilizzata né il numero dei colpi.&lt;/p&gt;
 &lt;p&gt;Le indagini, coordinate dalla Procura di Lanusei e condotte dalla Squadra mobile di Nuoro, proseguono per ricostruire le ultime ore di vita della vittima, individuare i responsabili e chiarire il movente. Al momento non risultano persone iscritte nel registro degli indagati. Il delitto si inserisce in una scia di sangue che sta sconvolgendo l'Ogliastra e il Nuorese, con altri omicidi avvenuti nelle ultime settimane nelle campagne di Ilbono e di Orani.&lt;/p&gt;</content:encoded>
-      <enclosure url="https://images.pexels.com/photos/8860492/pexels-photo-8860492.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" length="0" type="image/jpeg" />
-      <media:content url="https://images.pexels.com/photos/8860492/pexels-photo-8860492.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" type="image/jpeg" medium="image">
+      <enclosure url="https://api-sites-prd.saegroup.abinsula.com/api/social/image/contentid/policy:1.100949610:1796159703/manca2.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://api-sites-prd.saegroup.abinsula.com/api/social/image/contentid/policy:1.100949610:1796159703/manca2.jpg" type="image/jpeg" medium="image">
         <media:title>Elini, omicidio Gianni Manca</media:title>
-        <media:description>La statale 198 in Ogliastra, dove il 29 novembre fu trovata l'auto incendiata con il corpo di Gianni Manca (foto generica)</media:description>
+        <media:description>L'auto incenerita di Gianni Manca nelle campagne di Elini, esaminata dalla Polizia Scientifica (Foto ANSA)</media:description>
       </media:content>
       <sn:alias>elini-ogliastra-gianni-manca-ucciso-autopsia-auto-carbonizzata</sn:alias>
       <sn:metadesc>Elini, Ogliastra: Gianni Manca, 59 anni, è stato ucciso prima che l'auto fosse incendiata. L'autopsia conferma l'omicidio, indagini della Procura di Lanusei.</sn:metadesc>
       <sn:metakey>Gianni Manca Elini, omicidio Ogliastra, autopsia Gianni Manca, statale 198, Procura Lanusei, Ortueri</sn:metakey>
       <sn:tags>Elini|Ogliastra|Gianni Manca|omicidio|Ortueri|Lanusei|cronaca</sn:tags>
-      <sn:imageAlt>Una strada statale in Sardegna, teatro delle indagini sull'omicidio di Gianni Manca</sn:imageAlt>
+      <sn:imageAlt>L'auto bruciata di Gianni Manca esaminata dalla Polizia Scientifica nelle campagne di Elini</sn:imageAlt>
       <sn:imageTitle>Elini, omicidio Gianni Manca</sn:imageTitle>
-      <sn:imageCaption>La statale 198 in Ogliastra, dove il 29 novembre fu trovata l'auto incendiata con il corpo di Gianni Manca (foto generica)</sn:imageCaption>
+      <sn:imageCaption>L'auto incenerita di Gianni Manca nelle campagne di Elini, esaminata dalla Polizia Scientifica (Foto ANSA)</sn:imageCaption>
     </item>
     <item>
       <title>Cagliari, Consiglio regionale in Aula il 29 dicembre: esercizio provvisorio e continuità territoriale</title>
@@ -6237,7 +6237,7 @@
       <title>Cagliari, morto Tonino Congiu a 90 anni: fu l'ultimo numero 11 prima di Gigi Riva</title>
       <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-morto-tonino-congiu-numero-11-prima-gigi-riva.html</link>
       <guid isPermaLink="false">urn:sardanews:article:cagliari-morto-tonino-congiu-numero-11-prima-gigi-riva</guid>
-      <pubDate>Tue, 22 Dec 2026 18:44:00 +0100</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:45:00 +0100</pubDate>
       <dc:creator>Sardanews</dc:creator>
       <category>Notizie</category>
       <category>Cagliari</category>
@@ -6253,7 +6253,7 @@
       <category>Serie A</category>
       <dc:subject>Serie A</dc:subject>
       <description>Cagliari, morto a 90 anni Tonino Congiu, «su sirboni»: protagonista di due promozioni rossoblù, cedette la maglia numero 11 a Gigi Riva. Il cordoglio del club.</description>
-      <content:encoded>&lt;figure&gt;&lt;img src="https://images.pexels.com/photos/37578663/pexels-photo-37578663.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Un pallone da calcio sul campo, in ricordo di Tonino Congiu, storica ala del Cagliari" title="Cagliari, addio a Tonino Congiu"&gt;&lt;figcaption&gt;Il Cagliari piange Tonino Congiu, l&amp;#x27;ultimo numero 11 prima di Gigi Riva (foto generica)&lt;/figcaption&gt;&lt;/figure&gt;
+      <content:encoded>&lt;figure&gt;&lt;img src="https://cagliaricalcio.com/wp-content/uploads/2026/12/Tonino-Congiu-43-1.jpeg" alt="Tonino Congiu con la maglia rossoblù del Cagliari" title="Cagliari, addio a Tonino Congiu"&gt;&lt;figcaption&gt;Tonino Congiu, storica bandiera del Cagliari e ultimo numero 11 prima di Gigi Riva (Foto Cagliari Calcio)&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Il Cagliari piange &lt;strong&gt;Tonino Congiu&lt;/strong&gt;. L'ex attaccante rossoblù si è spento all'età di &lt;strong&gt;90 anni&lt;/strong&gt;, come riportato dall'ANSA, lasciando un ricordo indelebile nella storia del club sardo, di cui è stato uno dei protagonisti negli anni che hanno preceduto lo storico scudetto. Nato a Cagliari l'&lt;strong&gt;8 febbraio 1936&lt;/strong&gt; e soprannominato &lt;strong&gt;«su sirboni»&lt;/strong&gt;, il cinghiale, per il fisico compatto e la grande rapidità nei movimenti, Congiu ha legato gran parte della propria carriera alla maglia rossoblù.&lt;/p&gt;
 &lt;h2&gt;Il numero 11 ceduto a Gigi Riva&lt;/h2&gt;
@@ -6262,18 +6262,18 @@
 &lt;h2&gt;Una vita in rossoblù&lt;/h2&gt;
 &lt;p&gt;Terminata l'esperienza da calciatore, Congiu rimase nell'orbita del club come &lt;strong&gt;allenatore delle formazioni giovanili&lt;/strong&gt;, fino alla Primavera, e come collaboratore tecnico della prima squadra, con un ottimo rapporto con &lt;strong&gt;Gustavo Giagnoni&lt;/strong&gt;. Visse poi anche una parentesi nel calcio femminile, alla guida della &lt;strong&gt;Delfino Cagliari&lt;/strong&gt; nella stagione 1995-96. La sua storia è raccontata in un'autobiografia firmata insieme al giornalista Marco Zucca.&lt;/p&gt;
 &lt;p&gt;Il club lo ha ricordato con un messaggio pubblicato sul proprio sito ufficiale, unendosi al lutto per la scomparsa di una storica bandiera rossoblù, protagonista di due promozioni con la maglia del Cagliari, e stringendosi con affetto attorno alla sua famiglia e a tutti i suoi cari.&lt;/p&gt;</content:encoded>
-      <enclosure url="https://images.pexels.com/photos/37578663/pexels-photo-37578663.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" length="0" type="image/jpeg" />
-      <media:content url="https://images.pexels.com/photos/37578663/pexels-photo-37578663.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" type="image/jpeg" medium="image">
+      <enclosure url="https://cagliaricalcio.com/wp-content/uploads/2026/12/Tonino-Congiu-43-1.jpeg" length="0" type="image/jpeg" />
+      <media:content url="https://cagliaricalcio.com/wp-content/uploads/2026/12/Tonino-Congiu-43-1.jpeg" type="image/jpeg" medium="image">
         <media:title>Cagliari, addio a Tonino Congiu</media:title>
-        <media:description>Il Cagliari piange Tonino Congiu, l'ultimo numero 11 prima di Gigi Riva (foto generica)</media:description>
+        <media:description>Tonino Congiu, storica bandiera del Cagliari e ultimo numero 11 prima di Gigi Riva (Foto Cagliari Calcio)</media:description>
       </media:content>
       <sn:alias>cagliari-morto-tonino-congiu-numero-11-prima-gigi-riva</sn:alias>
       <sn:metadesc>Cagliari, morto a 90 anni Tonino Congiu, «su sirboni»: protagonista di due promozioni rossoblù, cedette la maglia numero 11 a Gigi Riva. Il cordoglio del club.</sn:metadesc>
       <sn:metakey>Tonino Congiu morto, Cagliari numero 11, Gigi Riva, su sirboni, Cagliari Calcio storia, Amsicora</sn:metakey>
       <sn:tags>Cagliari|Tonino Congiu|Cagliari Calcio|Gigi Riva|calcio|Serie A</sn:tags>
-      <sn:imageAlt>Un pallone da calcio sul campo, in ricordo di Tonino Congiu, storica ala del Cagliari</sn:imageAlt>
+      <sn:imageAlt>Tonino Congiu con la maglia rossoblù del Cagliari</sn:imageAlt>
       <sn:imageTitle>Cagliari, addio a Tonino Congiu</sn:imageTitle>
-      <sn:imageCaption>Il Cagliari piange Tonino Congiu, l'ultimo numero 11 prima di Gigi Riva (foto generica)</sn:imageCaption>
+      <sn:imageCaption>Tonino Congiu, storica bandiera del Cagliari e ultimo numero 11 prima di Gigi Riva (Foto Cagliari Calcio)</sn:imageCaption>
     </item>
   </channel>
 </rss>
