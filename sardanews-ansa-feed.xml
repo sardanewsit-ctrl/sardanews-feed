@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:40:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:41:16 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -6452,6 +6452,52 @@
       <sn:imageAlt>L'ingresso del Centro di permanenza per i rimpatri di Macomer, dove 30 lavoratori sono senza stipendio</sn:imageAlt>
       <sn:imageTitle>Macomer, Cpr: 30 lavoratori senza stipendio</sn:imageTitle>
       <sn:imageCaption>L'ingresso del Cpr di Macomer: 30 lavoratori senza stipendio, l'Ugl chiede l'intervento del Ministero</sn:imageCaption>
+    </item>
+    <item>
+      <title>Roma, Brigata Sassari: Ledda e Pusceddu premiati a Palazzo Esercito per soccorso e fotografia</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/roma-brigata-sassari-ledda-pusceddu-premiati-palazzo-esercito.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:roma-brigata-sassari-ledda-pusceddu-premiati-palazzo-esercito</guid>
+      <pubDate>Wed, 23 Dec 2026 07:42:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Roma</category>
+      <dc:subject>Roma</dc:subject>
+      <category>Brigata Sassari</category>
+      <dc:subject>Brigata Sassari</dc:subject>
+      <category>Alessandro Junior Ledda</category>
+      <dc:subject>Alessandro Junior Ledda</dc:subject>
+      <category>Alessandro Pusceddu</category>
+      <dc:subject>Alessandro Pusceddu</dc:subject>
+      <category>Palazzo Esercito</category>
+      <dc:subject>Palazzo Esercito</dc:subject>
+      <category>Carmine Masiello</category>
+      <dc:subject>Carmine Masiello</dc:subject>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Esercito Italiano</category>
+      <dc:subject>Esercito Italiano</dc:subject>
+      <description>Roma, due militari della Brigata Sassari premiati a Palazzo Esercito: Ledda per il soccorso a Cagliari, Pusceddu per il concorso fotografico 2026.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.ansa.it/webimages/img_1280x720/2026/12/22/95a1317cc8936e366a25afec93402929.jpg" alt="La premiazione a Roma dei due militari della Brigata Sassari Ledda e Pusceddu" title="Roma, Brigata Sassari: Ledda e Pusceddu premiati"&gt;&lt;figcaption&gt;I due militari della Brigata Sassari premiati a Roma (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ROMA&lt;/strong&gt; – Due militari della &lt;strong&gt;Brigata Sassari&lt;/strong&gt; sono stati premiati a &lt;strong&gt;Palazzo Esercito&lt;/strong&gt;, nella Capitale, in occasione del tradizionale &lt;strong&gt;saluto di fine anno&lt;/strong&gt;. A consegnare i riconoscimenti è stato il capo di Stato Maggiore dell'Esercito, &lt;strong&gt;Carmine Masiello&lt;/strong&gt;, come riportato dall'ANSA. I premiati sono il sergente maggiore aiutante &lt;strong&gt;Alessandro Junior Ledda&lt;/strong&gt; e il primo luogotenente &lt;strong&gt;Alessandro Pusceddu&lt;/strong&gt;, distintisi in due ambiti molto diversi: il soccorso a una persona in pericolo e la fotografia.&lt;/p&gt;
+&lt;h2&gt;Ledda premiato per il soccorso a Cagliari&lt;/h2&gt;
+&lt;p&gt;Il riconoscimento a Ledda è legato all'intervento con cui, lo scorso &lt;strong&gt;6 novembre a Cagliari&lt;/strong&gt;, ha contribuito a soccorrere un uomo colpito da &lt;strong&gt;infarto&lt;/strong&gt;. Un gesto compiuto sul territorio, lontano dai contesti operativi più noti dell'attività militare, che la cerimonia romana ha voluto mettere in evidenza tra gli esempi dell'anno che si chiude. La prontezza nel prestare aiuto in un'emergenza sanitaria è infatti uno di quegli interventi in cui pochi minuti possono fare la differenza per la persona soccorsa.&lt;/p&gt;
+&lt;p&gt;Per la Brigata Sassari, reparto profondamente legato alla Sardegna e presente in numerose attività sul territorio isolano, il premio conferma anche il valore della formazione e della capacità di intervenire a sostegno della popolazione nelle situazioni più delicate.&lt;/p&gt;
+&lt;h2&gt;Pusceddu vince il concorso fotografico dell'Esercito&lt;/h2&gt;
+&lt;p&gt;Diverso il motivo del premio assegnato a &lt;strong&gt;Alessandro Pusceddu&lt;/strong&gt;: il primo luogotenente ha vinto il &lt;strong&gt;concorso fotografico dell'Esercito 2026&lt;/strong&gt;. Un riconoscimento che valorizza lo sguardo con cui i militari raccontano, attraverso le immagini, la vita dei reparti, le missioni e il rapporto con le comunità in cui operano.&lt;/p&gt;
+&lt;p&gt;La doppia premiazione romana porta così in primo piano due volti complementari della Brigata Sassari: da una parte l'intervento immediato in un'emergenza a Cagliari, dall'altra la capacità di documentare e raccontare l'esperienza militare. Entrambi i riconoscimenti, consegnati alla vigilia delle festività natalizie, chiudono l'anno del reparto sardo con un segno di apprezzamento arrivato dai vertici dell'Esercito.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.ansa.it/webimages/img_1280x720/2026/12/22/95a1317cc8936e366a25afec93402929.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.ansa.it/webimages/img_1280x720/2026/12/22/95a1317cc8936e366a25afec93402929.jpg" type="image/jpeg" medium="image">
+        <media:title>Roma, Brigata Sassari: Ledda e Pusceddu premiati</media:title>
+        <media:description>I due militari della Brigata Sassari premiati a Roma (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>roma-brigata-sassari-ledda-pusceddu-premiati-palazzo-esercito</sn:alias>
+      <sn:metadesc>Roma, due militari della Brigata Sassari premiati a Palazzo Esercito: Ledda per il soccorso a Cagliari, Pusceddu per il concorso fotografico 2026.</sn:metadesc>
+      <sn:metakey>Brigata Sassari premiati Roma, Alessandro Junior Ledda, Alessandro Pusceddu, Palazzo Esercito, Carmine Masiello, concorso fotografico Esercito 2026</sn:metakey>
+      <sn:tags>Roma|Brigata Sassari|Alessandro Junior Ledda|Alessandro Pusceddu|Palazzo Esercito|Carmine Masiello|Cagliari|Esercito Italiano</sn:tags>
+      <sn:imageAlt>La premiazione a Roma dei due militari della Brigata Sassari Ledda e Pusceddu</sn:imageAlt>
+      <sn:imageTitle>Roma, Brigata Sassari: Ledda e Pusceddu premiati</sn:imageTitle>
+      <sn:imageCaption>I due militari della Brigata Sassari premiati a Roma (Foto ANSA)</sn:imageCaption>
     </item>
   </channel>
 </rss>
