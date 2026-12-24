@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:40:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:43:37 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -7054,6 +7054,46 @@
       <sn:imageAlt>Un treno regionale in Sardegna, tra le criticità segnalate da studenti e pendolari dopo i nuovi orari</sn:imageAlt>
       <sn:imageTitle>Sardegna, nuovi orari dei treni</sn:imageTitle>
       <sn:imageCaption>Sardegna, nuovi orari dei treni: la Regione chiede correttivi a Trenitalia (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna, Todde: «Campo largo sardo laboratorio nazionale, ora primarie rapide»</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-todde-campo-largo-laboratorio-nazionale-primarie-sanita-voli.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-todde-campo-largo-laboratorio-nazionale-primarie-sanita-voli</guid>
+      <pubDate>Thu, 24 Dec 2026 14:42:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>Alessandra Todde</category>
+      <dc:subject>Alessandra Todde</dc:subject>
+      <category>Campo largo</category>
+      <dc:subject>Campo largo</dc:subject>
+      <category>Sanità</category>
+      <dc:subject>Sanità</dc:subject>
+      <category>Continuità territoriale</category>
+      <dc:subject>Continuità territoriale</dc:subject>
+      <description>Sardegna, Todde fa il bilancio di fine anno: campo largo laboratorio nazionale, primarie rapide, sanità, voli e tasse universitarie azzerate.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.sardiniapost.it/wp-content/uploads/2024/08/Todde-2.jpg" alt="La presidente della Regione Sardegna Alessandra Todde durante un incontro istituzionale" title="Sardegna, Alessandra Todde"&gt;&lt;figcaption&gt;Sardegna, la presidente della Regione Alessandra Todde (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Il &lt;strong&gt;campo largo sardo&lt;/strong&gt; come laboratorio politico di riferimento nazionale e le &lt;strong&gt;primarie da fare in tempi rapidi&lt;/strong&gt; per costruire l'alternativa al governo Meloni. È uno dei passaggi centrali del bilancio di fine anno della presidente della Regione &lt;strong&gt;Alessandra Todde&lt;/strong&gt;, nell'intervista rilasciata a Marzia Piga, come riportato dall'ANSA, nella quale la governatrice passa in rassegna maggioranza, sanità, trasporti, ricerca e diritto allo studio.&lt;/p&gt;
+&lt;p&gt;Todde respinge l'idea di una coalizione in crisi: in Sardegna, sostiene, l'alleanza è viva e anche quando il confronto è aspro riesce a trovare una sintesi. Da qui la rivendicazione dell'esperienza isolana come modello per il campo largo nazionale, dopo l'accordo programmatico tra le forze progressiste.&lt;/p&gt;
+&lt;h2&gt;Sanità: strutture Pnrr e personale&lt;/h2&gt;
+&lt;p&gt;Sul fronte sanitario la presidente rivendica il superamento degli obiettivi del Pnrr, con &lt;strong&gt;68 Case della Comunità e 19 Ospedali di Comunità&lt;/strong&gt; attivati. Dall'inizio della legislatura, ricorda, sono stati assunti a tempo indeterminato &lt;strong&gt;oltre 3.300 professionisti&lt;/strong&gt; e l'offerta di visite ed esami è più che raddoppiata. Resta però il nodo delle liste d'attesa, soprattutto per le prime visite, e Todde annuncia che l'interim alla Sanità sta per concludersi: serve un assessore dedicato, scelto con empatia e conoscenza del territorio.&lt;/p&gt;
+&lt;h2&gt;Voli, Einstein Telescope e università&lt;/h2&gt;
+&lt;p&gt;Sui collegamenti aerei la governatrice difende i numeri della nuova continuità territoriale, con circa &lt;strong&gt;mezzo milione di passeggeri in più&lt;/strong&gt; rispetto al 2023, e promette che la crisi non ricadrà sui sardi con aumenti delle tariffe. Sull'&lt;strong&gt;Einstein Telescope&lt;/strong&gt;, atteso al verdetto nel 2027, rassicura sulla natura esclusivamente scientifica dell'infrastruttura e sui dati pubblici già disponibili.&lt;/p&gt;
+&lt;p&gt;Infine le &lt;strong&gt;tasse universitarie azzerate&lt;/strong&gt; per tutti gli studenti, senza tetto Isee: per Todde non è un favore ai più abbienti, ma un sostegno alle famiglie del ceto medio escluse dalle agevolazioni, in un'isola dove solo un giovane su quattro è laureato e lo spopolamento resta una delle sfide principali.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.sardiniapost.it/wp-content/uploads/2024/08/Todde-2.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.sardiniapost.it/wp-content/uploads/2024/08/Todde-2.jpg" type="image/jpeg" medium="image">
+        <media:title>Sardegna, Alessandra Todde</media:title>
+        <media:description>Sardegna, la presidente della Regione Alessandra Todde (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>sardegna-todde-campo-largo-laboratorio-nazionale-primarie-sanita-voli</sn:alias>
+      <sn:metadesc>Sardegna, Todde fa il bilancio di fine anno: campo largo laboratorio nazionale, primarie rapide, sanità, voli e tasse universitarie azzerate.</sn:metadesc>
+      <sn:metakey>Alessandra Todde Sardegna, campo largo sardo, primarie campo largo, sanità Sardegna, continuità territoriale, tasse universitarie Sardegna</sn:metakey>
+      <sn:tags>Sardegna|Alessandra Todde|Campo largo|Sanità|Continuità territoriale</sn:tags>
+      <sn:imageAlt>La presidente della Regione Sardegna Alessandra Todde durante un incontro istituzionale</sn:imageAlt>
+      <sn:imageTitle>Sardegna, Alessandra Todde</sn:imageTitle>
+      <sn:imageCaption>Sardegna, la presidente della Regione Alessandra Todde (Foto ANSA)</sn:imageCaption>
     </item>
   </channel>
 </rss>
