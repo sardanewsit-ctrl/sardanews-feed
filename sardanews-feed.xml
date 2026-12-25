@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:56:35 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -8851,6 +8851,49 @@
       <sn:imageAlt>Auto distrutta contro una barriera in cemento sulla provinciale 33 tra Atzara e Samugheo, vigile del fuoco sul posto</sn:imageAlt>
       <sn:imageTitle>Atzara-Samugheo, incidente mortale sulla provinciale 33</sn:imageTitle>
       <sn:imageCaption>L’auto dopo lo schianto contro la barriera in cemento sulla provinciale 33 tra Atzara e Samugheo, con i vigili del fuoco sul posto.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Buggerru, donna di 37 anni muore al Sirai di Carbonia: era arrivata con fratture e lesioni gravissime, indagini in corso</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/buggerru-donna-37-anni-morta-ospedale-sirai-carbonia-indagini.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:buggerru-donna-37-anni-morta-ospedale-sirai-carbonia-indagini</guid>
+      <pubDate>Fri, 25 Dec 2026 19:56:32 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Buggerru</category>
+      <dc:subject>Buggerru</dc:subject>
+      <category>Carbonia</category>
+      <dc:subject>Carbonia</dc:subject>
+      <category>ospedale Sirai</category>
+      <dc:subject>ospedale Sirai</dc:subject>
+      <category>Sulcis Iglesiente</category>
+      <dc:subject>Sulcis Iglesiente</dc:subject>
+      <category>carabinieri</category>
+      <dc:subject>carabinieri</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Buggerru, donna di 37 anni morta nella notte di Natale al Sirai di Carbonia: era arrivata con fratture e lesioni gravissime. Indagini dei carabinieri.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/16Xk798dSsydCuqz7YX4GurTHS7-7B218=w1600" alt="Ingresso dell’ospedale Sirai di Carbonia" title="Buggerru, donna di 37 anni morta al Sirai di Carbonia"&gt;&lt;figcaption&gt;L’ingresso dell’ospedale Sirai di Carbonia, dove la donna di 37 anni è morta poche ore dopo il ricovero.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;BUGGERRU&lt;/strong&gt; – Una donna di &lt;strong&gt;37 anni&lt;/strong&gt;, originaria di Buggerru, è morta nella &lt;strong&gt;notte di Natale&lt;/strong&gt; all’&lt;strong&gt;ospedale Sirai di Carbonia&lt;/strong&gt;, dove era stata ricoverata in condizioni disperate.&lt;/p&gt;
+&lt;p&gt;La 37enne era arrivata al pronto soccorso con &lt;strong&gt;fratture e lesioni gravissime&lt;/strong&gt;. I medici hanno tentato di salvarle la vita, ma la donna è deceduta &lt;strong&gt;poche ore dopo il ricovero&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Ferita all’ingresso del paese, dinamica da chiarire&lt;/h2&gt;
+&lt;p&gt;Secondo le prime informazioni, l’episodio si sarebbe verificato &lt;strong&gt;poco prima della mezzanotte&lt;/strong&gt; all’ingresso di Buggerru, dove la donna sarebbe rimasta ferita dopo l’&lt;strong&gt;impatto con l’asfalto&lt;/strong&gt;. La dinamica, però, non è ancora chiara.&lt;/p&gt;
+&lt;p&gt;La donna è stata soccorsa e trasportata in ambulanza verso il Sirai di Carbonia, dove è arrivata in condizioni gravissime. Nonostante le cure, il suo quadro clinico è precipitato fino al decesso.&lt;/p&gt;
+&lt;h2&gt;Accertamenti dei carabinieri&lt;/h2&gt;
+&lt;p&gt;Sono in corso gli accertamenti dei &lt;strong&gt;carabinieri della stazione di Buggerru&lt;/strong&gt;, impegnati a ricostruire con esattezza la sequenza dei fatti che ha preceduto il ricovero e la morte della 37enne.&lt;/p&gt;
+&lt;p&gt;Nella mattinata di Natale i militari hanno ascoltato un uomo nell’ambito delle verifiche. Al momento non sono state accertate né le cause delle ferite né l’esatta dinamica dell’accaduto.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/16Xk798dSsydCuqz7YX4GurTHS7-7B218=w1600" length="50391" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/16Xk798dSsydCuqz7YX4GurTHS7-7B218=w1600" type="image/jpeg" medium="image">
+        <media:title>Buggerru, donna di 37 anni morta al Sirai di Carbonia</media:title>
+        <media:description>L’ingresso dell’ospedale Sirai di Carbonia, dove la donna di 37 anni è morta poche ore dopo il ricovero.</media:description>
+      </media:content>
+      <sn:alias>buggerru-donna-37-anni-morta-ospedale-sirai-carbonia-indagini</sn:alias>
+      <sn:metadesc>Buggerru, donna di 37 anni morta nella notte di Natale al Sirai di Carbonia: era arrivata con fratture e lesioni gravissime. Indagini dei carabinieri.</sn:metadesc>
+      <sn:metakey>Buggerru donna morta, ospedale Sirai Carbonia, donna 37 anni Buggerru, indagini carabinieri Buggerru, cronaca Sulcis Iglesiente</sn:metakey>
+      <sn:tags>Buggerru|Carbonia|ospedale Sirai|Sulcis Iglesiente|carabinieri|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Ingresso dell’ospedale Sirai di Carbonia</sn:imageAlt>
+      <sn:imageTitle>Buggerru, donna di 37 anni morta al Sirai di Carbonia</sn:imageTitle>
+      <sn:imageCaption>L’ingresso dell’ospedale Sirai di Carbonia, dove la donna di 37 anni è morta poche ore dopo il ricovero.</sn:imageCaption>
     </item>
   </channel>
 </rss>
