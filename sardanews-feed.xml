@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:21:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:53:41 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -9340,6 +9340,46 @@
       <sn:imageAlt>La panchina rossa in viale Colombo a Quartu Sant'Elena dove sarebbero stati rubati i soldi dalla cover di un bambino</sn:imageAlt>
       <sn:imageTitle>Quartu Sant'Elena, furto in viale Colombo ai danni di un bambino</sn:imageTitle>
       <sn:imageCaption>La panchina rossa in viale Colombo a Quartu Sant'Elena, nella zona dove una madre denuncia il furto dei soldi dalla cover del figlio, la sera di Santo Stefano.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Maracalagonis, veglia di preghiera e fiaccolata per la famiglia morta nell’incendio: domenica 27 dicembre alle 18 in parrocchia</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/maracalagonis-veglia-preghiera-fiaccolata-famiglia-incendio-27-dicembre.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:maracalagonis-veglia-preghiera-fiaccolata-famiglia-incendio-27-dicembre</guid>
+      <pubDate>Sat, 26 Dec 2026 21:53:40 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Maracalagonis</category>
+      <dc:subject>Maracalagonis</dc:subject>
+      <category>veglia di preghiera</category>
+      <dc:subject>veglia di preghiera</dc:subject>
+      <category>fiaccolata</category>
+      <dc:subject>fiaccolata</dc:subject>
+      <category>lutto</category>
+      <dc:subject>lutto</dc:subject>
+      <category>Francesca Fadda</category>
+      <dc:subject>Francesca Fadda</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Maracalagonis, domenica 27 dicembre alle 18 veglia di preghiera in parrocchia e fiaccolata per la famiglia morta nell’incendio di Santo Stefano.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/14e9B0-gdkQT8oU8M5cP7FABg9KA5y7pd=w1600" alt="Locandina della veglia di preghiera e fiaccolata a Maracalagonis domenica 27 dicembre 2026 per la famiglia morta nell’incendio" title="Maracalagonis, veglia di preghiera e fiaccolata il 27 dicembre"&gt;&lt;figcaption&gt;La locandina della veglia di preghiera in programma a Maracalagonis domenica 27 dicembre 2026 alle 18 in parrocchia, seguita dalla fiaccolata sino all’abitazione della famiglia.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MARACALAGONIS&lt;/strong&gt; – Una &lt;strong&gt;veglia di preghiera&lt;/strong&gt; e una &lt;strong&gt;fiaccolata&lt;/strong&gt; per stringersi attorno ai familiari della famiglia morta nell’incendio nella notte tra Natale e Santo Stefano. L’appuntamento è per &lt;strong&gt;domenica 27 dicembre 2026 alle 18&lt;/strong&gt;, con ritrovo &lt;strong&gt;in parrocchia&lt;/strong&gt; a Maracalagonis.&lt;/p&gt;
+&lt;p&gt;Il momento di raccoglimento prevede la recita del &lt;strong&gt;Santo Rosario&lt;/strong&gt; e una preghiera per la famiglia. A seguire, i partecipanti si recheranno in fiaccolata &lt;strong&gt;sino all’abitazione della famiglia&lt;/strong&gt;, dove verrà deposto un fiore in segno di rispetto, vicinanza e profondo cordoglio.&lt;/p&gt;
+&lt;h2&gt;L’invito alla comunità&lt;/h2&gt;
+&lt;p&gt;L’invito è rivolto a tutta la comunità, chiamata a partecipare con &lt;strong&gt;discrezione e raccoglimento&lt;/strong&gt;, stringendosi ai familiari in un momento di immenso dolore. A promuovere l’iniziativa sono &lt;strong&gt;don Nicolò Praxolu&lt;/strong&gt;, l’&lt;strong&gt;Amministrazione comunale&lt;/strong&gt; e la sindaca &lt;strong&gt;Francesca Fadda&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;La veglia si inserisce nel clima di lutto che ha colpito Maracalagonis dopo la morte di padre, madre e figlio di 8 anni. In segno di rispetto, le manifestazioni in programma nel paese sono state annullate.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/14e9B0-gdkQT8oU8M5cP7FABg9KA5y7pd=w1600" length="193129" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/14e9B0-gdkQT8oU8M5cP7FABg9KA5y7pd=w1600" type="image/jpeg" medium="image">
+        <media:title>Maracalagonis, veglia di preghiera e fiaccolata il 27 dicembre</media:title>
+        <media:description>La locandina della veglia di preghiera in programma a Maracalagonis domenica 27 dicembre 2026 alle 18 in parrocchia, seguita dalla fiaccolata sino all’abitazione della famiglia.</media:description>
+      </media:content>
+      <sn:alias>maracalagonis-veglia-preghiera-fiaccolata-famiglia-incendio-27-dicembre</sn:alias>
+      <sn:metadesc>Maracalagonis, domenica 27 dicembre alle 18 veglia di preghiera in parrocchia e fiaccolata per la famiglia morta nell’incendio di Santo Stefano.</sn:metadesc>
+      <sn:metakey>Maracalagonis veglia preghiera, fiaccolata Maracalagonis 27 dicembre, famiglia morta incendio Maracalagonis, don Nicolò Praxolu, Francesca Fadda</sn:metakey>
+      <sn:tags>Maracalagonis|veglia di preghiera|fiaccolata|lutto|Francesca Fadda|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Locandina della veglia di preghiera e fiaccolata a Maracalagonis domenica 27 dicembre 2026 per la famiglia morta nell’incendio</sn:imageAlt>
+      <sn:imageTitle>Maracalagonis, veglia di preghiera e fiaccolata il 27 dicembre</sn:imageTitle>
+      <sn:imageCaption>La locandina della veglia di preghiera in programma a Maracalagonis domenica 27 dicembre 2026 alle 18 in parrocchia, seguita dalla fiaccolata sino all’abitazione della famiglia.</sn:imageCaption>
     </item>
   </channel>
 </rss>
