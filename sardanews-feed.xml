@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:26:48 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -8978,6 +8978,51 @@
       <sn:imageAlt>Bambina in silhouette che lascia andare un palloncino rosso a forma di cuore, immagine simbolo del dolore per la famiglia morta nell’incendio a Maracalagonis</sn:imageAlt>
       <sn:imageTitle>Maracalagonis, il dolore per la famiglia morta nell’incendio</sn:imageTitle>
       <sn:imageCaption>L’immagine scelta dalla sindaca Francesca Fadda per accompagnare il messaggio di cordoglio alla famiglia colpita dall’incendio a Maracalagonis.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Calangianus, fiamme nel centro di prima accoglienza per minori stranieri: intervento dei vigili del fuoco nella notte di Natale</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/calangianus-fiamme-centro-prima-accoglienza-minori-stranieri-vigili-fuoco.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:calangianus-fiamme-centro-prima-accoglienza-minori-stranieri-vigili-fuoco</guid>
+      <pubDate>Sat, 26 Dec 2026 10:26:44 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Calangianus</category>
+      <dc:subject>Calangianus</dc:subject>
+      <category>Gallura</category>
+      <dc:subject>Gallura</dc:subject>
+      <category>incendio</category>
+      <dc:subject>incendio</dc:subject>
+      <category>centro di accoglienza</category>
+      <dc:subject>centro di accoglienza</dc:subject>
+      <category>minori stranieri</category>
+      <dc:subject>minori stranieri</dc:subject>
+      <category>Vigili del Fuoco</category>
+      <dc:subject>Vigili del Fuoco</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Calangianus, incendio nella notte di Natale nel centro di prima accoglienza per minori stranieri: intervento dei vigili del fuoco, nessun ferito segnalato.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1uBgZdC4x3yaVJiLlQo9au3O050YFYK6v=w1600" alt="Mezzo dei Vigili del Fuoco di notte a Calangianus durante l’intervento per l’incendio nel centro di prima accoglienza per minori stranieri" title="Calangianus, vigili del fuoco al centro di prima accoglienza"&gt;&lt;figcaption&gt;Un mezzo dei Vigili del Fuoco durante l’intervento nella notte di Natale al centro di prima accoglienza per minori stranieri di Calangianus.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CALANGIANUS&lt;/strong&gt; – Momenti di paura nella &lt;strong&gt;notte di Natale&lt;/strong&gt; a Calangianus, dove un incendio è divampato all’interno del &lt;strong&gt;centro di prima accoglienza per minori stranieri&lt;/strong&gt;. L’allarme è scattato intorno alle &lt;strong&gt;21:30 di giovedì 25 dicembre 2026&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Sul posto è intervenuta la squadra dei &lt;strong&gt;Vigili del Fuoco di Tempio Pausania&lt;/strong&gt;, che ha raggiunto la struttura con i mezzi di soccorso e ha avviato le operazioni per domare le fiamme e mettere in sicurezza l’area.&lt;/p&gt;
+&lt;h2&gt;Nessun ferito segnalato&lt;/h2&gt;
+&lt;p&gt;Secondo le prime informazioni, nell’episodio &lt;strong&gt;non risultano persone ferite&lt;/strong&gt;. L’intervento dei pompieri ha consentito di contenere il rogo ed evitare conseguenze più gravi per gli ospiti e per il personale presente nella struttura.&lt;/p&gt;
+&lt;p&gt;Restano da chiarire &lt;strong&gt;le cause dell’incendio&lt;/strong&gt; e l’entità dei danni provocati dalle fiamme all’interno del centro. Gli accertamenti serviranno a ricostruire come si sia sviluppato il fuoco e se siano state rispettate tutte le condizioni di sicurezza.&lt;/p&gt;
+&lt;h2&gt;Una struttura già al centro di polemiche&lt;/h2&gt;
+&lt;p&gt;Il centro di prima accoglienza per minori stranieri non accompagnati di Calangianus era già stato al centro, nei mesi scorsi, di segnalazioni e richieste di intervento da parte dell’amministrazione comunale, che aveva sollecitato maggiori controlli sulla sicurezza e sulla gestione della struttura.&lt;/p&gt;
+&lt;p&gt;L’incendio nella notte di Natale riaccende ora l’attenzione sulle condizioni del centro e sulla tutela dei minori ospitati, in attesa degli esiti delle verifiche sulle cause del rogo.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1uBgZdC4x3yaVJiLlQo9au3O050YFYK6v=w1600" length="184913" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1uBgZdC4x3yaVJiLlQo9au3O050YFYK6v=w1600" type="image/jpeg" medium="image">
+        <media:title>Calangianus, vigili del fuoco al centro di prima accoglienza</media:title>
+        <media:description>Un mezzo dei Vigili del Fuoco durante l’intervento nella notte di Natale al centro di prima accoglienza per minori stranieri di Calangianus.</media:description>
+      </media:content>
+      <sn:alias>calangianus-fiamme-centro-prima-accoglienza-minori-stranieri-vigili-fuoco</sn:alias>
+      <sn:metadesc>Calangianus, incendio nella notte di Natale nel centro di prima accoglienza per minori stranieri: intervento dei vigili del fuoco, nessun ferito segnalato.</sn:metadesc>
+      <sn:metakey>Calangianus incendio centro accoglienza, minori stranieri Calangianus, vigili del fuoco Tempio Pausania, incendio notte Natale Gallura, centro prima accoglienza Sardegna</sn:metakey>
+      <sn:tags>Calangianus|Gallura|incendio|centro di accoglienza|minori stranieri|Vigili del Fuoco|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Mezzo dei Vigili del Fuoco di notte a Calangianus durante l’intervento per l’incendio nel centro di prima accoglienza per minori stranieri</sn:imageAlt>
+      <sn:imageTitle>Calangianus, vigili del fuoco al centro di prima accoglienza</sn:imageTitle>
+      <sn:imageCaption>Un mezzo dei Vigili del Fuoco durante l’intervento nella notte di Natale al centro di prima accoglienza per minori stranieri di Calangianus.</sn:imageCaption>
     </item>
   </channel>
 </rss>
