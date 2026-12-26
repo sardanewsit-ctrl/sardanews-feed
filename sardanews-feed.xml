@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:26:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:51:05 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -9023,6 +9023,50 @@
       <sn:imageAlt>Mezzo dei Vigili del Fuoco di notte a Calangianus durante l’intervento per l’incendio nel centro di prima accoglienza per minori stranieri</sn:imageAlt>
       <sn:imageTitle>Calangianus, vigili del fuoco al centro di prima accoglienza</sn:imageTitle>
       <sn:imageCaption>Un mezzo dei Vigili del Fuoco durante l’intervento nella notte di Natale al centro di prima accoglienza per minori stranieri di Calangianus.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Burcei, Franco126 e Big Mama in Piazza Marcia il 26 dicembre: concerto gratuito dalle 19</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/burcei-franco126-big-mama-piazza-marcia-26-dicembre.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:burcei-franco126-big-mama-piazza-marcia-26-dicembre</guid>
+      <pubDate>Sat, 26 Dec 2026 10:51:03 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Burcei</category>
+      <dc:subject>Burcei</dc:subject>
+      <category>Franco126</category>
+      <dc:subject>Franco126</dc:subject>
+      <category>Big Mama</category>
+      <dc:subject>Big Mama</dc:subject>
+      <category>concerti Sardegna</category>
+      <dc:subject>concerti Sardegna</dc:subject>
+      <category>eventi Sardegna</category>
+      <dc:subject>eventi Sardegna</dc:subject>
+      <category>Santo Stefano</category>
+      <dc:subject>Santo Stefano</dc:subject>
+      <category>musica</category>
+      <dc:subject>musica</dc:subject>
+      <description>Burcei, Franco126 e Big Mama in Piazza Gianpaolo Marcia oggi 26 dicembre 2026 dalle 19: showcase, live di Zuia e Leschio e dj set con ingresso gratuito.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1bpRvYjY8hdi3-1bzWP0VF6UYyHXc0GXe=w1600" alt="Locandina del concerto gratuito di Franco126 e Big Mama a Burcei in Piazza Gianpaolo Marcia il 26 dicembre 2026" title="Burcei, Franco126 e Big Mama il 26 dicembre"&gt;&lt;figcaption&gt;La locandina della serata gratuita con Franco126, Big Mama, Zuia e Leschio in Piazza Gianpaolo Marcia a Burcei.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;BURCEI&lt;/strong&gt; – L’ultimo sabato dell’anno si festeggia in musica a Burcei. &lt;strong&gt;Oggi, sabato 26 dicembre 2026, dalle ore 19&lt;/strong&gt;, Piazza Gianpaolo Marcia ospita una serata gratuita con protagonista &lt;strong&gt;Franco126&lt;/strong&gt;, in showcase, insieme a Big Mama e ad altri artisti.&lt;/p&gt;
+&lt;p&gt;La piazza si trasforma in un palcoscenico a cielo aperto per Santo Stefano, con un programma che unisce un nome nazionale della musica italiana contemporanea ai talenti del territorio. Franco126 è noto per brani come &lt;strong&gt;Stanza singola, Blue Jeans, Frigobar e Brioschi&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Il programma della serata&lt;/h2&gt;
+&lt;p&gt;Oltre allo showcase di Franco126, sul palco salgono &lt;strong&gt;Big Mama live con la band, Zuia e Leschio&lt;/strong&gt;. La serata prosegue con i set di &lt;strong&gt;D-Spe, Mattimonni Dj e Davide Quarto&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;L’appuntamento è pensato per festeggiare insieme le festività natalizie e l’ultimo sabato del 2026, tra musica dal vivo e dj set nel cuore del paese.&lt;/p&gt;
+&lt;h2&gt;Ingresso gratuito in Piazza Marcia&lt;/h2&gt;
+&lt;p&gt;Il concerto si tiene in &lt;strong&gt;Piazza Gianpaolo Marcia a Burcei&lt;/strong&gt;, con inizio alle &lt;strong&gt;ore 19&lt;/strong&gt; e &lt;strong&gt;ingresso libero e gratuito&lt;/strong&gt;. L’iniziativa è del Comune di Burcei con la Regione Autonoma della Sardegna, produzione Tra Le Nuvole.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1bpRvYjY8hdi3-1bzWP0VF6UYyHXc0GXe=w1600" length="290837" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1bpRvYjY8hdi3-1bzWP0VF6UYyHXc0GXe=w1600" type="image/jpeg" medium="image">
+        <media:title>Burcei, Franco126 e Big Mama il 26 dicembre</media:title>
+        <media:description>La locandina della serata gratuita con Franco126, Big Mama, Zuia e Leschio in Piazza Gianpaolo Marcia a Burcei.</media:description>
+      </media:content>
+      <sn:alias>burcei-franco126-big-mama-piazza-marcia-26-dicembre</sn:alias>
+      <sn:metadesc>Burcei, Franco126 e Big Mama in Piazza Gianpaolo Marcia oggi 26 dicembre 2026 dalle 19: showcase, live di Zuia e Leschio e dj set con ingresso gratuito.</sn:metadesc>
+      <sn:metakey>Franco126 Burcei, Big Mama Burcei, concerto Burcei 26 dicembre, Piazza Gianpaolo Marcia, eventi Santo Stefano Sardegna, Zuia Leschio Burcei</sn:metakey>
+      <sn:tags>Burcei|Franco126|Big Mama|concerti Sardegna|eventi Sardegna|Santo Stefano|musica</sn:tags>
+      <sn:imageAlt>Locandina del concerto gratuito di Franco126 e Big Mama a Burcei in Piazza Gianpaolo Marcia il 26 dicembre 2026</sn:imageAlt>
+      <sn:imageTitle>Burcei, Franco126 e Big Mama il 26 dicembre</sn:imageTitle>
+      <sn:imageCaption>La locandina della serata gratuita con Franco126, Big Mama, Zuia e Leschio in Piazza Gianpaolo Marcia a Burcei.</sn:imageCaption>
     </item>
   </channel>
 </rss>
