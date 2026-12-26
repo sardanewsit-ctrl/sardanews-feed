@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:53:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:32:13 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -9380,6 +9380,46 @@
       <sn:imageAlt>Locandina della veglia di preghiera e fiaccolata a Maracalagonis domenica 27 dicembre 2026 per la famiglia morta nell’incendio</sn:imageAlt>
       <sn:imageTitle>Maracalagonis, veglia di preghiera e fiaccolata il 27 dicembre</sn:imageTitle>
       <sn:imageCaption>La locandina della veglia di preghiera in programma a Maracalagonis domenica 27 dicembre 2026 alle 18 in parrocchia, seguita dalla fiaccolata sino all’abitazione della famiglia.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Perfugas, auto precipita in una scarpata sulla statale 672: donna intrappolata tra le lamiere, liberata dai vigili del fuoco</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/perfugas-auto-scarpata-ss672-donna-estrata-lamiere.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:perfugas-auto-scarpata-ss672-donna-estrata-lamiere</guid>
+      <pubDate>Sat, 26 Dec 2026 23:32:13 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Perfugas</category>
+      <dc:subject>Perfugas</dc:subject>
+      <category>incidente stradale</category>
+      <dc:subject>incidente stradale</dc:subject>
+      <category>statale 672</category>
+      <dc:subject>statale 672</dc:subject>
+      <category>Sassari-Tempio</category>
+      <dc:subject>Sassari-Tempio</dc:subject>
+      <category>vigili del fuoco</category>
+      <dc:subject>vigili del fuoco</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Perfugas, auto in una scarpata sulla statale 672 sabato 26 dicembre: donna intrappolata tra le lamiere, liberata dai vigili del fuoco di Tempio.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1xYzdYQQ7IS3C46kBmL7ozYoWSFQnFF8l=w1600" alt="Auto precipitata nella scarpata lungo la statale 672 a Perfugas, con un vigile del fuoco impegnato nei soccorsi" title="Perfugas, auto nella scarpata sulla statale 672"&gt;&lt;figcaption&gt;L’auto finita nella scarpata lungo la statale 672 a Perfugas e l’intervento dei vigili del fuoco per liberare la donna rimasta tra le lamiere.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;PERFUGAS&lt;/strong&gt; – Un’auto è uscita di strada e ha &lt;strong&gt;precipitato per diversi metri in una scarpata&lt;/strong&gt; lungo la &lt;strong&gt;strada statale 672&lt;/strong&gt;, nel territorio di Perfugas. L’incidente è avvenuto nel pomeriggio di &lt;strong&gt;sabato 26 dicembre 2026, intorno alle 17&lt;/strong&gt;, per cause ancora da accertare.&lt;/p&gt;
+&lt;p&gt;A bordo c’era una coppia. Il marito è riuscito a liberarsi autonomamente dall’abitacolo, mentre la donna è rimasta &lt;strong&gt;incastrata tra le lamiere&lt;/strong&gt; dell’auto finita nella vegetazione sotto il piano stradale.&lt;/p&gt;
+&lt;h2&gt;L’intervento dei vigili del fuoco&lt;/h2&gt;
+&lt;p&gt;Sul posto sono intervenuti i &lt;strong&gt;vigili del fuoco di Tempio Pausania&lt;/strong&gt;, che hanno raggiunto il veicolo nella scarpata e hanno estratto la donna dall’auto.&lt;/p&gt;
+&lt;p&gt;Restano da chiarire le cause che hanno fatto perdere il controllo del mezzo lungo la Sassari-Tempio. Le condizioni dei due occupanti non sono state precisate nelle prime informazioni sull’incidente.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1xYzdYQQ7IS3C46kBmL7ozYoWSFQnFF8l=w1600" length="339375" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1xYzdYQQ7IS3C46kBmL7ozYoWSFQnFF8l=w1600" type="image/jpeg" medium="image">
+        <media:title>Perfugas, auto nella scarpata sulla statale 672</media:title>
+        <media:description>L’auto finita nella scarpata lungo la statale 672 a Perfugas e l’intervento dei vigili del fuoco per liberare la donna rimasta tra le lamiere.</media:description>
+      </media:content>
+      <sn:alias>perfugas-auto-scarpata-ss672-donna-estrata-lamiere</sn:alias>
+      <sn:metadesc>Perfugas, auto in una scarpata sulla statale 672 sabato 26 dicembre: donna intrappolata tra le lamiere, liberata dai vigili del fuoco di Tempio.</sn:metadesc>
+      <sn:metakey>Perfugas incidente, statale 672 Perfugas, auto scarpata SS672, donna lamiere, vigili del fuoco Tempio Pausania</sn:metakey>
+      <sn:tags>Perfugas|incidente stradale|statale 672|Sassari-Tempio|vigili del fuoco|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Auto precipitata nella scarpata lungo la statale 672 a Perfugas, con un vigile del fuoco impegnato nei soccorsi</sn:imageAlt>
+      <sn:imageTitle>Perfugas, auto nella scarpata sulla statale 672</sn:imageTitle>
+      <sn:imageCaption>L’auto finita nella scarpata lungo la statale 672 a Perfugas e l’intervento dei vigili del fuoco per liberare la donna rimasta tra le lamiere.</sn:imageCaption>
     </item>
   </channel>
 </rss>
