@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:22:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:21:32 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -9299,6 +9299,47 @@
       <sn:imageAlt>Zucchero in concerto con la chitarra, a Sassari per la notte di Capodanno</sn:imageAlt>
       <sn:imageTitle>Sassari, Zucchero a Capodanno: i costi del concerto</sn:imageTitle>
       <sn:imageCaption>Zucchero in concerto: a Sassari la notte di Capodanno il suo cachet è di 420mila euro più Iva, con 82.500 euro di voli, e l'esibizione non sarà trasmessa in tv.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Quartu Sant'Elena, soldi rubati dalla cover di un bambino in viale Colombo: la denuncia della madre, «visti dalle telecamere»</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/quartu-santelena-viale-colombo-soldi-rubati-cover-bambino.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:quartu-santelena-viale-colombo-soldi-rubati-cover-bambino</guid>
+      <pubDate>Sat, 26 Dec 2026 20:21:32 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Quartu Sant'Elena</category>
+      <dc:subject>Quartu Sant'Elena</dc:subject>
+      <category>viale Colombo</category>
+      <dc:subject>viale Colombo</dc:subject>
+      <category>furti</category>
+      <dc:subject>furti</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <category>bambini</category>
+      <dc:subject>bambini</dc:subject>
+      <description>Quartu Sant'Elena, soldi rubati dalla cover di un bambino in viale Colombo a Santo Stefano: la madre denuncia e annuncia le telecamere.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1nunDGAUotd-HrlxcyxUXzTTahxDulLRJ=w1600" alt="La panchina rossa in viale Colombo a Quartu Sant&amp;#x27;Elena dove sarebbero stati rubati i soldi dalla cover di un bambino" title="Quartu Sant&amp;#x27;Elena, furto in viale Colombo ai danni di un bambino"&gt;&lt;figcaption&gt;La panchina rossa in viale Colombo a Quartu Sant&amp;#x27;Elena, nella zona dove una madre denuncia il furto dei soldi dalla cover del figlio, la sera di Santo Stefano.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;QUARTU SANT'ELENA&lt;/strong&gt; – Soldi rubati dalla cover di un bambino in &lt;strong&gt;viale Colombo&lt;/strong&gt;, nel tardo pomeriggio di &lt;strong&gt;Santo Stefano&lt;/strong&gt;. A denunciare l'episodio sui social è la madre del piccolo, che racconta come i responsabili siano stati ripresi dalle &lt;strong&gt;telecamere della zona&lt;/strong&gt; e siano fuggiti appena il bambino ha chiesto indietro i suoi soldi.&lt;/p&gt;
+&lt;p&gt;Secondo il racconto della donna, il furto sarebbe avvenuto &lt;strong&gt;verso le 18 di sabato 26 dicembre 2026&lt;/strong&gt;. I presunti responsabili sarebbero &lt;strong&gt;un uomo e una donna, in compagnia di una bambina&lt;/strong&gt;, che si sarebbero allontanati in fretta dopo essere stati affrontati dal piccolo.&lt;/p&gt;
+&lt;h2&gt;La fuga dopo la richiesta del bambino&lt;/h2&gt;
+&lt;p&gt;«Dalle telecamere abbiamo visto chi siete e siete scappati appena mio figlio vi ha chiesto dei soldi», scrive la madre, sottolineando come nella zona di viale Colombo siano presenti &lt;strong&gt;impianti di videosorveglianza&lt;/strong&gt; che avrebbero registrato la scena.&lt;/p&gt;
+&lt;p&gt;La donna annuncia di voler &lt;strong&gt;procedere con chi di dovere&lt;/strong&gt;, rivolgendosi quindi alle forze dell'ordine per denunciare l'accaduto e far identificare i responsabili attraverso le immagini.&lt;/p&gt;
+&lt;h2&gt;Lo sfogo il giorno dopo Natale&lt;/h2&gt;
+&lt;p&gt;Nello sfogo pubblicato in serata, la madre si chiede come ci si possa sentire a &lt;strong&gt;rubare a un bambino il giorno dopo Natale&lt;/strong&gt;, in pieno periodo di festività, quando le strade del centro sono affollate di famiglie e passanti.&lt;/p&gt;
+&lt;p&gt;L'episodio ha suscitato numerose reazioni tra i residenti, tra indignazione per il gesto e solidarietà verso il bambino e la sua famiglia, in attesa di capire se le immagini delle telecamere permetteranno di risalire ai responsabili.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1nunDGAUotd-HrlxcyxUXzTTahxDulLRJ=w1600" length="209962" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1nunDGAUotd-HrlxcyxUXzTTahxDulLRJ=w1600" type="image/jpeg" medium="image">
+        <media:title>Quartu Sant'Elena, furto in viale Colombo ai danni di un bambino</media:title>
+        <media:description>La panchina rossa in viale Colombo a Quartu Sant'Elena, nella zona dove una madre denuncia il furto dei soldi dalla cover del figlio, la sera di Santo Stefano.</media:description>
+      </media:content>
+      <sn:alias>quartu-santelena-viale-colombo-soldi-rubati-cover-bambino</sn:alias>
+      <sn:metadesc>Quartu Sant'Elena, soldi rubati dalla cover di un bambino in viale Colombo a Santo Stefano: la madre denuncia e annuncia le telecamere.</sn:metadesc>
+      <sn:metakey>Quartu Sant'Elena viale Colombo furto, soldi rubati cover bambino Quartu, furto bambino Quartu Sant'Elena, cronaca Quartu Sant'Elena</sn:metakey>
+      <sn:tags>Quartu Sant'Elena|viale Colombo|furti|cronaca Sardegna|bambini</sn:tags>
+      <sn:imageAlt>La panchina rossa in viale Colombo a Quartu Sant'Elena dove sarebbero stati rubati i soldi dalla cover di un bambino</sn:imageAlt>
+      <sn:imageTitle>Quartu Sant'Elena, furto in viale Colombo ai danni di un bambino</sn:imageTitle>
+      <sn:imageCaption>La panchina rossa in viale Colombo a Quartu Sant'Elena, nella zona dove una madre denuncia il furto dei soldi dalla cover del figlio, la sera di Santo Stefano.</sn:imageCaption>
     </item>
   </channel>
 </rss>
