@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:33:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:01:14 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -9420,6 +9420,49 @@
       <sn:imageAlt>Auto precipitata nella scarpata lungo la statale 672 a Perfugas, con un vigile del fuoco impegnato nei soccorsi</sn:imageAlt>
       <sn:imageTitle>Perfugas, auto nella scarpata sulla statale 672</sn:imageTitle>
       <sn:imageCaption>L’auto finita nella scarpata lungo la statale 672 a Perfugas e l’intervento dei vigili del fuoco per liberare la donna rimasta tra le lamiere.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Maracalagonis, l’autopsia conferma: famiglia avvelenata dal monossido di carbonio, salme restituite ai familiari</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/maracalagonis-autopsia-famiglia-monossido-carbonio.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:maracalagonis-autopsia-famiglia-monossido-carbonio</guid>
+      <pubDate>Sun, 27 Dec 2026 18:01:13 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Maracalagonis</category>
+      <dc:subject>Maracalagonis</dc:subject>
+      <category>autopsia</category>
+      <dc:subject>autopsia</dc:subject>
+      <category>monossido di carbonio</category>
+      <dc:subject>monossido di carbonio</dc:subject>
+      <category>incendio</category>
+      <dc:subject>incendio</dc:subject>
+      <category>lutto</category>
+      <dc:subject>lutto</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Maracalagonis, l’autopsia conferma il monossido di carbonio per padre, madre e figlio di 8 anni. Salme restituite ai familiari, oggi la fiaccolata.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1chBaJoW9who9WE8d4GGd3_yCUjF0oFnY=w1600" alt="Carabiniere e rilievi davanti all’abitazione della famiglia morta nell’incendio a Maracalagonis" title="Maracalagonis, rilievi davanti alla casa della famiglia"&gt;&lt;figcaption&gt;I rilievi davanti all’abitazione di Maracalagonis dove padre, madre e figlio di 8 anni sono morti nella notte tra Natale e Santo Stefano.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MARACALAGONIS&lt;/strong&gt; – È stato il &lt;strong&gt;monossido di carbonio&lt;/strong&gt; a uccidere la famiglia morta nell’incendio divampato nella notte tra Natale e Santo Stefano. Lo ha confermato l’&lt;strong&gt;autopsia&lt;/strong&gt; sui corpi dell’uomo di 51 anni, della moglie di 47 e del loro bambino di 8 anni.&lt;/p&gt;
+&lt;p&gt;Gli accertamenti necroscopici sono stati eseguiti dal medico legale &lt;strong&gt;Roberto Demontis&lt;/strong&gt; su incarico del magistrato &lt;strong&gt;Paolo De Angelis&lt;/strong&gt;. L’esito, secondo quanto emerso, riconduce la tragedia a una fatalità e chiude il quadro sotto il profilo giudiziario. Le salme saranno ora restituite ai familiari, in vista delle esequie che potrebbero svolgersi già domani, lunedì 28 dicembre 2026.&lt;/p&gt;
+&lt;h2&gt;Gli ultimi istanti in casa&lt;/h2&gt;
+&lt;p&gt;Dalle verifiche condotte da vigili del fuoco, carabinieri e medico legale emerge anche una possibile ricostruzione degli ultimi istanti all’interno dell’abitazione. Il padre avrebbe forse cercato di raggiungere il bambino, accasciandosi nel corridoio a pochi metri dalla cameretta.&lt;/p&gt;
+&lt;p&gt;L’altro figlio della coppia, di 14 anni, è scampato alla tragedia perché quella sera, dopo aver salutato gli amici, aveva deciso di dormire da alcuni parenti.&lt;/p&gt;
+&lt;h2&gt;Il lutto e la fiaccolata&lt;/h2&gt;
+&lt;p&gt;Maracalagonis resta raccolta nel dolore. In mattinata il parroco &lt;strong&gt;don Nicolò Praxolu&lt;/strong&gt; ha celebrato la messa in una chiesa segnata dal silenzio, mentre davanti all’abitazione della famiglia qualcuno ha lasciato dei fiori.&lt;/p&gt;
+&lt;p&gt;Oggi, domenica 27 dicembre 2026, alle 18 è in programma la veglia di preghiera in parrocchia, seguita dalla fiaccolata fino alla casa della famiglia, dove sarà deposto un fiore in segno di rispetto e cordoglio.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1chBaJoW9who9WE8d4GGd3_yCUjF0oFnY=w1600" length="87820" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1chBaJoW9who9WE8d4GGd3_yCUjF0oFnY=w1600" type="image/jpeg" medium="image">
+        <media:title>Maracalagonis, rilievi davanti alla casa della famiglia</media:title>
+        <media:description>I rilievi davanti all’abitazione di Maracalagonis dove padre, madre e figlio di 8 anni sono morti nella notte tra Natale e Santo Stefano.</media:description>
+      </media:content>
+      <sn:alias>maracalagonis-autopsia-famiglia-monossido-carbonio</sn:alias>
+      <sn:metadesc>Maracalagonis, l’autopsia conferma il monossido di carbonio per padre, madre e figlio di 8 anni. Salme restituite ai familiari, oggi la fiaccolata.</sn:metadesc>
+      <sn:metakey>Maracalagonis autopsia, monossido di carbonio Maracalagonis, famiglia morta incendio Maracalagonis, Roberto Demontis, fiaccolata Maracalagonis</sn:metakey>
+      <sn:tags>Maracalagonis|autopsia|monossido di carbonio|incendio|lutto|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Carabiniere e rilievi davanti all’abitazione della famiglia morta nell’incendio a Maracalagonis</sn:imageAlt>
+      <sn:imageTitle>Maracalagonis, rilievi davanti alla casa della famiglia</sn:imageTitle>
+      <sn:imageCaption>I rilievi davanti all’abitazione di Maracalagonis dove padre, madre e figlio di 8 anni sono morti nella notte tra Natale e Santo Stefano.</sn:imageCaption>
     </item>
   </channel>
 </rss>
