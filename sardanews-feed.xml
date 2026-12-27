@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:01:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:11:56 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -9463,6 +9463,48 @@
       <sn:imageAlt>Carabiniere e rilievi davanti all’abitazione della famiglia morta nell’incendio a Maracalagonis</sn:imageAlt>
       <sn:imageTitle>Maracalagonis, rilievi davanti alla casa della famiglia</sn:imageTitle>
       <sn:imageCaption>I rilievi davanti all’abitazione di Maracalagonis dove padre, madre e figlio di 8 anni sono morti nella notte tra Natale e Santo Stefano.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Maracalagonis, più di mille persone alla fiaccolata per la famiglia morta nell’incendio: dolore e silenzio</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/maracalagonis-fiaccolata-mille-persone-famiglia-incendio.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:maracalagonis-fiaccolata-mille-persone-famiglia-incendio</guid>
+      <pubDate>Sun, 27 Dec 2026 20:11:56 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Maracalagonis</category>
+      <dc:subject>Maracalagonis</dc:subject>
+      <category>fiaccolata</category>
+      <dc:subject>fiaccolata</dc:subject>
+      <category>veglia di preghiera</category>
+      <dc:subject>veglia di preghiera</dc:subject>
+      <category>lutto</category>
+      <dc:subject>lutto</dc:subject>
+      <category>incendio</category>
+      <dc:subject>incendio</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Maracalagonis, più di mille persone alla fiaccolata di domenica 27 dicembre per la famiglia morta nell’incendio: dolore, silenzio e un fiore alla casa.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1wQT8AKjWM_nVDEYGzmRwX-Zof1qeyJob=w1600" alt="Folla con le luci in mano durante la fiaccolata a Maracalagonis per la famiglia morta nell’incendio" title="Maracalagonis, la fiaccolata per la famiglia"&gt;&lt;figcaption&gt;La folla durante la fiaccolata di domenica 27 dicembre 2026 a Maracalagonis per padre, madre e figlio di 8 anni morti nell’incendio.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MARACALAGONIS&lt;/strong&gt; – Più di &lt;strong&gt;mille persone&lt;/strong&gt; hanno partecipato domenica sera, 27 dicembre 2026, alla &lt;strong&gt;fiaccolata&lt;/strong&gt; per la famiglia morta nell’incendio nella notte tra Natale e Santo Stefano. Un paese intero si è stretto nel &lt;strong&gt;dolore e nel silenzio&lt;/strong&gt; attorno ai familiari di padre, madre e figlio di 8 anni.&lt;/p&gt;
+&lt;p&gt;La comunità si era ritrovata alle &lt;strong&gt;18 in parrocchia&lt;/strong&gt; per la veglia di preghiera e la recita del Santo Rosario, promosse da &lt;strong&gt;don Nicolò Praxolu&lt;/strong&gt;, dall’Amministrazione comunale e dalla sindaca &lt;strong&gt;Francesca Fadda&lt;/strong&gt;. Da lì il corteo, con le luci in mano, ha raggiunto in fiaccolata l’abitazione della famiglia.&lt;/p&gt;
+&lt;h2&gt;Un fiore davanti alla casa&lt;/h2&gt;
+&lt;p&gt;Davanti alla casa è stato deposto un fiore, in segno di rispetto, vicinanza e profondo cordoglio. Un momento di raccoglimento composto, nel clima di lutto che da Santo Stefano segna Maracalagonis, dove le manifestazioni in programma sono state annullate.&lt;/p&gt;
+&lt;p&gt;La tragedia ha colpito un uomo di 51 anni, la moglie di 47 e il loro bambino di 8 anni. L’autopsia ha confermato che a ucciderli è stato il &lt;strong&gt;monossido di carbonio&lt;/strong&gt;. L’altro figlio della coppia, di 14 anni, è scampato perché quella notte dormiva da alcuni parenti.&lt;/p&gt;
+&lt;h2&gt;Le salme restituite ai familiari&lt;/h2&gt;
+&lt;p&gt;Dopo gli accertamenti del medico legale, le salme sono state restituite ai familiari in vista delle esequie. Intanto la fiaccolata ha mostrato, ancora una volta, la vicinanza di tutta la comunità a una famiglia spezzata e a chi resta.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1wQT8AKjWM_nVDEYGzmRwX-Zof1qeyJob=w1600" length="146576" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1wQT8AKjWM_nVDEYGzmRwX-Zof1qeyJob=w1600" type="image/jpeg" medium="image">
+        <media:title>Maracalagonis, la fiaccolata per la famiglia</media:title>
+        <media:description>La folla durante la fiaccolata di domenica 27 dicembre 2026 a Maracalagonis per padre, madre e figlio di 8 anni morti nell’incendio.</media:description>
+      </media:content>
+      <sn:alias>maracalagonis-fiaccolata-mille-persone-famiglia-incendio</sn:alias>
+      <sn:metadesc>Maracalagonis, più di mille persone alla fiaccolata di domenica 27 dicembre per la famiglia morta nell’incendio: dolore, silenzio e un fiore alla casa.</sn:metadesc>
+      <sn:metakey>Maracalagonis fiaccolata, mille persone fiaccolata Maracalagonis, famiglia morta incendio Maracalagonis, veglia preghiera Maracalagonis, Francesca Fadda</sn:metakey>
+      <sn:tags>Maracalagonis|fiaccolata|veglia di preghiera|lutto|incendio|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Folla con le luci in mano durante la fiaccolata a Maracalagonis per la famiglia morta nell’incendio</sn:imageAlt>
+      <sn:imageTitle>Maracalagonis, la fiaccolata per la famiglia</sn:imageTitle>
+      <sn:imageCaption>La folla durante la fiaccolata di domenica 27 dicembre 2026 a Maracalagonis per padre, madre e figlio di 8 anni morti nell’incendio.</sn:imageCaption>
     </item>
   </channel>
 </rss>
