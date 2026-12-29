@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:21:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:09:14 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -10015,6 +10015,47 @@
       <sn:imageAlt>Silvia Congia, la 37enne di Buggerru ricordata con una fiaccolata</sn:imageAlt>
       <sn:imageTitle>Buggerru, fiaccolata per Silvia Congia</sn:imageTitle>
       <sn:imageCaption>Silvia Congia, 37 anni, di Buggerru: stasera la fiaccolata in sua memoria.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, stabilizzazione OSS precari ASL: USB Pubblico Impiego, «una vittoria dei lavoratori dopo anni di vertenza»</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-stabilizzazione-oss-precari-asl-usb-pubblico-impiego.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-stabilizzazione-oss-precari-asl-usb-pubblico-impiego</guid>
+      <pubDate>Tue, 29 Dec 2026 18:09:13 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>ASL Cagliari</category>
+      <dc:subject>ASL Cagliari</dc:subject>
+      <category>OSS</category>
+      <dc:subject>OSS</dc:subject>
+      <category>stabilizzazione precari</category>
+      <dc:subject>stabilizzazione precari</dc:subject>
+      <category>USB Pubblico Impiego</category>
+      <dc:subject>USB Pubblico Impiego</dc:subject>
+      <category>sanità Sardegna</category>
+      <dc:subject>sanità Sardegna</dc:subject>
+      <description>Cagliari, via alla stabilizzazione degli OSS precari della ASL: USB Pubblico Impiego parla di vittoria dei lavoratori dopo anni di vertenza e precarietà.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1qlP51ZXAL4x-I-kqFcaZE2rw8hdPr6Bz=w1600" alt="Operatore sanitario in divisa azzurra assiste una paziente in un letto d&amp;#x27;ospedale, immagine generica per la stabilizzazione OSS ASL Cagliari" title="Cagliari, stabilizzazione degli OSS precari della ASL"&gt;&lt;figcaption&gt;Un operatore sanitario assiste una paziente. Foto generica Pexels: il comunicato USB non allegava fotografie.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Via libera alla &lt;strong&gt;stabilizzazione degli operatori socio sanitari precari della ASL di Cagliari&lt;/strong&gt;. L'azienda sanitaria ha indetto la procedura per il personale precario del comparto del Servizio sanitario nazionale con profilo di &lt;strong&gt;Operatore Socio Sanitario – Area degli Operatori&lt;/strong&gt;, e il sindacato &lt;strong&gt;USB Pubblico Impiego&lt;/strong&gt; accoglie la notizia con «piena soddisfazione», definendola una vittoria dei lavoratori.&lt;/p&gt;
+&lt;p&gt;Per l'organizzazione sindacale si chiude così una &lt;strong&gt;vertenza durata anni&lt;/strong&gt;, che «rende giustizia» a chi durante l'emergenza Covid è stato chiamato in prima linea per garantire i servizi assistenziali, senza risparmiarsi e mettendo a rischio la propria salute.&lt;/p&gt;
+&lt;h2&gt;«Non un favore, ma un diritto»&lt;/h2&gt;
+&lt;p&gt;Nel comunicato diffuso martedì 29 dicembre 2026, USB Pubblico Impiego sottolinea che questi lavoratori «non chiedevano un favore», ma un diritto: la &lt;strong&gt;stabilità dopo anni di precarietà&lt;/strong&gt; al servizio della sanità pubblica. Il sindacato rivendica di aver sostenuto la battaglia «concretamente, nei fatti e non a parole» e annuncia che continuerà ad appoggiare ogni percorso volto al rafforzamento reale degli organici e alla difesa della sanità pubblica.&lt;/p&gt;
+&lt;h2&gt;La precisazione del sindacato&lt;/h2&gt;
+&lt;p&gt;USB Pubblico Impiego precisa infine che qualsiasi posizione espressa in difformità dal comunicato è da intendersi assunta a titolo esclusivamente personale e, pertanto, giuridicamente irrilevante. La procedura indetta dalla ASL di Cagliari riguarda il profilo OSS dell'Area degli Operatori del comparto SSN e rappresenta, per il sindacato, il riconoscimento atteso da chi ha lavorato per anni con contratti precari nelle strutture sanitarie del territorio cagliaritano.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1qlP51ZXAL4x-I-kqFcaZE2rw8hdPr6Bz=w1600" length="95000" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1qlP51ZXAL4x-I-kqFcaZE2rw8hdPr6Bz=w1600" type="image/jpeg" medium="image">
+        <media:title>Cagliari, stabilizzazione degli OSS precari della ASL</media:title>
+        <media:description>Un operatore sanitario assiste una paziente. Foto generica Pexels: il comunicato USB non allegava fotografie.</media:description>
+      </media:content>
+      <sn:alias>cagliari-stabilizzazione-oss-precari-asl-usb-pubblico-impiego</sn:alias>
+      <sn:metadesc>Cagliari, via alla stabilizzazione degli OSS precari della ASL: USB Pubblico Impiego parla di vittoria dei lavoratori dopo anni di vertenza e precarietà.</sn:metadesc>
+      <sn:metakey>stabilizzazione OSS ASL Cagliari, OSS precari Cagliari, USB Pubblico Impiego Sardegna, operatore socio sanitario ASL Cagliari, sanità Sardegna precari</sn:metakey>
+      <sn:tags>Cagliari|ASL Cagliari|OSS|stabilizzazione precari|USB Pubblico Impiego|sanità Sardegna</sn:tags>
+      <sn:imageAlt>Operatore sanitario in divisa azzurra assiste una paziente in un letto d'ospedale, immagine generica per la stabilizzazione OSS ASL Cagliari</sn:imageAlt>
+      <sn:imageTitle>Cagliari, stabilizzazione degli OSS precari della ASL</sn:imageTitle>
+      <sn:imageCaption>Un operatore sanitario assiste una paziente. Foto generica Pexels: il comunicato USB non allegava fotografie.</sn:imageCaption>
     </item>
   </channel>
 </rss>
