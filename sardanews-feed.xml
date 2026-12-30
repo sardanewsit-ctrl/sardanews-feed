@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:06:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:47:08 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -10235,6 +10235,46 @@
       <sn:imageAlt>Lo studio di Radio Studio One a Sestu, con il logo dell'emittente sarda</sn:imageAlt>
       <sn:imageTitle>Radio Studio One dice addio all'FM</sn:imageTitle>
       <sn:imageCaption>Lo studio di Radio Studio One. Dal 30 dicembre 2026 l'emittente lascia l'FM e continua in DAB+ e streaming.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Fonni, «Buona serata» dai Carabinieri: l'auto dell'Arma accanto al grande albero illuminato</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/fonni-carabinieri-buona-serata-albero-illuminato.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:fonni-carabinieri-buona-serata-albero-illuminato</guid>
+      <pubDate>Wed, 30 Dec 2026 05:47:08 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Fonni</category>
+      <dc:subject>Fonni</dc:subject>
+      <category>Carabinieri</category>
+      <dc:subject>Carabinieri</dc:subject>
+      <category>Nuoro</category>
+      <dc:subject>Nuoro</dc:subject>
+      <category>Barbagia</category>
+      <dc:subject>Barbagia</dc:subject>
+      <category>Natale in Sardegna</category>
+      <dc:subject>Natale in Sardegna</dc:subject>
+      <category>Visit Fonni</category>
+      <dc:subject>Visit Fonni</dc:subject>
+      <description>Fonni, i Carabinieri augurano «Buona serata» con la foto dell'auto dell'Arma accanto al grande albero di Natale illuminato nel centro del paese nuorese.</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://lh3.googleusercontent.com/d/1WF39wrvcMd_hzIgvBGsfQHrBcN89HWpb=w1600" alt="Auto dei Carabinieri accanto al grande albero di Natale illuminato a Fonni" title="Fonni, buona serata dai Carabinieri accanto all'albero illuminato" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Una pattuglia dei Carabinieri accanto al grande albero illuminato di Fonni. Foto: Carabinieri.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;FONNI&lt;/strong&gt; – «&lt;strong&gt;Buona serata da Fonni&lt;/strong&gt;»: è il saluto pubblicato dai &lt;strong&gt;Carabinieri&lt;/strong&gt; con una fotografia scattata nel centro del paese nuorese, dove un'auto dell'Arma è parcheggiata accanto al &lt;strong&gt;grande albero di Natale illuminato&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;L'immagine, diffusa nella serata di &lt;strong&gt;martedì 29 dicembre 2026&lt;/strong&gt;, mostra la vettura con le luci blu accese sulla pavimentazione in pietra, sullo sfondo del murale e degli edifici del centro. Accanto alla pattuglia si alza l'albero decorato con centinaia di luci bianche e palline rosse e dorate, con alla base la scritta &lt;strong&gt;«Visit Fonni»&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2&gt;Atmosfera natalizia nel cuore della Barbagia&lt;/h2&gt;
+&lt;p&gt;Uno scatto semplice, che unisce la presenza sul territorio dei Carabinieri all'atmosfera delle festività in uno dei centri più caratteristici della &lt;strong&gt;Barbagia&lt;/strong&gt;. In questi giorni Fonni, ai piedi del Gennargentu, accoglie residenti e visitatori tra luminarie, tradizioni e appuntamenti natalizi, in attesa del Capodanno.&lt;/p&gt;
+&lt;p&gt;Il saluto dell'Arma ha raccolto l'attenzione sui social, diventando una piccola cartolina serale dalla Sardegna interna: la pattuglia, l'albero acceso e il silenzio della piazza raccontano le feste nel paese nuorese meglio di tante parole.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1WF39wrvcMd_hzIgvBGsfQHrBcN89HWpb=w1600" length="373310" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1WF39wrvcMd_hzIgvBGsfQHrBcN89HWpb=w1600" type="image/jpeg" medium="image">
+        <media:title>Fonni, buona serata dai Carabinieri accanto all'albero illuminato</media:title>
+        <media:description>Una pattuglia dei Carabinieri accanto al grande albero illuminato di Fonni. Foto: Carabinieri.</media:description>
+      </media:content>
+      <sn:alias>fonni-carabinieri-buona-serata-albero-illuminato</sn:alias>
+      <sn:metadesc>Fonni, i Carabinieri augurano «Buona serata» con la foto dell'auto dell'Arma accanto al grande albero di Natale illuminato nel centro del paese nuorese.</sn:metadesc>
+      <sn:metakey>Fonni Carabinieri buona serata, albero Natale Fonni, Visit Fonni, Carabinieri Nuoro, Natale Barbagia, Fonni Sardegna</sn:metakey>
+      <sn:tags>Fonni|Carabinieri|Nuoro|Barbagia|Natale in Sardegna|Visit Fonni</sn:tags>
+      <sn:imageAlt>Auto dei Carabinieri accanto al grande albero di Natale illuminato a Fonni</sn:imageAlt>
+      <sn:imageTitle>Fonni, buona serata dai Carabinieri accanto all'albero illuminato</sn:imageTitle>
+      <sn:imageCaption>Una pattuglia dei Carabinieri accanto al grande albero illuminato di Fonni. Foto: Carabinieri.</sn:imageCaption>
     </item>
   </channel>
 </rss>
