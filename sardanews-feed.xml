@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:31:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:05:50 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -10501,6 +10501,53 @@
       <sn:imageAlt>Il palco e il pubblico del concerto di Fabri Fibra allo stadio Santa Lucia di Assemini per Aspettando Capodanno</sn:imageAlt>
       <sn:imageTitle>Assemini, Fabri Fibra allo stadio Santa Lucia davanti a 10mila persone</sn:imageTitle>
       <sn:imageCaption>Il concerto di Fabri Fibra allo stadio Santa Lucia di Assemini, con il prato pieno per Aspettando Capodanno.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sinnai, grande successo per eroCaddeo: piazza Sant'Isidoro piena e pubblico in coro</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sinnai-erocaddeo-grande-successo-piazza-santisidoro.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sinnai-erocaddeo-grande-successo-piazza-santisidoro</guid>
+      <pubDate>Thu, 31 Dec 2026 01:06:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sinnai</category>
+      <dc:subject>Sinnai</dc:subject>
+      <category>eroCaddeo</category>
+      <dc:subject>eroCaddeo</dc:subject>
+      <category>concerto</category>
+      <dc:subject>concerto</dc:subject>
+      <category>piazza Sant'Isidoro</category>
+      <dc:subject>piazza Sant'Isidoro</dc:subject>
+      <category>musica live</category>
+      <dc:subject>musica live</dc:subject>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>eventi Sinnai</category>
+      <dc:subject>eventi Sinnai</dc:subject>
+      <description>Sinnai, grande successo per eroCaddeo in piazza Sant'Isidoro: piazza piena, cori e un pubblico che ha cantato per tutta la serata del 30 dicembre.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1lQHPvwaml98LHJfhMug77yULvN-Zf39H=w1600" alt="eroCaddeo sul palco e piazza Sant'Isidoro piena a Sinnai durante il concerto" title="Sinnai, grande successo per eroCaddeo in piazza Sant'Isidoro"&gt;&lt;figcaption&gt;eroCaddeo sul palco e la piazza Sant'Isidoro piena a Sinnai.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;SINNAI&lt;/strong&gt; – Una piazza piena, le luci sul palco e un pubblico che ha cantato dall'inizio alla fine: il concerto di &lt;strong&gt;eroCaddeo in piazza Sant'Isidoro&lt;/strong&gt;, nella serata di martedì 30 dicembre 2026, è stato un grande successo e ha regalato a Sinnai una delle immagini più belle di queste feste, a poche ore dal nuovo anno.&lt;/p&gt;
+&lt;p&gt;Fin dai primi brani l'atmosfera è stata quella delle grandi occasioni: transenne gremite, telefoni alzati e cori che si sono levati dalla piazza accompagnando l'artista per tutta l'esibizione. Dal palco, eroCaddeo ha trovato davanti a sé un pubblico caldo e partecipe, con tante famiglie e giovanissimi arrivati in centro per vivere la serata insieme.&lt;/p&gt;
+&lt;h2&gt;Piazza Sant'Isidoro trasformata in un coro&lt;/h2&gt;
+&lt;p&gt;Le immagini della serata raccontano meglio di ogni parola la riuscita dell'evento: la piazza completamente occupata dal pubblico, gli sguardi rivolti verso il palco e quell'emozione condivisa che solo la musica dal vivo sa creare. Un appuntamento che ha animato il centro di Sinnai e confermato la voglia dei sinnaesi di ritrovarsi in piazza per gli eventi dal vivo.&lt;/p&gt;
+&lt;p&gt;Il concerto si inserisce nel cartellone delle manifestazioni natalizie cittadine e ha rappresentato uno dei momenti più attesi del programma, con la viabilità del centro modificata per consentire lo svolgimento in sicurezza della serata.&lt;/p&gt;
+&lt;h2&gt;Il video della serata&lt;/h2&gt;
+&lt;p&gt;Per rivivere l'emozione del concerto, ecco il video con i momenti più belli della serata in piazza Sant'Isidoro:&lt;/p&gt;
+&lt;div style="position:relative;padding-bottom:177.78%;height:0;overflow:hidden;max-width:400px;margin:0 auto;"&gt;&lt;iframe src="https://www.youtube.com/embed/QwUmxceuSaA" title="eroCaddeo a Sinnai, piazza Sant'Isidoro piena" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;"&gt;&lt;/iframe&gt;&lt;/div&gt;
+&lt;p style="text-align:center;"&gt;&lt;a href="https://youtube.com/shorts/QwUmxceuSaA" target="_blank" rel="noopener"&gt;&lt;strong&gt;Guarda il video del concerto di eroCaddeo a Sinnai su YouTube&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Una notte da ricordare verso il 2027&lt;/h2&gt;
+&lt;p&gt;Applausi, cori e tanta emozione: Sinnai saluta il 2026 con una serata che resterà nel cuore di chi c'era. Il successo di eroCaddeo in piazza Sant'Isidoro è la fotografia di una comunità che ha voglia di festa, musica e condivisione, pronta ad accogliere il nuovo anno con lo stesso entusiasmo.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1lQHPvwaml98LHJfhMug77yULvN-Zf39H=w1600" length="241654" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1lQHPvwaml98LHJfhMug77yULvN-Zf39H=w1600" type="image/jpeg" medium="image">
+        <media:title>Sinnai, grande successo per eroCaddeo in piazza Sant'Isidoro</media:title>
+        <media:description>eroCaddeo sul palco e la piazza Sant'Isidoro piena a Sinnai.</media:description>
+      </media:content>
+      <sn:alias>sinnai-erocaddeo-grande-successo-piazza-santisidoro</sn:alias>
+      <sn:metadesc>Sinnai, grande successo per eroCaddeo in piazza Sant'Isidoro: piazza piena, cori e un pubblico che ha cantato per tutta la serata del 30 dicembre.</sn:metadesc>
+      <sn:metakey>eroCaddeo Sinnai, concerto eroCaddeo piazza Sant'Isidoro, Sinnai eventi Natale, musica live Sardegna, piazza Sant'Isidoro Sinnai</sn:metakey>
+      <sn:tags>Sinnai|eroCaddeo|concerto|piazza Sant'Isidoro|musica live|Sardegna|eventi Sinnai</sn:tags>
+      <sn:imageAlt>eroCaddeo sul palco e piazza Sant'Isidoro piena a Sinnai durante il concerto</sn:imageAlt>
+      <sn:imageTitle>Sinnai, grande successo per eroCaddeo in piazza Sant'Isidoro</sn:imageTitle>
+      <sn:imageCaption>eroCaddeo sul palco e la piazza Sant'Isidoro piena a Sinnai.</sn:imageCaption>
     </item>
   </channel>
 </rss>
