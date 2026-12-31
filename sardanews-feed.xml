@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:06:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:57:15 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -10686,6 +10686,48 @@
       <sn:imageAlt>Locandina della Festa de les Estrenes, Dia dels Tres Reis, ad Alghero il 6 gennaio 2027, con un'arancia con le monete</sn:imageAlt>
       <sn:imageTitle>Alghero, Festa de les Estrenes il 6 gennaio 2027</sn:imageTitle>
       <sn:imageCaption>La locandina della Festa de les Estrenes, Dia dels Tres Reis, in programma ad Alghero mercoledì 6 gennaio 2027.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Monserrato, furto al Caffè Mistral: rubati due cassoni di paste, appello ai testimoni</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/monserrato-furto-caffe-mistral-cassoni-paste.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:monserrato-furto-caffe-mistral-cassoni-paste</guid>
+      <pubDate>Thu, 31 Dec 2026 16:57:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Monserrato</category>
+      <dc:subject>Monserrato</dc:subject>
+      <category>Caffè Mistral</category>
+      <dc:subject>Caffè Mistral</dc:subject>
+      <category>furto</category>
+      <dc:subject>furto</dc:subject>
+      <category>cassoni di paste</category>
+      <dc:subject>cassoni di paste</dc:subject>
+      <category>appello ai testimoni</category>
+      <dc:subject>appello ai testimoni</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Monserrato, furto al Caffè Mistral: rubati due cassoni di paste alle 5 del mattino. Appello ai testimoni e attenzione a eventuali vendite a basso prezzo.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1nmHwrSsrNJZ2h76Mwu9jFuY7EFHbA4My=w1600" alt="Locandina del Caffè Mistral di Monserrato sul furto di due cassoni di paste" title="Monserrato, furto al Caffè Mistral: rubati due cassoni di paste"&gt;&lt;figcaption&gt;La locandina diffusa dal Caffè Mistral di Monserrato dopo il furto dei due cassoni di paste.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;MONSERRATO&lt;/strong&gt; – Furto nella notte al &lt;strong&gt;Caffè Mistral&lt;/strong&gt;, in &lt;strong&gt;via Cesare Cabras 12&lt;/strong&gt;: dal locale sono stati sottratti &lt;strong&gt;due cassoni di paste&lt;/strong&gt;. Secondo l’appello diffuso dal locale, il furto è avvenuto &lt;strong&gt;stamattina, giovedì 31 dicembre, alle 5&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Il Caffè Mistral ha segnalato l’accaduto con una locandina e chiede aiuto a chiunque possa aver notato qualcosa nella zona. L’appello è rivolto in particolare a chi, nelle ore del furto o subito dopo, abbia visto &lt;strong&gt;movimenti sospetti&lt;/strong&gt; nei pressi del locale.&lt;/p&gt;
+&lt;h2&gt;L’appello ai testimoni&lt;/h2&gt;
+&lt;p&gt;«Chiunque abbia visto o notato movimenti sospetti è pregato di segnalarlo», si legge nell’avviso diffuso dal Caffè Mistral. Ogni dettaglio utile, anche apparentemente marginale, potrebbe aiutare a ricostruire quanto accaduto in via Cesare Cabras.&lt;/p&gt;
+&lt;p&gt;Nell’appello viene lanciato anche un avvertimento: se oggi qualcuno dovesse cercare di vendere paste a un prezzo particolarmente basso, potrebbe trattarsi proprio di quelle rubate al locale monserratino.&lt;/p&gt;
+&lt;h2&gt;Attenzione alle paste vendute a basso prezzo&lt;/h2&gt;
+&lt;p&gt;Il locale invita quindi a prestare attenzione a eventuali offerte insolite e a segnalare sia movimenti sospetti sia possibili tentativi di vendita delle paste sottratte. Al momento non sono stati resi noti altri dettagli sul furto.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1nmHwrSsrNJZ2h76Mwu9jFuY7EFHbA4My=w1600" length="251865" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1nmHwrSsrNJZ2h76Mwu9jFuY7EFHbA4My=w1600" type="image/jpeg" medium="image">
+        <media:title>Monserrato, furto al Caffè Mistral: rubati due cassoni di paste</media:title>
+        <media:description>La locandina diffusa dal Caffè Mistral di Monserrato dopo il furto dei due cassoni di paste.</media:description>
+      </media:content>
+      <sn:alias>monserrato-furto-caffe-mistral-cassoni-paste</sn:alias>
+      <sn:metadesc>Monserrato, furto al Caffè Mistral: rubati due cassoni di paste alle 5 del mattino. Appello ai testimoni e attenzione a eventuali vendite a basso prezzo.</sn:metadesc>
+      <sn:metakey>furto Caffè Mistral Monserrato, cassoni di paste rubati Monserrato, via Cesare Cabras Monserrato, appello testimoni Monserrato, cronaca Monserrato</sn:metakey>
+      <sn:tags>Monserrato|Caffè Mistral|furto|cassoni di paste|appello ai testimoni|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>Locandina del Caffè Mistral di Monserrato sul furto di due cassoni di paste</sn:imageAlt>
+      <sn:imageTitle>Monserrato, furto al Caffè Mistral: rubati due cassoni di paste</sn:imageTitle>
+      <sn:imageCaption>La locandina diffusa dal Caffè Mistral di Monserrato dopo il furto dei due cassoni di paste.</sn:imageCaption>
     </item>
   </channel>
 </rss>
