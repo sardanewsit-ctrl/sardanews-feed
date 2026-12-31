@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:39:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:41:49 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -9061,6 +9061,88 @@
       <sn:imageAlt>L'esterno dell'Ospedale Oncologico Businco di Cagliari, edificio beige a più piani con la scritta sulla facciata</sn:imageAlt>
       <sn:imageTitle>Sardegna, tumore al pancreas e daraxonrasib</sn:imageTitle>
       <sn:imageCaption>Cagliari, l'Ospedale Oncologico Businco: la Regione ha ordinato il daraxonrasib contro il tumore al pancreas (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Alghero, perde il controllo dello scooter e cade: muore un pensionato di 89 anni</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/alghero-scooter-caduta-morto-pensionato-89-anni-santanna-pollina.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:alghero-scooter-caduta-morto-pensionato-89-anni-santanna-pollina</guid>
+      <pubDate>Thu, 31 Dec 2026 18:42:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Alghero</category>
+      <dc:subject>Alghero</dc:subject>
+      <category>incidente stradale</category>
+      <dc:subject>incidente stradale</dc:subject>
+      <category>scooter</category>
+      <dc:subject>scooter</dc:subject>
+      <category>cronaca Sardegna</category>
+      <dc:subject>cronaca Sardegna</dc:subject>
+      <description>Alghero, un pensionato di 89 anni è morto dopo la caduta con lo scooter sulla strada vicinale Sant'Anna-Pollina: inutili i soccorsi del 118, rilievi in corso.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.sardiniapost.it/wp-content/uploads/2018/01/ambulanza.jpg" alt="La parte posteriore di un&amp;#x27;ambulanza bianca del 118 con la scritta rossa Ambulanza e i lampeggianti blu sul tetto" title="Alghero, morto un pensionato di 89 anni caduto con lo scooter"&gt;&lt;figcaption&gt;Un&amp;#x27;ambulanza del 118: ad Alghero i soccorritori hanno trovato il pensionato già senza vita (foto generica) (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;ALGHERO&lt;/strong&gt; – Un &lt;strong&gt;pensionato di 89 anni&lt;/strong&gt; ha perso la vita nella mattinata di &lt;strong&gt;giovedì 31 dicembre 2026&lt;/strong&gt; ad Alghero, dopo essere caduto con il suo &lt;strong&gt;scooter&lt;/strong&gt; mentre percorreva la &lt;strong&gt;strada vicinale Sant'Anna-Pollina&lt;/strong&gt;, come riportato dall'ANSA. L'uomo avrebbe perso il controllo del mezzo e la caduta sull'asfalto non gli ha lasciato scampo: quando gli operatori del &lt;strong&gt;118&lt;/strong&gt; sono arrivati sul posto, il pensionato era già morto e per i soccorritori non è rimasto che constatare il decesso.&lt;/p&gt;
+&lt;p&gt;Le generalità della vittima non sono state diffuse nelle prime informazioni sull'incidente. La dinamica esatta resta da chiarire: saranno i rilievi delle forze dell'ordine a stabilire in che modo l'89enne abbia perso il controllo dello scooter e se nella caduta abbiano avuto un ruolo altri fattori, a cominciare dalle condizioni della strada e del mezzo.&lt;/p&gt;
+&lt;h2&gt;Rilievi di polizia stradale e commissariato&lt;/h2&gt;
+&lt;p&gt;Sul luogo dell'incidente sono intervenuti gli agenti della &lt;strong&gt;polizia stradale di Sassari&lt;/strong&gt; e quelli del &lt;strong&gt;commissariato di Alghero&lt;/strong&gt;, che hanno effettuato i rilievi di rito per ricostruire l'accaduto. La strada vicinale Sant'Anna-Pollina è una via di collegamento nella zona extraurbana a sud-est del centro abitato, utilizzata soprattutto dai residenti della borgata di Sant'Anna e da chi si sposta verso le campagne algheresi.&lt;/p&gt;
+&lt;p&gt;Il tratto è rimasto presidiato per il tempo necessario alle operazioni di soccorso e agli accertamenti, con inevitabili rallentamenti per chi transitava nella zona nella mattinata dell'ultimo giorno dell'anno.&lt;/p&gt;
+&lt;h2&gt;Ultimo dell'anno di lutto ad Alghero&lt;/h2&gt;
+&lt;p&gt;La tragedia ha scosso la comunità algherese proprio nelle ore in cui la città si preparava ai festeggiamenti di &lt;strong&gt;Capodanno&lt;/strong&gt;, con il grande concerto in programma alla Banchina Dogana. L'episodio riporta l'attenzione sulla sicurezza delle strade vicinali e comunali dell'agro, percorse ogni giorno anche da conducenti anziani su scooter e ciclomotori, mezzi molto diffusi per gli spostamenti brevi tra centro e campagne.&lt;/p&gt;
+&lt;p&gt;Le indagini sull'incidente proseguono: gli agenti stanno raccogliendo ogni elemento utile a definire le cause della caduta, mentre la salma è stata messa a disposizione dell'autorità giudiziaria per gli accertamenti di rito.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.sardiniapost.it/wp-content/uploads/2018/01/ambulanza.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.sardiniapost.it/wp-content/uploads/2018/01/ambulanza.jpg" type="image/jpeg" medium="image">
+        <media:title>Alghero, morto un pensionato di 89 anni caduto con lo scooter</media:title>
+        <media:description>Un'ambulanza del 118: ad Alghero i soccorritori hanno trovato il pensionato già senza vita (foto generica) (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>alghero-scooter-caduta-morto-pensionato-89-anni-santanna-pollina</sn:alias>
+      <sn:metadesc>Alghero, un pensionato di 89 anni è morto dopo la caduta con lo scooter sulla strada vicinale Sant'Anna-Pollina: inutili i soccorsi del 118, rilievi in corso.</sn:metadesc>
+      <sn:metakey>Alghero scooter morto pensionato 89 anni, incidente Sant'Anna Pollina Alghero, caduta scooter Alghero 31 dicembre 2026, polizia stradale Sassari commissariato Alghero</sn:metakey>
+      <sn:tags>Alghero|incidente stradale|scooter|cronaca Sardegna</sn:tags>
+      <sn:imageAlt>La parte posteriore di un'ambulanza bianca del 118 con la scritta rossa Ambulanza e i lampeggianti blu sul tetto</sn:imageAlt>
+      <sn:imageTitle>Alghero, morto un pensionato di 89 anni caduto con lo scooter</sn:imageTitle>
+      <sn:imageCaption>Un'ambulanza del 118: ad Alghero i soccorritori hanno trovato il pensionato già senza vita (foto generica) (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, emergenza col Genoa: fuori Mina, Kevin Carlos e Nzola, Pisacane recupera Mendy</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-genoa-emergenza-mina-kevin-carlos-nzola-mendy.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-genoa-emergenza-mina-kevin-carlos-nzola-mendy</guid>
+      <pubDate>Thu, 31 Dec 2026 18:43:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Genoa</category>
+      <dc:subject>Genoa</dc:subject>
+      <category>Serie A</category>
+      <dc:subject>Serie A</dc:subject>
+      <category>Fabio Pisacane</category>
+      <dc:subject>Fabio Pisacane</dc:subject>
+      <category>calciomercato</category>
+      <dc:subject>calciomercato</dc:subject>
+      <category>Unipol Domus</category>
+      <dc:subject>Unipol Domus</dc:subject>
+      <description>Cagliari in emergenza col Genoa sabato 2 gennaio: fuori Mina, Kevin Carlos e Nzola in uscita, Kofler infortunato. Pisacane recupera Mendy dopo la squalifica.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://cagliaricalcio.com/wp-content/uploads/2026/11/VSPA4938-pisacane-scaled.webp" alt="L&amp;#x27;allenatore del Cagliari Fabio Pisacane seduto al tavolo di una conferenza stampa rossoblù, con microfono e loghi degli sponsor sullo sfondo" title="Cagliari in emergenza col Genoa, Pisacane recupera Mendy"&gt;&lt;figcaption&gt;Fabio Pisacane, tecnico del Cagliari: rossoblù in emergenza per la sfida col Genoa di sabato 2 gennaio (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Il Cagliari arriva decimato alla sfida casalinga di &lt;strong&gt;sabato 2 gennaio 2027&lt;/strong&gt; contro il &lt;strong&gt;Genoa&lt;/strong&gt;, gara che riapre il campionato di &lt;strong&gt;Serie A&lt;/strong&gt; dopo la pausa per le festività e inaugura la &lt;strong&gt;17ª giornata&lt;/strong&gt;, come riportato dall'ANSA. All'&lt;strong&gt;Unipol Domus&lt;/strong&gt; andrà in scena uno scontro diretto in chiave salvezza tra due squadre appaiate in classifica, ma il tecnico rossoblù &lt;strong&gt;Fabio Pisacane&lt;/strong&gt; dovrà fare i conti con una lunga lista di assenze tra infortuni e giocatori in uscita sul mercato.&lt;/p&gt;
+&lt;p&gt;Non saranno della partita gli attaccanti &lt;strong&gt;Kevin Carlos&lt;/strong&gt; e &lt;strong&gt;M'Bala Nzola&lt;/strong&gt;: entrambi si allenano a parte rispetto al gruppo perché destinati a proseguire la carriera altrove nella sessione di mercato invernale, aperta il &lt;strong&gt;28 dicembre&lt;/strong&gt;. Una scelta che riduce ulteriormente le opzioni offensive di Pisacane in una partita che vale doppio.&lt;/p&gt;
+&lt;h2&gt;Mendy rientra, Mina e Kofler fuori&lt;/h2&gt;
+&lt;p&gt;La buona notizia per i rossoblù è il rientro di &lt;strong&gt;Paul Mendy&lt;/strong&gt;, che ha scontato &lt;strong&gt;due giornate di squalifica&lt;/strong&gt; e potrebbe partire titolare al fianco di &lt;strong&gt;Daniel Maldini&lt;/strong&gt;, con &lt;strong&gt;Yael Trepy&lt;/strong&gt; e &lt;strong&gt;Alessandro Sugamele&lt;/strong&gt; come alternative per il reparto avanzato.&lt;/p&gt;
+&lt;p&gt;In difesa mancherà invece &lt;strong&gt;Raphael Kofler&lt;/strong&gt;, fermato da un infortunio, mentre &lt;strong&gt;Yerry Mina&lt;/strong&gt; è ormai fuori dal progetto tecnico e si prepara a lasciare il club, con l'&lt;strong&gt;Inter&lt;/strong&gt; interessata al difensore colombiano, arrivato a Cagliari nel 2024. Mina, peraltro, convive con un &lt;strong&gt;problema muscolare&lt;/strong&gt; rimediato nella gara contro il Torino, quando fu sostituito già nel primo tempo.&lt;/p&gt;
+&lt;h2&gt;Vitinha dopo la partita, le probabili scelte&lt;/h2&gt;
+&lt;p&gt;Dal Genoa potrebbe arrivare in seguito l'attaccante portoghese &lt;strong&gt;Vitinha&lt;/strong&gt;, ma l'operazione verrebbe definita solo dopo la sfida di sabato, proprio perché le due squadre si affrontano in campo. Nel frattempo Pisacane studia l'undici da opporre ai liguri: in difesa dovrebbero giocare &lt;strong&gt;Alessandro Deiola&lt;/strong&gt;, &lt;strong&gt;Juan Rodríguez&lt;/strong&gt;, &lt;strong&gt;Zé Pedro&lt;/strong&gt; e &lt;strong&gt;Adam Obert&lt;/strong&gt;, mentre a centrocampo le scelte ruotano attorno a &lt;strong&gt;Michel Adopo&lt;/strong&gt;, &lt;strong&gt;Harry Winks&lt;/strong&gt;, &lt;strong&gt;Alessandro Romano&lt;/strong&gt; e &lt;strong&gt;Jacopo Fazzini&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Le decisioni definitive sulla formazione titolare arriveranno dopo l'&lt;strong&gt;allenamento di venerdì&lt;/strong&gt;, l'ultimo prima del match. Per il Cagliari, reduce da un periodo complicato, la sfida col Genoa rappresenta un passaggio chiave per allontanarsi dalla zona calda della classifica e iniziare il nuovo anno con un segnale positivo davanti al proprio pubblico.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://cagliaricalcio.com/wp-content/uploads/2026/11/VSPA4938-pisacane-scaled.webp" length="0" type="image/webp" />
+      <media:content url="https://cagliaricalcio.com/wp-content/uploads/2026/11/VSPA4938-pisacane-scaled.webp" type="image/webp" medium="image">
+        <media:title>Cagliari in emergenza col Genoa, Pisacane recupera Mendy</media:title>
+        <media:description>Fabio Pisacane, tecnico del Cagliari: rossoblù in emergenza per la sfida col Genoa di sabato 2 gennaio (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>cagliari-genoa-emergenza-mina-kevin-carlos-nzola-mendy</sn:alias>
+      <sn:metadesc>Cagliari in emergenza col Genoa sabato 2 gennaio: fuori Mina, Kevin Carlos e Nzola in uscita, Kofler infortunato. Pisacane recupera Mendy dopo la squalifica.</sn:metadesc>
+      <sn:metakey>Cagliari Genoa emergenza Pisacane, Mina Kevin Carlos Nzola in uscita Cagliari, Mendy rientra squalifica Cagliari Genoa, Vitinha Genoa Cagliari mercato gennaio</sn:metakey>
+      <sn:tags>Cagliari|Genoa|Serie A|Fabio Pisacane|calciomercato|Unipol Domus</sn:tags>
+      <sn:imageAlt>L'allenatore del Cagliari Fabio Pisacane seduto al tavolo di una conferenza stampa rossoblù, con microfono e loghi degli sponsor sullo sfondo</sn:imageAlt>
+      <sn:imageTitle>Cagliari in emergenza col Genoa, Pisacane recupera Mendy</sn:imageTitle>
+      <sn:imageCaption>Fabio Pisacane, tecnico del Cagliari: rossoblù in emergenza per la sfida col Genoa di sabato 2 gennaio (Foto ANSA)</sn:imageCaption>
     </item>
   </channel>
 </rss>
