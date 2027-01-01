@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico per importare in Joomla gli articoli SardaNews riscritti dalle notizie ANSA Sardegna.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:40:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:40:29 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Cagliari-Venezia 0-0 all'Unipol Domus: un punto a testa, rossoblù a quota 17</title>
@@ -9598,6 +9598,123 @@
       <sn:imageAlt>Controlli dei Carabinieri del Comando provinciale di Cagliari</sn:imageAlt>
       <sn:imageTitle>Cagliari, controlli di Capodanno dei Carabinieri</sn:imageTitle>
       <sn:imageCaption>Controlli dei Carabinieri del Comando provinciale di Cagliari nella notte di Capodanno</sn:imageCaption>
+    </item>
+    <item>
+      <title>Sardegna, allerta meteo per vento forte e mareggiate: avviso fino alle 8 di domenica 3 gennaio</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/sardegna-allerta-meteo-vento-forte-mareggiate-2-3-gennaio-2027.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:sardegna-allerta-meteo-vento-forte-mareggiate-2-3-gennaio-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 22:40:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Sardegna</category>
+      <dc:subject>Sardegna</dc:subject>
+      <category>allerta meteo</category>
+      <dc:subject>allerta meteo</dc:subject>
+      <category>Protezione civile</category>
+      <dc:subject>Protezione civile</dc:subject>
+      <category>vento forte</category>
+      <dc:subject>vento forte</dc:subject>
+      <category>mareggiate</category>
+      <dc:subject>mareggiate</dc:subject>
+      <description>Sardegna, allerta meteo per vento forte e mareggiate da mezzanotte alle 8 di domenica 3 gennaio: raffiche di burrasca forte sulle coste esposte dell'Isola.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.cagliaritoday.it/~media/horizontal-hi/39446513277711/vento-mare-burrasca-sassaritoday.jpg" alt="Mare in burrasca con onde sulle coste della Sardegna" title="Sardegna, allerta meteo per vento forte e mareggiate"&gt;&lt;figcaption&gt;Vento forte e mareggiate sulle coste sarde: l&amp;#x27;avviso della Protezione civile vale fino alle 8 di domenica 3 gennaio (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;SARDEGNA&lt;/strong&gt; – Il 2027 si apre con il &lt;strong&gt;libeccio&lt;/strong&gt;: la &lt;strong&gt;Protezione civile regionale&lt;/strong&gt; ha diramato venerdì 1° gennaio un &lt;strong&gt;avviso di condizioni meteo avverse per vento e mareggiate&lt;/strong&gt;, valido &lt;strong&gt;dalla mezzanotte fino alle 8 di domenica 3 gennaio&lt;/strong&gt;. Sono previsti &lt;strong&gt;venti sud-occidentali da forti a burrasca&lt;/strong&gt;, con raffiche di burrasca forte lungo le coste e &lt;strong&gt;forti mareggiate sui litorali esposti&lt;/strong&gt;, come riportato dall'ANSA.&lt;/p&gt;
+&lt;h2&gt;Vento in rinforzo da sabato mattina&lt;/h2&gt;
+&lt;p&gt;Sull'Isola il vento è atteso in rinforzo &lt;strong&gt;dalle prime ore di sabato 2 gennaio&lt;/strong&gt;, in una perturbazione che interessa gran parte d'Italia, dalla Liguria alla Calabria, con le raffiche più violente, fino a tempesta, sulla dorsale appenninica. L'&lt;strong&gt;Aeronautica militare&lt;/strong&gt; prevede mare fino a molto agitato dalla mattina di sabato sul &lt;strong&gt;Mare di Sardegna&lt;/strong&gt; e sul &lt;strong&gt;Canale di Sardegna&lt;/strong&gt;, i bacini che bagnano l'ovest e il sud dell'Isola. Con il vento tornano anche le &lt;strong&gt;piogge&lt;/strong&gt;, più intense dal pomeriggio e soprattutto sul versante occidentale.&lt;/p&gt;
+&lt;h2&gt;Prudenza alla guida e sulle coste&lt;/h2&gt;
+&lt;p&gt;La Protezione civile chiede &lt;strong&gt;massima prudenza&lt;/strong&gt; a chi guida auto e moto: le forti raffiche laterali tendono a far sbandare il veicolo, e i punti più delicati sono i tratti esposti, come quelli &lt;strong&gt;all'uscita delle gallerie e sui viadotti&lt;/strong&gt;. Meglio evitare di mettersi in viaggio con mezzi telonati e caravan. Sulle coste il rischio di mareggiate aumenta quando il vento soffia perpendicolare al litorale: l'indicazione è di prestare la massima cautela nell'avvicinarsi alla riva o nel percorrere le &lt;strong&gt;strade costiere&lt;/strong&gt;, evitando la sosta sulle strutture esposte alle mareggiate, la balneazione e l'uso delle imbarcazioni.&lt;/p&gt;
+&lt;p&gt;L'avviso regionale copre tutta la giornata di sabato, compreso l'orario di &lt;strong&gt;Cagliari-Genoa&lt;/strong&gt;, in programma alle 12.30 alla Unipol Domus, e degli altri appuntamenti del fine settimana. Un avviso per burrasca e mareggiate era già scattato il 10 dicembre: il giorno dopo il maestrale fermò i collegamenti tra Santa Teresa Gallura e Bonifacio.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.cagliaritoday.it/~media/horizontal-hi/39446513277711/vento-mare-burrasca-sassaritoday.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.cagliaritoday.it/~media/horizontal-hi/39446513277711/vento-mare-burrasca-sassaritoday.jpg" type="image/jpeg" medium="image">
+        <media:title>Sardegna, allerta meteo per vento forte e mareggiate</media:title>
+        <media:description>Vento forte e mareggiate sulle coste sarde: l'avviso della Protezione civile vale fino alle 8 di domenica 3 gennaio (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>sardegna-allerta-meteo-vento-forte-mareggiate-2-3-gennaio-2027</sn:alias>
+      <sn:metadesc>Sardegna, allerta meteo per vento forte e mareggiate da mezzanotte alle 8 di domenica 3 gennaio: raffiche di burrasca forte sulle coste esposte dell'Isola.</sn:metadesc>
+      <sn:metakey>allerta meteo Sardegna vento forte, mareggiate Sardegna 3 gennaio, Protezione civile Sardegna avviso, libeccio Sardegna gennaio 2027</sn:metakey>
+      <sn:tags>Sardegna|allerta meteo|Protezione civile|vento forte|mareggiate</sn:tags>
+      <sn:imageAlt>Mare in burrasca con onde sulle coste della Sardegna</sn:imageAlt>
+      <sn:imageTitle>Sardegna, allerta meteo per vento forte e mareggiate</sn:imageTitle>
+      <sn:imageCaption>Vento forte e mareggiate sulle coste sarde: l'avviso della Protezione civile vale fino alle 8 di domenica 3 gennaio (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, Pisacane: «Ritroviamo identità per tornare alla vittoria», emergenza col Genoa</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-pisacane-identita-vittoria-genoa-emergenza-mina-nzola.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-pisacane-identita-vittoria-genoa-emergenza-mina-nzola</guid>
+      <pubDate>Fri, 01 Jan 2027 22:41:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>Fabio Pisacane</category>
+      <dc:subject>Fabio Pisacane</dc:subject>
+      <category>Serie A</category>
+      <dc:subject>Serie A</dc:subject>
+      <category>Genoa</category>
+      <dc:subject>Genoa</dc:subject>
+      <category>calcio Sardegna</category>
+      <dc:subject>calcio Sardegna</dc:subject>
+      <description>Cagliari, Pisacane alla vigilia del Genoa: ritrovare identità per tornare alla vittoria, emergenza in attacco e in difesa senza Mina e Nzola.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://cagliaricalcio.com/wp-content/uploads/2027/01/VSPA4077-1-scaled.webp" alt="Fabio Pisacane, allenatore del Cagliari, in conferenza stampa" title="Cagliari, Pisacane prima della sfida col Genoa"&gt;&lt;figcaption&gt;Fabio Pisacane, tecnico del Cagliari: sabato 2 gennaio alla Unipol Domus la sfida col Genoa (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – «&lt;strong&gt;Dobbiamo ritrovare la nostra identità&lt;/strong&gt;, che per la verità è mancata in una partita e mezzo: questa è la strada giusta per ritrovare la vittoria». Alla vigilia della sfida col &lt;strong&gt;Genoa&lt;/strong&gt;, in programma &lt;strong&gt;sabato 2 gennaio alle 12.30 alla Unipol Domus&lt;/strong&gt;, il tecnico del Cagliari &lt;strong&gt;Fabio Pisacane&lt;/strong&gt; chiede ai rossoblù di non entrare in campo ossessionati dal risultato: «Se entriamo ossessionati dalla vittoria rischiamo di scivolare», come riportato dall'ANSA.&lt;/p&gt;
+&lt;h2&gt;«Squadra forte, allenatore che stimo»&lt;/h2&gt;
+&lt;p&gt;Pisacane ha elogiato l'avversario: «Giochiamo contro una squadra che ha &lt;strong&gt;giocatori forti e un allenatore che stimo&lt;/strong&gt;». Il Genoa, partito con un punto in cinque gare, ha poi conquistato un filotto di risultati che lo ha reso una delle squadre più in forma del campionato. Il bilancio del Cagliari, invece, parla di &lt;strong&gt;sconfitte mal distribuite&lt;/strong&gt;: «Abbiamo fatto qualcosa di inaspettato all'inizio in bene, poi qualcosa di inaspettato dopo». Per il 2027 il mister si augura che il Cagliari «possa fare parlare di sé».&lt;/p&gt;
+&lt;h2&gt;Emergenza in attacco e in difesa&lt;/h2&gt;
+&lt;p&gt;Contro il Genoa è &lt;strong&gt;emergenza in attacco&lt;/strong&gt;: Kevin Carlos è infortunato e in uscita, Nzola è fuori dal progetto tecnico e &lt;strong&gt;Mendy&lt;/strong&gt;, che torna dopo due giornate di squalifica, non è al cento per cento per un fastidio all'adduttore, anche se si è allenato bene nell'ultima settimana. Senza punte di ruolo, Pisacane rimanda la decisione definitiva a sabato. Emergenza anche in difesa, senza &lt;strong&gt;Mina&lt;/strong&gt;, infortunato, e Kofler: i centrali potrebbero essere Deiola e Rodriguez in una linea a quattro, oppure linea a tre con Ze' Pedro accanto a Deiola.&lt;/p&gt;
+&lt;p&gt;Sugli addii di Mina e Nzola il tecnico ha chiarito: «Una decisione maturata nell'ambito della &lt;strong&gt;programmazione sportiva del club&lt;/strong&gt;, di cui il direttore sportivo ha la responsabilità. Il mio compito è lavorare con i giocatori a disposizione». In attesa di rinforzi, con &lt;strong&gt;Vitinha&lt;/strong&gt;, attaccante del Genoa, tra i nomi seguiti: «Ha qualità, è un giocatore che stimo e mi piace».&lt;/p&gt;</content:encoded>
+      <enclosure url="https://cagliaricalcio.com/wp-content/uploads/2027/01/VSPA4077-1-scaled.webp" length="0" type="image/webp" />
+      <media:content url="https://cagliaricalcio.com/wp-content/uploads/2027/01/VSPA4077-1-scaled.webp" type="image/webp" medium="image">
+        <media:title>Cagliari, Pisacane prima della sfida col Genoa</media:title>
+        <media:description>Fabio Pisacane, tecnico del Cagliari: sabato 2 gennaio alla Unipol Domus la sfida col Genoa (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>cagliari-pisacane-identita-vittoria-genoa-emergenza-mina-nzola</sn:alias>
+      <sn:metadesc>Cagliari, Pisacane alla vigilia del Genoa: ritrovare identità per tornare alla vittoria, emergenza in attacco e in difesa senza Mina e Nzola.</sn:metadesc>
+      <sn:metakey>Cagliari Genoa Pisacane, Pisacane identità vittoria, Cagliari emergenza Mina Nzola, Cagliari Genoa 2 gennaio Unipol Domus</sn:metakey>
+      <sn:tags>Cagliari|Fabio Pisacane|Serie A|Genoa|calcio Sardegna</sn:tags>
+      <sn:imageAlt>Fabio Pisacane, allenatore del Cagliari, in conferenza stampa</sn:imageAlt>
+      <sn:imageTitle>Cagliari, Pisacane prima della sfida col Genoa</sn:imageTitle>
+      <sn:imageCaption>Fabio Pisacane, tecnico del Cagliari: sabato 2 gennaio alla Unipol Domus la sfida col Genoa (Foto ANSA)</sn:imageCaption>
+    </item>
+    <item>
+      <title>Uta, carcere sovraffollato: 836 detenuti su 647 posti, criticità in sanità e diritto allo studio</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/uta-carcere-cagliari-sovraffollato-836-detenuti-647-posti-sanita-studio.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:uta-carcere-cagliari-sovraffollato-836-detenuti-647-posti-sanita-studio</guid>
+      <pubDate>Fri, 01 Jan 2027 22:42:00 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Uta</category>
+      <dc:subject>Uta</dc:subject>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>carcere</category>
+      <dc:subject>carcere</dc:subject>
+      <category>detenuti</category>
+      <dc:subject>detenuti</dc:subject>
+      <category>Sardegna Radicale</category>
+      <dc:subject>Sardegna Radicale</dc:subject>
+      <description>Uta, sopralluogo al carcere di Cagliari: 836 detenuti su 647 posti, infermieri a 18 su 60 e criticità in sanità, diritto allo studio e colloqui coi familiari.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://www.sardiniapost.it/wp-content/uploads/2027/01/visita-carcere-Uta.jpg" alt="La delegazione in visita alla Casa circondariale di Cagliari-Uta" title="Uta, sopralluogo al carcere di Cagliari"&gt;&lt;figcaption&gt;Il sopralluogo di Sardegna Radicale e Uaar alla Casa circondariale di Cagliari-Uta il 1° gennaio 2027 (Foto ANSA)&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;UTA&lt;/strong&gt; – &lt;strong&gt;836 detenuti su 647 posti effettivi&lt;/strong&gt;: è il quadro della &lt;strong&gt;Casa circondariale di Cagliari-Uta&lt;/strong&gt; al 1° gennaio 2027, emerso dal sopralluogo dell'associazione &lt;strong&gt;Tonino Pascali – Sardegna Radicale&lt;/strong&gt; e di una delegazione dell'&lt;strong&gt;Uaar di Cagliari&lt;/strong&gt;, accompagnate dalla vice direttrice Giulia Donatucci, dalla vicecomandante Simona Carta e dall'ispettore comandante del Nucleo Traduzioni Massimo Rongioletti, come riportato dall'ANSA.&lt;/p&gt;
+&lt;h2&gt;189 persone in eccedenza, personale in forte carenza&lt;/h2&gt;
+&lt;p&gt;Le persone in eccedenza sono &lt;strong&gt;189&lt;/strong&gt;, pari a un sovraffollamento effettivo del &lt;strong&gt;29,21 per cento&lt;/strong&gt; (652 posti regolamentari, 5 indisponibili). Tra i presenti figurano &lt;strong&gt;35 donne, 214 stranieri, 49 giovani adulti e 115 imputati&lt;/strong&gt; in attesa di primo giudizio; soltanto 15 i detenuti in articolo 21 e 9 in semilibertà. Grave anche la &lt;strong&gt;carenza di personale&lt;/strong&gt;: polizia penitenziaria a 303 unità su 394, Nucleo Traduzioni a 33 su 44, &lt;strong&gt;infermieri a 18 su 60&lt;/strong&gt;, solo 2 psichiatri, un unico medico nei turni notturni e festivi e 2 mediatori linguistico-culturali per 214 stranieri.&lt;/p&gt;
+&lt;h2&gt;Sanità, studio e colloqui sotto pressione&lt;/h2&gt;
+&lt;p&gt;In infermeria si segnalano &lt;strong&gt;due detenuti in sciopero della fame&lt;/strong&gt;, un paziente oncologico e un caso seguito dal Sistema accoglienza e integrazione, mentre diverse testimonianze lamentano difficoltà di accesso al sostegno psicologico. Nei locali di isolamento emergono giornate prive di attività e lunghe attese per la biblioteca; sul fronte dello studio restano ferme &lt;strong&gt;tutte e cinque le postazioni universitarie Citrix&lt;/strong&gt; e si registrano ostacoli linguistici per l'iscrizione al liceo. Positiva la riapertura dei campi sportivi da novembre, ma l'accesso resta limitato a una volta a settimana. Nel reparto femminile si segnalano colloqui fermi a uno al mese e videochiamate saltate per disfunzioni organizzative.&lt;/p&gt;
+&lt;p&gt;«Dietro ogni numero ci sono persone e famiglie», ha dichiarato &lt;strong&gt;Pamela Deiana&lt;/strong&gt;: «Parlare con i propri cari, studiare o curarsi non può dipendere dalla carenza di personale, da un'app o dalla burocrazia». Sardegna Radicale e Uaar chiedono a Ministero della Giustizia, Dap, Regione e autorità sanitarie interventi immediati su organici, assistenza psicologica e tossicologica, mediazione culturale, postazioni universitarie, telefonate e colloqui, e una &lt;strong&gt;rete regionale di strutture abitative&lt;/strong&gt; per misure alternative e fine pena.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.sardiniapost.it/wp-content/uploads/2027/01/visita-carcere-Uta.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.sardiniapost.it/wp-content/uploads/2027/01/visita-carcere-Uta.jpg" type="image/jpeg" medium="image">
+        <media:title>Uta, sopralluogo al carcere di Cagliari</media:title>
+        <media:description>Il sopralluogo di Sardegna Radicale e Uaar alla Casa circondariale di Cagliari-Uta il 1° gennaio 2027 (Foto ANSA)</media:description>
+      </media:content>
+      <sn:alias>uta-carcere-cagliari-sovraffollato-836-detenuti-647-posti-sanita-studio</sn:alias>
+      <sn:metadesc>Uta, sopralluogo al carcere di Cagliari: 836 detenuti su 647 posti, infermieri a 18 su 60 e criticità in sanità, diritto allo studio e colloqui coi familiari.</sn:metadesc>
+      <sn:metakey>carcere Uta sovraffollato, Casa circondariale Cagliari Uta detenuti, Sardegna Radicale Uaar carcere, sanità penitenziaria Sardegna</sn:metakey>
+      <sn:tags>Uta|Cagliari|carcere|detenuti|Sardegna Radicale</sn:tags>
+      <sn:imageAlt>La delegazione in visita alla Casa circondariale di Cagliari-Uta</sn:imageAlt>
+      <sn:imageTitle>Uta, sopralluogo al carcere di Cagliari</sn:imageTitle>
+      <sn:imageCaption>Il sopralluogo di Sardegna Radicale e Uaar alla Casa circondariale di Cagliari-Uta il 1° gennaio 2027 (Foto ANSA)</sn:imageCaption>
     </item>
   </channel>
 </rss>
