@@ -5,7 +5,7 @@
     <link>https://sardanewsit-ctrl.github.io/sardanews-feed/</link>
     <description>Feed tecnico privato per importare in Joomla gli articoli SardaNews approvati da Matteo.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:02:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:04:42 +0000</lastBuildDate>
     <generator>SardaNews RSS Bridge</generator>
     <item>
       <title>Intelligenza artificiale e patrimonio storico, a Cagliari il confronto ADSI</title>
@@ -11245,6 +11245,49 @@
       <sn:imageAlt>Foto ricordo di Valeria Carta con la scritta Ciao Valeria, il nostro cielo oggi è triste, fiocco nero e giglio bianco</sn:imageAlt>
       <sn:imageTitle>Cagliari, l'addio a Valeria Carta</sn:imageTitle>
       <sn:imageCaption>«Ciao Valeria, il nostro cielo oggi è triste»: la foto ricordo per Valeria Carta, uccisa a Capodanno a Genneruxi.</sn:imageCaption>
+    </item>
+    <item>
+      <title>Cagliari, sesso con una quindicenne: insegnante di 30 anni agli arresti domiciliari</title>
+      <link>https://sardanewsit-ctrl.github.io/sardanews-feed/articles/cagliari-insegnante-30-anni-arresti-domiciliari-quindicenne.html</link>
+      <guid isPermaLink="false">urn:sardanews:article:cagliari-insegnante-30-anni-arresti-domiciliari-quindicenne</guid>
+      <pubDate>Sat, 02 Jan 2027 16:04:42 +0100</pubDate>
+      <dc:creator>Sardanews</dc:creator>
+      <category>Notizie</category>
+      <category>Cagliari</category>
+      <dc:subject>Cagliari</dc:subject>
+      <category>cronaca</category>
+      <dc:subject>cronaca</dc:subject>
+      <category>insegnante</category>
+      <dc:subject>insegnante</dc:subject>
+      <category>arresti domiciliari</category>
+      <dc:subject>arresti domiciliari</dc:subject>
+      <category>minori</category>
+      <dc:subject>minori</dc:subject>
+      <category>Palazzo di Giustizia</category>
+      <dc:subject>Palazzo di Giustizia</dc:subject>
+      <description>Cagliari, insegnante di 30 anni agli arresti domiciliari: secondo l'accusa rapporti con una quindicenne. La denuncia dei genitori dopo il rientro alle tre.</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://lh3.googleusercontent.com/d/1MMVs_-vCk_Mb8D02LcioWSYCJovF5CXh=w1600" alt="Il Palazzo di Giustizia di Cagliari con la scritta IVSTITIA sulla facciata" title="Cagliari, il Palazzo di Giustizia"&gt;&lt;figcaption&gt;Il Palazzo di Giustizia di Cagliari.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;CAGLIARI&lt;/strong&gt; – Un insegnante di &lt;strong&gt;30 anni&lt;/strong&gt;, docente in una scuola superiore, è finito agli &lt;strong&gt;arresti domiciliari&lt;/strong&gt; con l'accusa di aver avuto rapporti sessuali con una ragazza di &lt;strong&gt;15 anni&lt;/strong&gt;. La misura è stata disposta dal giudice dopo la denuncia presentata dai genitori della minore.&lt;/p&gt;
+&lt;p&gt;Secondo quanto emerso finora, la vicenda sarebbe venuta alla luce quando la ragazza è rientrata a casa alle &lt;strong&gt;tre del mattino&lt;/strong&gt;. I genitori, preoccupati per quell'orario e per quanto la figlia avrebbe raccontato, si sono rivolti agli investigatori, facendo partire gli accertamenti che hanno portato al provvedimento nei confronti del docente.&lt;/p&gt;
+&lt;h2&gt;La denuncia dei genitori&lt;/h2&gt;
+&lt;p&gt;La denuncia della famiglia è stata il passaggio decisivo: da lì sono scattate le verifiche sulla relazione tra l'uomo e la quindicenne e sul ruolo che l'insegnante avrebbe avuto nei suoi confronti. Al termine di questa prima fase, il giudice ha ritenuto di disporre per il trentenne gli arresti domiciliari.&lt;/p&gt;
+&lt;p&gt;Si tratta di una misura cautelare, adottata mentre le indagini sono ancora in corso: per l'insegnante vale la &lt;strong&gt;presunzione di innocenza&lt;/strong&gt; fino a un'eventuale sentenza definitiva, e sarà il procedimento a stabilire le responsabilità.&lt;/p&gt;
+&lt;h2&gt;Tutela della minore&lt;/h2&gt;
+&lt;p&gt;Sulla vicenda restano molti aspetti da chiarire, a partire da come i due si sarebbero conosciuti e da quanto sarebbe durato il rapporto contestato. Per tutelare la ragazza, non vengono diffusi elementi che possano renderla riconoscibile.&lt;/p&gt;
+&lt;p&gt;Chi è vittima di violenza o di abusi, o conosce un minore in pericolo, può rivolgersi al &lt;strong&gt;112&lt;/strong&gt; in caso di emergenza. È attivo anche il numero &lt;strong&gt;114&lt;/strong&gt;, emergenza infanzia, gratuito e anonimo, per segnalare situazioni di rischio che riguardano bambini e adolescenti.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://lh3.googleusercontent.com/d/1MMVs_-vCk_Mb8D02LcioWSYCJovF5CXh=w1600" length="73304" type="image/jpeg" />
+      <media:content url="https://lh3.googleusercontent.com/d/1MMVs_-vCk_Mb8D02LcioWSYCJovF5CXh=w1600" type="image/jpeg" medium="image">
+        <media:title>Cagliari, il Palazzo di Giustizia</media:title>
+        <media:description>Il Palazzo di Giustizia di Cagliari.</media:description>
+      </media:content>
+      <sn:alias>cagliari-insegnante-30-anni-arresti-domiciliari-quindicenne</sn:alias>
+      <sn:metadesc>Cagliari, insegnante di 30 anni agli arresti domiciliari: secondo l'accusa rapporti con una quindicenne. La denuncia dei genitori dopo il rientro alle tre.</sn:metadesc>
+      <sn:metakey>Cagliari insegnante arrestato, arresti domiciliari docente, quindicenne Cagliari, Palazzo di Giustizia Cagliari, cronaca Cagliari</sn:metakey>
+      <sn:tags>Cagliari|cronaca|insegnante|arresti domiciliari|minori|Palazzo di Giustizia</sn:tags>
+      <sn:imageAlt>Il Palazzo di Giustizia di Cagliari con la scritta IVSTITIA sulla facciata</sn:imageAlt>
+      <sn:imageTitle>Cagliari, il Palazzo di Giustizia</sn:imageTitle>
+      <sn:imageCaption>Il Palazzo di Giustizia di Cagliari.</sn:imageCaption>
     </item>
   </channel>
 </rss>
